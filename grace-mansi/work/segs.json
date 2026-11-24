@@ -1,0 +1,296 @@
+[
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/00_sting_intro.mkv",
+  "type": "sting",
+  "id": "sting_intro",
+  "section": "open",
+  "dur": 7.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/01_title.mkv",
+  "type": "slide",
+  "id": "title",
+  "section": "open",
+  "dur": 5.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/02_c02.mkv",
+  "type": "speech",
+  "id": "c02",
+  "section": "intro",
+  "dur": 2.44
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/03_c03.mkv",
+  "type": "speech",
+  "id": "c03",
+  "section": "intro",
+  "dur": 8.04
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/04_c04.mkv",
+  "type": "speech",
+  "id": "c04",
+  "section": "intro",
+  "dur": 2.8
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/05_c05.mkv",
+  "type": "speech",
+  "id": "c05",
+  "section": "intro",
+  "dur": 3.36
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/06_c06.mkv",
+  "type": "speech",
+  "id": "c06",
+  "section": "intro",
+  "dur": 4.56
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/07_c07.mkv",
+  "type": "speech",
+  "id": "c07",
+  "section": "intro",
+  "dur": 7.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/08_c08.mkv",
+  "type": "speech",
+  "id": "c08",
+  "section": "intro",
+  "dur": 5.92
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/09_c09.mkv",
+  "type": "speech",
+  "id": "c09",
+  "section": "intro",
+  "dur": 6.8
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/10_c10.mkv",
+  "type": "speech",
+  "id": "c10",
+  "section": "intro",
+  "dur": 7.04
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/11_s1.mkv",
+  "type": "slide",
+  "id": "s1",
+  "section": "s1",
+  "dur": 4.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/12_c12.mkv",
+  "type": "speech",
+  "id": "c12",
+  "section": "s1",
+  "dur": 5.68
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/13_c13.mkv",
+  "type": "speech",
+  "id": "c13",
+  "section": "s1",
+  "dur": 7.12
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/14_c14.mkv",
+  "type": "speech",
+  "id": "c14",
+  "section": "s1",
+  "dur": 5.32
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/15_c15.mkv",
+  "type": "speech",
+  "id": "c15",
+  "section": "s1",
+  "dur": 20.12
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/16_c16.mkv",
+  "type": "speech",
+  "id": "c16",
+  "section": "s1",
+  "dur": 6.88
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/17_c17.mkv",
+  "type": "speech",
+  "id": "c17",
+  "section": "s1",
+  "dur": 6.36
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/18_c18.mkv",
+  "type": "speech",
+  "id": "c18",
+  "section": "s1",
+  "dur": 5.88
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/19_c19.mkv",
+  "type": "speech",
+  "id": "c19",
+  "section": "s1",
+  "dur": 4.76
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/20_c20.mkv",
+  "type": "speech",
+  "id": "c20",
+  "section": "s1",
+  "dur": 9.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/21_c21.mkv",
+  "type": "speech",
+  "id": "c21",
+  "section": "s1",
+  "dur": 3.88
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/22_c22.mkv",
+  "type": "speech",
+  "id": "c22",
+  "section": "s1",
+  "dur": 6.68
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/23_s2.mkv",
+  "type": "slide",
+  "id": "s2",
+  "section": "s2",
+  "dur": 4.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/24_c24.mkv",
+  "type": "speech",
+  "id": "c24",
+  "section": "s2",
+  "dur": 8.92
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/25_c25.mkv",
+  "type": "speech",
+  "id": "c25",
+  "section": "s2",
+  "dur": 23.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/26_c26.mkv",
+  "type": "speech",
+  "id": "c26",
+  "section": "s2",
+  "dur": 7.48
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/27_c27.mkv",
+  "type": "speech",
+  "id": "c27",
+  "section": "s2",
+  "dur": 6.96
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/28_c28.mkv",
+  "type": "speech",
+  "id": "c28",
+  "section": "s2",
+  "dur": 4.4
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/29_c29.mkv",
+  "type": "speech",
+  "id": "c29",
+  "section": "s2",
+  "dur": 12.48
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/30_c30.mkv",
+  "type": "speech",
+  "id": "c30",
+  "section": "s2",
+  "dur": 12.08
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/31_c31.mkv",
+  "type": "speech",
+  "id": "c31",
+  "section": "s2",
+  "dur": 5.76
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/32_montage.mkv",
+  "type": "slide",
+  "id": "montage",
+  "section": "s2",
+  "dur": 15.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/33_s3.mkv",
+  "type": "slide",
+  "id": "s3",
+  "section": "closing",
+  "dur": 5.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/34_c34.mkv",
+  "type": "speech",
+  "id": "c34",
+  "section": "closing",
+  "dur": 4.64
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/35_c35.mkv",
+  "type": "speech",
+  "id": "c35",
+  "section": "closing",
+  "dur": 9.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/36_c36.mkv",
+  "type": "speech",
+  "id": "c36",
+  "section": "closing",
+  "dur": 9.08
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/37_c37.mkv",
+  "type": "speech",
+  "id": "c37",
+  "section": "closing",
+  "dur": 7.84
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/38_c38.mkv",
+  "type": "speech",
+  "id": "c38",
+  "section": "closing",
+  "dur": 5.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/39_c39.mkv",
+  "type": "speech",
+  "id": "c39",
+  "section": "closing",
+  "dur": 17.16
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/40_end.mkv",
+  "type": "slide",
+  "id": "end",
+  "section": "closing",
+  "dur": 3.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/grace-mansi/work/41_sting_outro.mkv",
+  "type": "sting",
+  "id": "sting_outro",
+  "section": "closing",
+  "dur": 10.0
+ }
+]

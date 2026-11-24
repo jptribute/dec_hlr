@@ -1,0 +1,274 @@
+{
+ "targetSec": 345,
+ "toleranceSec": 60,
+ "names": {
+  "v01": "Juan Ignacio Lecour",
+  "v02": "Sol Lecour & family",
+  "v04": "Piti",
+  "v05": "India & Luz",
+  "v06": "Manuel & the kids",
+  "v07": "Jonathan Rubenstein",
+  "v08": "Sarah",
+  "v09": "Lucia Lecour",
+  "v10": "Jesse Du Bey",
+  "v11": "Katy",
+  "v12": "Elsa Bodkin",
+  "v13": "Kerry Donner",
+  "v14": "Renee Tischler",
+  "v15": "Stephanie Griggs",
+  "v17": "Familia Saravia",
+  "v18": "Sol",
+  "v19": "Ana Paula Ruano",
+  "v20": "Amy Small",
+  "v21": "Monika Gehlawat"
+ },
+ "sections": {
+  "open": "Opening",
+  "m1": "Photos I",
+  "juan": "Juan's song",
+  "m2": "Photos II",
+  "closing": "Sarah's closing"
+ },
+ "edl": [
+  [
+   "sting",
+   "intro"
+  ],
+  [
+   "slide",
+   "title",
+   5.5
+  ],
+  [
+   "section",
+   "open"
+  ],
+  [
+   "manual",
+   "v17",
+   0.0,
+   18.3
+  ],
+  [
+   "section",
+   "m1"
+  ],
+  [
+   "slide",
+   "m1",
+   90.0
+  ],
+  [
+   "section",
+   "juan"
+  ],
+  [
+   "manual",
+   "v01",
+   0.0,
+   44.0
+  ],
+  [
+   "section",
+   "m2"
+  ],
+  [
+   "slide",
+   "m2",
+   84.0
+  ],
+  [
+   "section",
+   "closing"
+  ],
+  [
+   "clip",
+   "v08",
+   0.1,
+   82.7
+  ],
+  [
+   "slide",
+   "end",
+   4.0
+  ],
+  [
+   "sting",
+   "outro"
+  ]
+ ],
+ "slides": {
+  "title": {
+   "kind": "title",
+   "kicker": "Celebrating fifty years of",
+   "name_lines": [
+    "Lindsay",
+    "Lecour"
+   ],
+   "subline": "With love from family and friends",
+   "art": "wreath_gold.png"
+  },
+  "m1": {
+   "kind": "montage",
+   "photos": [
+    "p39.jpg",
+    "p40.jpg",
+    "p04.jpg",
+    "p03.jpg",
+    "p11.jpg",
+    "p12.jpg",
+    "p13.jpg",
+    "p14.jpg",
+    "p10.jpg",
+    "p08.jpg",
+    "p09.jpg",
+    "p05.jpg",
+    "p06.jpg",
+    "p07.jpg",
+    "p15.jpg",
+    "p16.jpg",
+    "p17.jpg",
+    "p26.jpg",
+    "p27.jpg",
+    "p33.jpg",
+    "p35.jpg",
+    "p23.jpg",
+    "p24.jpg",
+    "p25.jpg",
+    "p18.jpg",
+    "p19.jpg",
+    "p20.jpg",
+    "p29.jpg",
+    "p28.jpg",
+    "p30.jpg"
+   ]
+  },
+  "m2": {
+   "kind": "montage",
+   "photos": [
+    "p31.jpg",
+    "p32.jpg",
+    "p21.jpg",
+    "p22.jpg",
+    "p34.jpg",
+    "p36.jpg",
+    "p37.jpg",
+    "p38.jpg",
+    "p41.jpg",
+    "p42.jpg",
+    "p43.jpg",
+    "p44.jpg",
+    "p45.jpg",
+    "p46.jpg",
+    "p47.jpg",
+    "p48.jpg",
+    "p49.jpg",
+    "p50.jpg",
+    "p51.jpg",
+    "p52.jpg",
+    "p53.jpg",
+    "p54.jpg",
+    "p55.jpg",
+    "p58.jpg",
+    "p60.jpg",
+    "p61.jpg",
+    "p59.jpg",
+    "p57.jpg"
+   ]
+  },
+  "end": {
+   "kind": "end",
+   "line1": "Happy 50th, Lindsay",
+   "line2": "We love you",
+   "art": "wreath_sides.png"
+  }
+ },
+ "subtitles": {
+  "v01": [
+   [
+    9.0,
+    12.2,
+    "Your daughter will save mankind"
+   ],
+   [
+    15.6,
+    18.8,
+    "Your son will be a poker star"
+   ],
+   [
+    22.1,
+    25.3,
+    "Your husband is Alt-Right"
+   ],
+   [
+    28.5,
+    32.0,
+    "And Dixie is all he loves"
+   ],
+   [
+    34.7,
+    39.6,
+    "Happy birthday, Lindsay, you're no longer 49"
+   ],
+   [
+    41.3,
+    44.2,
+    "We all know Manuel married up"
+   ]
+  ]
+ },
+ "musicOff": [
+  "v17",
+  "v01"
+ ],
+ "music": [
+  {
+   "file": "205_full_clap-tap_0102.mp3",
+   "title": "Clap Tap",
+   "from": "title"
+  },
+  {
+   "file": "212_full_hello-sunshine_0191.mp3",
+   "title": "Hello Sunshine",
+   "from": "m1"
+  },
+  {
+   "file": "184_full_good-people_0151.mp3",
+   "title": "Good People",
+   "from": "m2"
+  },
+  {
+   "file": "12_full_working-solutions_0145.mp3",
+   "title": "Working Solutions",
+   "from": "c06"
+  }
+ ],
+ "design": {
+  "mode": "dark",
+  "direction": "Gilded botanical (Canva A, DAHakZHLcKA), rebuilt with the Tribute's own 'L' monogram wreath: deep olive-green field sampled from the monogram (#202e1d), antique gold line art, warm cream type; Cormorant Garamond + Montserrat; wreath draws on with a sweeping mask, faint '50' behind, letter-rise name",
+  "palette": {
+   "bg": "#2a3d25",
+   "bgDeep": "#172314",
+   "text": "#f4ecd8",
+   "accent": "#c9a75f",
+   "highlight": "#d9bb75",
+   "muted": "#bfc4ab"
+  },
+  "fonts": {
+   "display": "Cormorant Garamond",
+   "body": "Montserrat"
+  }
+ },
+ "gainTrim": {
+  "v06": 0,
+  "v17": 4,
+  "v12": 4
+ },
+ "unused": {
+  "v03": "Silent designed card ('Hey Lindsay! You are loved! Happy Birthday') with no submitter name",
+  "v16": "Duplicate upload of Stephanie Griggs's video (v15)"
+ },
+ "notes": [
+  "Draft 2 (customer feedback): Saravia cut to the song only; Juan caption 'Alt-Right'; everything after the m2 photo at 4:59 removed except Sarah's video."
+ ]
+}

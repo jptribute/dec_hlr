@@ -1,0 +1,461 @@
+{
+ "targetSec": 390,
+ "toleranceSec": 15,
+ "names": {
+  "v03": "Team Corte Madera",
+  "v04": "Brad",
+  "v05": "Melinda Zepeda",
+  "v06": "Keith",
+  "v07": "Aaron",
+  "v08": "Joe Zavala",
+  "v09": "Santa Monica Team",
+  "v10": "Santa Monica Team",
+  "v11": "Nick",
+  "v12": "Steve Kelly",
+  "v13": "Maria",
+  "v14": "Rob",
+  "v15": "Sylvia Ramos",
+  "v16": "Raymond",
+  "v17": "Jessica",
+  "v18": "Amanda",
+  "v19": "Joe",
+  "v20": "Gerald",
+  "v22": "Eric",
+  "v23": "Carmen Infante",
+  "v25": "Jessica N",
+  "v26": "Jamie and Rob",
+  "v27": "Mike",
+  "v28": "Freddy",
+  "v29": "Jose",
+  "v30": "Sam",
+  "v31": "Ry Newman",
+  "v32": "Ry Newman",
+  "v33": "Tony",
+  "v34": "Jennifer",
+  "v35": "Bill Widlak",
+  "v36": "Fidel",
+  "v21": "Jamie and Rob"
+ },
+ "sections": {
+  "intro": "Aloha, Tom",
+  "s1": "Part I: The heart of our Ohana",
+  "s2": "Part II: Stories, shirts and breakfast tequilas",
+  "closing": "Part III: Fair winds, Big Kahuna"
+ },
+ "edl": [
+  [
+   "sting",
+   "intro"
+  ],
+  [
+   "slide",
+   "title",
+   5.0
+  ],
+  [
+   "section",
+   "intro"
+  ],
+  [
+   "clip",
+   "v12",
+   1.12,
+   2.18
+  ],
+  [
+   "clip",
+   "v15",
+   0.8,
+   4.82
+  ],
+  [
+   "clip",
+   "v04",
+   1.52,
+   5.3
+  ],
+  [
+   "clip",
+   "v03",
+   0.4,
+   5.3
+  ],
+  [
+   "clip",
+   "v26",
+   0.88,
+   3.8
+  ],
+  [
+   "clip",
+   "v18",
+   1.92,
+   3.94
+  ],
+  [
+   "clip",
+   "v36",
+   0.96,
+   2.98
+  ],
+  [
+   "clip",
+   "v35",
+   1.6,
+   3.36
+  ],
+  [
+   "clip",
+   "v22",
+   0.72,
+   4.98
+  ],
+  [
+   "section",
+   "s1"
+  ],
+  [
+   "slide",
+   "s1",
+   4.0
+  ],
+  [
+   "clip",
+   "v08",
+   45.56,
+   66.83
+  ],
+  [
+   "clip",
+   "v11",
+   55.7,
+   70.95
+  ],
+  [
+   "clip",
+   "v10",
+   6.08,
+   9.54
+  ],
+  [
+   "clip",
+   "v27",
+   16.66,
+   26.68
+  ],
+  [
+   "clip",
+   "v28",
+   12.0,
+   15.8
+  ],
+  [
+   "clip",
+   "v05",
+   22.73,
+   37.4
+  ],
+  [
+   "clip",
+   "v34",
+   15.37,
+   25.07
+  ],
+  [
+   "clip",
+   "v13",
+   9.84,
+   20.43
+  ],
+  [
+   "clip",
+   "v25",
+   37.6,
+   41.14
+  ],
+  [
+   "clip",
+   "v25",
+   43.16,
+   51.98
+  ],
+  [
+   "section",
+   "s2"
+  ],
+  [
+   "slide",
+   "s2",
+   4.0
+  ],
+  [
+   "clip",
+   "v19",
+   7.12,
+   24.75
+  ],
+  [
+   "clip",
+   "v33",
+   28.22,
+   42.78
+  ],
+  [
+   "clip",
+   "v24",
+   6.88,
+   18.71
+  ],
+  [
+   "clip",
+   "v30",
+   1.2,
+   8.24
+  ],
+  [
+   "clip",
+   "v20",
+   52.03,
+   79.67
+  ],
+  [
+   "clip",
+   "v12",
+   3.12,
+   12.9
+  ],
+  [
+   "clip",
+   "v07",
+   14.53,
+   26.3
+  ],
+  [
+   "clip",
+   "v06",
+   60.35,
+   70.13
+  ],
+  [
+   "slide",
+   "montage",
+   12.0
+  ],
+  [
+   "slide",
+   "note1",
+   7.0
+  ],
+  [
+   "section",
+   "closing"
+  ],
+  [
+   "slide",
+   "s3",
+   4.0
+  ],
+  [
+   "clip",
+   "v29",
+   2.64,
+   9.99
+  ],
+  [
+   "clip",
+   "v16",
+   19.66,
+   26.95
+  ],
+  [
+   "clip",
+   "v14",
+   78.16,
+   80.4
+  ],
+  [
+   "clip",
+   "v07",
+   31.89,
+   37.51
+  ],
+  [
+   "clip",
+   "v11",
+   108.58,
+   113.48
+  ],
+  [
+   "clip",
+   "v17",
+   16.93,
+   24.21
+  ],
+  [
+   "clip",
+   "v19",
+   52.08,
+   58.19
+  ],
+  [
+   "clip",
+   "v23",
+   43.25,
+   50.47
+  ],
+  [
+   "clip",
+   "v21",
+   7.84,
+   14.26
+  ],
+  [
+   "clip",
+   "v09",
+   0.16,
+   3.22
+  ],
+  [
+   "visual",
+   "v31",
+   0.0,
+   2.36
+  ],
+  [
+   "manual",
+   "v32",
+   0.3,
+   2.5
+  ],
+  [
+   "clip",
+   "v08",
+   102.31,
+   116.32
+  ],
+  [
+   "clip",
+   "v06",
+   103.72,
+   112.84
+  ],
+  [
+   "clip",
+   "v06",
+   132.87,
+   141.44
+  ],
+  [
+   "slide",
+   "end",
+   3.5
+  ],
+  [
+   "sting",
+   "outro"
+  ]
+ ],
+ "slides": {
+  "title": {
+   "kind": "title",
+   "kicker": "Celebrating the retirement of",
+   "name_lines": [
+    "Tom"
+   ],
+   "subline": "Pacific Catch's Big Kahuna",
+   "photo": "tom_title.jpg",
+   "art": "aloha_frame.png"
+  },
+  "s1": {
+   "kind": "section",
+   "numeral": "I",
+   "kicker": "Part one",
+   "title": "The heart of|our Ohana",
+   "art": "aloha_frame.png"
+  },
+  "s2": {
+   "kind": "section",
+   "numeral": "II",
+   "kicker": "Part two",
+   "title": "Stories, shirts and|breakfast tequilas",
+   "art": "aloha_frame.png"
+  },
+  "montage": {
+   "kind": "montage",
+   "photos": [
+    "p04.jpg",
+    "p01.jpg",
+    "p02.jpg",
+    "p03.jpg",
+    "p05.jpg"
+   ]
+  },
+  "note1": {
+   "kind": "message",
+   "kicker": "A note from Ella",
+   "text": "No matter how busy it got, you always brought a calm energy and made everyone feel truly heard and supported. You really were the heart of our Ohana.",
+   "art": "aloha_frame.png"
+  },
+  "s3": {
+   "kind": "section",
+   "numeral": "III",
+   "kicker": "Part three",
+   "title": "Fair winds,|Big Kahuna",
+   "art": "aloha_frame.png"
+  },
+  "end": {
+   "kind": "end",
+   "line1": "Mahalo, Tom",
+   "line2": "Happy retirement",
+   "art": "aloha_frame.png"
+  }
+ },
+ "music": [
+  {
+   "file": "212_full_hello-sunshine_0191.mp3",
+   "title": "Hello Sunshine"
+  },
+  {
+   "file": "184_full_good-people_0151.mp3",
+   "title": "Good People",
+   "from": "s2"
+  },
+  {
+   "file": "Golden_Days_128k.mp3",
+   "title": "Golden Days",
+   "from": "montage"
+  }
+ ],
+ "musicOff": [],
+ "design": {
+  "mode": "light",
+  "direction": "Vintage aloha shirt (Canva A, DAHa4i48WRU): warm cream field (#f8e6c1) inside a hibiscus, plumeria and monstera print border in coral red, mustard and jungle green; espresso Titan One name, Montserrat semibold; Tom in a coral-ringed oval; bouncy letter-rise, ring draws on",
+  "palette": {
+   "bg": "#f8e6c1",
+   "bgDeep": "#f0d6a4",
+   "text": "#3d1f12",
+   "accent": "#e0533c",
+   "highlight": "#b9760c",
+   "muted": "#56652a"
+  },
+  "fonts": {
+   "display": "Titan One",
+   "body": "Montserrat"
+  }
+ },
+ "gainTrim": {
+  "v22": 7.5,
+  "v11": 3.5,
+  "v25": 2.5,
+  "v20": 2.5,
+  "v30": 2.5,
+  "v24": 0
+ },
+ "unused": {
+  "v01": "Silent animated card (Tom / Best wishes / Enjoy!), no submitter name",
+  "v02": "Same silent animated card in pink, no submitter name"
+ },
+ "noLabel": [
+  "v24"
+ ]
+}

@@ -1,0 +1,2472 @@
+{
+ "schema": "tribute-hlr-timeline",
+ "version": 1,
+ "tributeId": 434105,
+ "occasion": "Birthday Tribute for Valeriya Krasovskaya",
+ "recipient": "Valeriya Krasovskaya",
+ "fps": 25,
+ "width": 1920,
+ "height": 1080,
+ "durationSec": 567.3,
+ "durationInFrames": 14182,
+ "design": {
+  "mode": "light",
+  "direction": "Travel journal (Canva A, DAHbm5Scytg): warm cream paper, ink passport stamps (stamp red, slate teal) that land one by one per city; deep navy Playfair Display name, Poppins spaced caps; each chapter card stamps its city",
+  "palette": {
+   "bg": "#f1e2c3",
+   "bgDeep": "#e4cfa6",
+   "text": "#13213d",
+   "accent": "#b8573b",
+   "highlight": "#4d6b6a",
+   "muted": "#5d5243"
+  },
+  "fonts": {
+   "display": "Playfair Display",
+   "body": "Poppins"
+  },
+  "nameLabel": {
+   "position": "bottom-left",
+   "inSec": 0.25,
+   "outSec": 3.6
+  }
+ },
+ "sections": [
+  {
+   "id": "open",
+   "title": "Overture",
+   "start": 7.0,
+   "end": 24.24
+  },
+  {
+   "id": "intro",
+   "title": "Happy 40th",
+   "start": 24.24,
+   "end": 66.96
+  },
+  {
+   "id": "norilsk",
+   "title": "Norilsk",
+   "start": 66.96,
+   "end": 120.04
+  },
+  {
+   "id": "moscow",
+   "title": "Moscow",
+   "start": 120.04,
+   "end": 171.12
+  },
+  {
+   "id": "paris",
+   "title": "Paris",
+   "start": 171.12,
+   "end": 206.4
+  },
+  {
+   "id": "hongkong",
+   "title": "Hong Kong",
+   "start": 206.4,
+   "end": 242.14
+  },
+  {
+   "id": "newyork",
+   "title": "New York",
+   "start": 242.14,
+   "end": 317.94
+  },
+  {
+   "id": "travels",
+   "title": "Puerto Escondido & beyond",
+   "start": 317.94,
+   "end": 398.54
+  },
+  {
+   "id": "liora",
+   "title": "Liora",
+   "start": 398.54,
+   "end": 437.98
+  },
+  {
+   "id": "finale",
+   "title": "Valeriya",
+   "start": 437.98,
+   "end": 567.3
+  }
+ ],
+ "items": [
+  {
+   "type": "sting",
+   "id": "sting_intro",
+   "src": "tribute_intro_jingle_video_7s.mp4",
+   "start": 0.0,
+   "duration": 7.0,
+   "section": "open"
+  },
+  {
+   "type": "clip",
+   "id": "c01",
+   "video": "v37",
+   "videoId": "8187491",
+   "submitter": "",
+   "label": "Valeriya's niece",
+   "src": "https://tribute-production-encode.b-cdn.net/19/abeb9515794bea9584ea426a251b7e/113883.mp4",
+   "trimStart": 0.0,
+   "trimEnd": 5.52,
+   "start": 7.0,
+   "duration": 5.52,
+   "text": "",
+   "section": "open",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -13.8,
+    "clipLufs": -12.8,
+    "targetLufs": -16.0,
+    "gainDb": 2.8,
+    "trimDb": 6.0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c02",
+   "video": "v37",
+   "videoId": "8187491",
+   "submitter": "",
+   "label": "Valeriya's niece",
+   "src": "https://tribute-production-encode.b-cdn.net/19/abeb9515794bea9584ea426a251b7e/113883.mp4",
+   "trimStart": 13.28,
+   "trimEnd": 20.0,
+   "start": 12.52,
+   "duration": 6.72,
+   "text": "",
+   "section": "open",
+   "visualOnly": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -13.8,
+    "clipLufs": -13.1,
+    "targetLufs": -16.0,
+    "gainDb": 3.1,
+    "trimDb": 6.0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "slide",
+   "id": "title",
+   "start": 19.24,
+   "duration": 5.0,
+   "section": "open",
+   "props": {
+    "kind": "title",
+    "kicker": "Forty years of",
+    "name_lines": [
+     "Valeriya"
+    ],
+    "subline": "A journey from Norilsk to everywhere"
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c04",
+   "video": "v01",
+   "videoId": "8192731",
+   "submitter": "Liora Eidels",
+   "label": "Liora Eidels",
+   "src": "https://tribute-production-encode.b-cdn.net/6e/e7708ffe664c2d90b13f375bb6f87f/IMG_1058.mp4",
+   "trimStart": 1.76,
+   "trimEnd": 5.92,
+   "start": 24.24,
+   "duration": 4.16,
+   "text": "Valeria, happy birthday, baby.",
+   "section": "intro",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -21.9,
+    "clipLufs": -20.6,
+    "targetLufs": -16.0,
+    "gainDb": 4.6,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c05",
+   "video": "v02",
+   "videoId": "8192682",
+   "submitter": "Anna",
+   "label": "Anna",
+   "src": "https://tribute-production-encode.b-cdn.net/44/d44454dbb0485fad9c0396c518cd35/93065.mp4",
+   "trimStart": 1.52,
+   "trimEnd": 7.04,
+   "start": 28.4,
+   "duration": 5.52,
+   "text": "Лерунька, с днем рождения тебя от всей нашей семьи! Ура!",
+   "section": "intro",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "full",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -19.7,
+    "clipLufs": -19.6,
+    "targetLufs": -16.0,
+    "gainDb": 3.6,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.16,
+     4.5,
+     "Lerunka, happy birthday from our whole family!"
+    ],
+    [
+     4.64,
+     5.14,
+     "Hooray!"
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c06",
+   "video": "v07",
+   "videoId": "8192051",
+   "submitter": "Vitalii",
+   "label": "Vitalii",
+   "src": "https://tribute-production-encode.b-cdn.net/ff/f3d446ff69412ba075df2d37811bff/IMG_0147.mp4",
+   "trimStart": 1.68,
+   "trimEnd": 7.04,
+   "start": 33.92,
+   "duration": 5.36,
+   "text": "Valeria, mi preciosa, mi deliciosa, mi reina. Feliz cumpleaños, mi amor.",
+   "section": "intro",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -19.4,
+    "clipLufs": -21.0,
+    "targetLufs": -16.0,
+    "gainDb": 5.0,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.16,
+     2.98,
+     "Valeria, my precious, my delicious, my queen."
+    ],
+    [
+     3.44,
+     5.3,
+     "Happy birthday, my love."
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c07",
+   "video": "v41",
+   "videoId": "8186447",
+   "submitter": "Marta & Gogas",
+   "label": "Marta & Gogas",
+   "src": "https://tribute-production-encode.b-cdn.net/74/d89cff47ab49ff96eaf5a5c5ce9637/copy_07EDAEE2-202E-4C3B-9A69-4BF07804EDC7.mp4",
+   "trimStart": 0.0,
+   "trimEnd": 2.0,
+   "start": 39.28,
+   "duration": 2.0,
+   "text": "Happy birthday, Olivia.",
+   "section": "intro",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -15.7,
+    "clipLufs": -11.3,
+    "targetLufs": -16.0,
+    "gainDb": -4.7,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c08",
+   "video": "v38",
+   "videoId": "8187134",
+   "submitter": "Gogui",
+   "label": "Gogui",
+   "src": "https://tribute-production-encode.b-cdn.net/fb/d09e29b4094959ace788bea90d7eee/IMG_0378.mp4",
+   "trimStart": 2.4,
+   "trimEnd": 4.44,
+   "start": 41.28,
+   "duration": 2.04,
+   "text": "Hola, mi amiga. Hola, Vale.",
+   "section": "intro",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -19.4,
+    "clipLufs": -15.7,
+    "targetLufs": -16.0,
+    "gainDb": 4.2,
+    "trimDb": 4.5,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.16,
+     1.94,
+     "Hi, my friend. Hi, Vale."
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c09",
+   "video": "v35",
+   "videoId": "8187892",
+   "submitter": "Cielo Andrade",
+   "label": "Cielo Andrade",
+   "src": "https://tribute-production-encode.b-cdn.net/57/b513ab398e4806bc9db5b20d98434c/1000501337.mp4",
+   "trimStart": 1.0,
+   "trimEnd": 3.44,
+   "start": 43.32,
+   "duration": 2.44,
+   "text": "Feliz cumpleaños, grandes bendiciones.",
+   "section": "intro",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -15.8,
+    "clipLufs": -17.0,
+    "targetLufs": -16.0,
+    "gainDb": 1.0,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.0,
+     2.06,
+     "Happy birthday, many blessings."
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c10",
+   "video": "v06",
+   "videoId": "8192139",
+   "submitter": "Alejandro",
+   "label": "Alejandro",
+   "src": "https://tribute-production-encode.b-cdn.net/68/7e971296f9489caa04870899eef296/81692619411__0C518CDA-E31E-4DB8-BCC9-60E52EF4C6EC.mp4",
+   "trimStart": 3.2,
+   "trimEnd": 7.6,
+   "start": 45.76,
+   "duration": 4.4,
+   "text": "Happy fortieth birthday. Welcome to the 4th Floor.",
+   "section": "intro",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -27.6,
+    "clipLufs": -28.7,
+    "targetLufs": -16.0,
+    "gainDb": 12.7,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c11",
+   "video": "v42",
+   "videoId": "8186110",
+   "submitter": "Olga goncharova",
+   "label": "Olga Goncharova",
+   "src": "https://tribute-production-encode.b-cdn.net/2e/5e6e9f729b4ef2a7876b61391fe6ff/IMG_9718.mp4",
+   "trimStart": 7.2,
+   "trimEnd": 12.88,
+   "start": 50.16,
+   "duration": 5.68,
+   "text": "Валерия, поздравляем тебя с новым оборотом вокруг солнца!",
+   "section": "intro",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "full",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -27.8,
+    "clipLufs": -28.6,
+    "targetLufs": -16.0,
+    "gainDb": 12.6,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.16,
+     5.3,
+     "Happy trip around the sun!"
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c12",
+   "video": "v39",
+   "videoId": "8186451",
+   "submitter": "Tia Paulinha & Tio Diogo",
+   "label": "Tia Paulinha & Tio Diogo",
+   "src": "https://tribute-production-encode.b-cdn.net/0a/cc890f4b4b48b9928cda76023d89ed/IMG_2207.mp4",
+   "trimStart": 6.32,
+   "trimEnd": 9.28,
+   "start": 55.84,
+   "duration": 2.96,
+   "text": "Happy birthday, dear Valeria. Have fun.",
+   "section": "intro",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -18.9,
+    "clipLufs": -20.8,
+    "targetLufs": -16.0,
+    "gainDb": 4.8,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c13",
+   "video": "v03",
+   "videoId": "8192681",
+   "submitter": "Misha",
+   "label": "Misha",
+   "src": "https://tribute-production-encode.b-cdn.net/7b/ed0b128d34460587e3bec54930defb/93064.mp4",
+   "trimStart": 0.32,
+   "trimEnd": 8.48,
+   "start": 58.8,
+   "duration": 8.16,
+   "text": "Привет, Лена! С днем рождения! Я Босс! Молокосос!",
+   "section": "intro",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": "1364:1080:122:0",
+   "audio": {
+    "sourceLufs": -10.7,
+    "clipLufs": -10.6,
+    "targetLufs": -16.0,
+    "gainDb": -5.4,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.16,
+     1.7,
+     "Hi, Lera!"
+    ],
+    [
+     2.72,
+     3.7,
+     "Happy birthday!"
+    ],
+    [
+     5.2,
+     6.18,
+     "I'm the boss!"
+    ],
+    [
+     7.28,
+     7.78,
+     "Whippersnapper!"
+    ]
+   ]
+  },
+  {
+   "type": "slide",
+   "id": "s1",
+   "start": 66.96,
+   "duration": 3.2,
+   "section": "norilsk",
+   "props": {
+    "kind": "section",
+    "kicker": "Chapter one",
+    "title": "Norilsk",
+    "stamp": "stamp_norilsk.png"
+   }
+  },
+  {
+   "type": "slide",
+   "id": "m_norilsk",
+   "start": 70.16,
+   "duration": 9.0,
+   "section": "norilsk",
+   "props": {
+    "kind": "montage",
+    "photos": [
+     "p158.jpg",
+     "p162.jpg",
+     "p161.jpg",
+     "p170.jpg",
+     "p169.jpg",
+     "p175.jpg",
+     "p171.jpg"
+    ],
+    "aspects": [
+     0.527,
+     0.75,
+     0.658,
+     0.655,
+     1.778,
+     1.59,
+     0.674
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c16",
+   "video": "v40",
+   "videoId": "8186449",
+   "submitter": "Eleanora and Vladimir",
+   "label": "Eleanora & Vladimir",
+   "src": "https://tribute-production-encode.b-cdn.net/44/3ca1f5b5f44ace93891651336fc05a/IMG_6988.mp4",
+   "trimStart": 38.72,
+   "trimEnd": 58.44,
+   "start": 79.16,
+   "duration": 19.72,
+   "text": "даже, конечно, не верится, вот неужели с того жуткого, жутко морозного Норильского утра было -43, когда я вскочила босыми ногами вон тайки и, по-моему, бежала впереди врачей. Стремительная ты моя.",
+   "section": "norilsk",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -23.2,
+    "clipLufs": -24.4,
+    "targetLufs": -16.0,
+    "gainDb": 8.4,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.19,
+     6.29,
+     "I still can't believe it. Since that terrible,"
+    ],
+    [
+     6.29,
+     10.83,
+     "freezing Norilsk morning, minus 43,"
+    ],
+    [
+     10.83,
+     17.48,
+     "when I jumped up barefoot and, I think, ran ahead of the doctors."
+    ],
+    [
+     17.62,
+     19.4,
+     "My swift one."
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c17",
+   "video": "v40",
+   "videoId": "8186449",
+   "submitter": "Eleanora and Vladimir",
+   "label": "Eleanora & Vladimir",
+   "src": "https://tribute-production-encode.b-cdn.net/44/3ca1f5b5f44ace93891651336fc05a/IMG_6988.mp4",
+   "trimStart": 71.4,
+   "trimEnd": 83.24,
+   "start": 98.88,
+   "duration": 11.84,
+   "text": "эту маленькую девочку, вот такие щеки, круглые глаза черные и так вопросительно на меня смотрит. Кто такой и что нужно?",
+   "section": "norilsk",
+   "visualOnly": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -23.2,
+    "clipLufs": -23.6,
+    "targetLufs": -16.0,
+    "gainDb": 7.6,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.19,
+     8.65,
+     "I remember this little girl: cheeks like this, round black eyes, looking at me so questioningly."
+    ],
+    [
+     8.87,
+     11.44,
+     "“Who are you, and what do you want?”"
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c18",
+   "video": "v36",
+   "videoId": "8187493",
+   "submitter": "",
+   "label": "v36",
+   "src": "https://tribute-production-encode.b-cdn.net/86/82c054708b451d8467b931a36a00ad/113884.mp4",
+   "trimStart": 27.4,
+   "trimEnd": 36.72,
+   "start": 110.72,
+   "duration": 9.32,
+   "text": "Я помню какая ты креативная, но только Вера могла побрить перед академ концертом в музыкальной школе брови и это было классно.",
+   "section": "norilsk",
+   "visualOnly": false,
+   "showNameLabel": false,
+   "fit": "full",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -11.3,
+    "clipLufs": -21.9,
+    "targetLufs": -16.0,
+    "gainDb": 5.9,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.0,
+     3.07,
+     "I remember how creative you were,"
+    ],
+    [
+     3.07,
+     8.93,
+     "but only Lera would shave her eyebrows before a music-school recital. And it was great."
+    ]
+   ]
+  },
+  {
+   "type": "slide",
+   "id": "s2",
+   "start": 120.04,
+   "duration": 3.2,
+   "section": "moscow",
+   "props": {
+    "kind": "section",
+    "kicker": "Chapter two",
+    "title": "Moscow",
+    "stamp": "stamp_moscow.png"
+   }
+  },
+  {
+   "type": "slide",
+   "id": "m_moscow",
+   "start": 123.24,
+   "duration": 8.0,
+   "section": "moscow",
+   "props": {
+    "kind": "montage",
+    "photos": [
+     "p141.jpg",
+     "p173.jpg",
+     "p164.jpg",
+     "p180.jpg"
+    ],
+    "aspects": [
+     1.333,
+     0.614,
+     0.591,
+     0.753
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c21",
+   "video": "v26",
+   "videoId": "8190605",
+   "submitter": "Madina",
+   "label": "Madina",
+   "src": "https://tribute-production-encode.b-cdn.net/da/252489b8fa4a3d9eb82eb0c9e1c366/IMG_2859.mp4",
+   "trimStart": 23.12,
+   "trimEnd": 34.64,
+   "start": 131.24,
+   "duration": 11.52,
+   "text": "Я помню, как я из этих окон смотрела и ждала, когда ты придёшь, чтобы я вытащила тебе бутики и чаёчек. Ты тогда почему-то черный чай пила с молоком.",
+   "section": "moscow",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -21.4,
+    "clipLufs": -21.5,
+    "targetLufs": -16.0,
+    "gainDb": 5.5,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.18,
+     6.84,
+     "I remember watching from these windows, waiting for you, so I could bring you sandwiches"
+    ],
+    [
+     7.98,
+     11.12,
+     "and tea. Back then you drank black tea with milk, for some reason."
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c22",
+   "video": "v25",
+   "videoId": "8190640",
+   "submitter": "Madina",
+   "label": "Madina",
+   "src": "https://tribute-production-encode.b-cdn.net/36/07b3fb1e4f4e8f8180a2d940abbc01/IMG_9237.mp4",
+   "trimStart": 3.92,
+   "trimEnd": 7.44,
+   "start": 142.76,
+   "duration": 3.52,
+   "text": "Хамовники Фрунзенская передает тебе привет.",
+   "section": "moscow",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -24.1,
+    "clipLufs": -23.4,
+    "targetLufs": -16.0,
+    "gainDb": 7.4,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.16,
+     3.14,
+     "Khamovniki and Frunzenskaya say hello!"
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c23",
+   "video": "v04",
+   "videoId": "8192663",
+   "submitter": "",
+   "label": "v04",
+   "src": "https://tribute-production-encode.b-cdn.net/00/d3601244a14db9bca378ce473820bb/115093.mp4",
+   "trimStart": 5.68,
+   "trimEnd": 18.88,
+   "start": 146.28,
+   "duration": 13.2,
+   "text": "Ну для меня всегда будет 20, просто с хорошим опытом. Желаю чтобы года исчислялись только скушанными тортиками и нелепыми селфи,",
+   "section": "moscow",
+   "visualOnly": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -25.4,
+    "clipLufs": -24.9,
+    "targetLufs": -16.0,
+    "gainDb": 8.9,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.08,
+     5.7,
+     "For me you'll always be 20, just with good experience."
+    ],
+    [
+     7.28,
+     12.82,
+     "May your years be counted only in cakes eaten and silly selfies."
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c24",
+   "video": "v29",
+   "videoId": "8189826",
+   "submitter": "Kati",
+   "label": "Kati",
+   "src": "https://tribute-production-media-uploads.tribute.co/t/028196154ce44350958696adca60fe1b/bbcb45a0e9cf4c28b26935092424e66d/81674140374__4245E9AC-1B5A-4684-AE43-4B8E9DFD71C3.mp4",
+   "trimStart": 5.84,
+   "trimEnd": 17.48,
+   "start": 159.48,
+   "duration": 11.64,
+   "text": "Я не думала, честно говоря, что когда-нибудь мы будем праздновать такую цифру, потому что я до сих пор ещё не могу пережить своё 30-летие, 35-летие.",
+   "section": "moscow",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -18.0,
+    "clipLufs": -18.9,
+    "targetLufs": -16.0,
+    "gainDb": 2.9,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.16,
+     6.96,
+     "Honestly, I never thought we'd be celebrating a number like this,"
+    ],
+    [
+     6.96,
+     11.57,
+     "because I still haven't gotten over my 30th… or my 35th."
+    ]
+   ]
+  },
+  {
+   "type": "slide",
+   "id": "s3",
+   "start": 171.12,
+   "duration": 3.2,
+   "section": "paris",
+   "props": {
+    "kind": "section",
+    "kicker": "Chapter three",
+    "title": "Paris",
+    "stamp": "stamp_paris.png"
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c26",
+   "video": "v30",
+   "videoId": "8189330",
+   "submitter": "Yulia Clark",
+   "label": "Yulia Clark",
+   "src": "https://tribute-production-encode.b-cdn.net/34/2215e4eb224eea8f1946e0013e252a/Nov-18-2026-1795017553_6921380.mp4",
+   "trimStart": 0.0,
+   "trimEnd": 13.0,
+   "start": 174.32,
+   "duration": 13.0,
+   "text": "",
+   "section": "paris",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -14.9,
+    "clipLufs": -18.5,
+    "targetLufs": -16.0,
+    "gainDb": 7.5,
+    "trimDb": 5.0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.24,
+     3.46,
+     "Lersik, I wish you all the very best"
+    ]
+   ]
+  },
+  {
+   "type": "slide",
+   "id": "m_paris",
+   "start": 187.32,
+   "duration": 8.0,
+   "section": "paris",
+   "props": {
+    "kind": "montage",
+    "photos": [
+     "p130.jpg",
+     "p128.jpg",
+     "p137.jpg",
+     "p140.jpg"
+    ],
+    "aspects": [
+     0.779,
+     0.75,
+     0.787,
+     0.75
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c28",
+   "video": "v17",
+   "videoId": "8191164",
+   "submitter": "",
+   "label": "v17",
+   "src": "https://tribute-production-encode.b-cdn.net/4c/59fd0e2d53456e86d0c55fd7680b9f/114737.mp4",
+   "trimStart": 46.44,
+   "trimEnd": 57.52,
+   "start": 195.32,
+   "duration": 11.08,
+   "text": "партнерам краем отношения с Парижем не заканчивались и когда-нибудь мы поедем туда с детьми, будем сидеть на веранде, пить шампанское и задать это картошкой фри.",
+   "section": "paris",
+   "visualOnly": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -16.0,
+    "clipLufs": -19.2,
+    "targetLufs": -16.0,
+    "gainDb": 3.2,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.0,
+     5.8,
+     "I'd love our love affair with Paris to never end. Someday we'll go there with the kids,"
+    ],
+    [
+     5.8,
+     10.71,
+     "sit on a veranda, drink champagne and chase it with fries."
+    ]
+   ]
+  },
+  {
+   "type": "slide",
+   "id": "s4",
+   "start": 206.4,
+   "duration": 3.2,
+   "section": "hongkong",
+   "props": {
+    "kind": "section",
+    "kicker": "Chapter four",
+    "title": "Hong Kong",
+    "stamp": "stamp_hongkong.png"
+   }
+  },
+  {
+   "type": "slide",
+   "id": "m_hk",
+   "start": 209.6,
+   "duration": 5.5,
+   "section": "hongkong",
+   "props": {
+    "kind": "montage",
+    "photos": [
+     "p11.jpg",
+     "p15.jpg",
+     "p13.jpg"
+    ],
+    "aspects": [
+     0.751,
+     1.092,
+     1.213
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c31",
+   "video": "v16",
+   "videoId": "8191192",
+   "submitter": "Juanito",
+   "label": "Juanito",
+   "src": "https://tribute-production-encode.b-cdn.net/52/159235f14d40b2990e5cef436561ac/IMG_7542.mp4",
+   "trimStart": 5.52,
+   "trimEnd": 13.08,
+   "start": 215.1,
+   "duration": 7.56,
+   "text": "Te mando un abrazo muy grande desde la ciudad que te echa de menos. Hong Kong, yo también te echo de menos y tengo muchas ganas de ir a conocer a tu hija.",
+   "section": "hongkong",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "full",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -20.2,
+    "clipLufs": -21.8,
+    "targetLufs": -16.0,
+    "gainDb": 5.8,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.16,
+     3.32,
+     "Sending you a big hug from the city that misses you."
+    ],
+    [
+     3.32,
+     7.22,
+     "Hong Kong. I miss you too, and I can't wait to meet your daughter."
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c32",
+   "video": "v20",
+   "videoId": "8191026",
+   "submitter": "Eric Inge",
+   "label": "Eric Inge",
+   "src": "https://tribute-production-encode.b-cdn.net/09/0bd531fa8a4d579d8eb5626db12b6c/IMG_2484.mp4",
+   "trimStart": 10.88,
+   "trimEnd": 19.68,
+   "start": 222.66,
+   "duration": 8.8,
+   "text": "I'm doing this little video to send you my best wishes for your special day, your fortieth birthday.",
+   "section": "hongkong",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -25.2,
+    "clipLufs": -27.1,
+    "targetLufs": -16.0,
+    "gainDb": 11.1,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c33",
+   "video": "v31",
+   "videoId": "8188757",
+   "submitter": "Shakir Dzheyranov",
+   "label": "Shakir Dzheyranov",
+   "src": "https://tribute-production-encode.b-cdn.net/ae/4242dbeb7a4a898815eba78aba8e0b/IMG_5098.mp4",
+   "trimStart": 9.2,
+   "trimEnd": 19.88,
+   "start": 231.46,
+   "duration": 10.68,
+   "text": "I wish you lots of safely chaotic moments. I wish you, well I wish you well made mistakes.",
+   "section": "hongkong",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -20.8,
+    "clipLufs": -19.1,
+    "targetLufs": -16.0,
+    "gainDb": 3.1,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "slide",
+   "id": "s5",
+   "start": 242.14,
+   "duration": 3.2,
+   "section": "newyork",
+   "props": {
+    "kind": "section",
+    "kicker": "Chapter five",
+    "title": "New York",
+    "stamp": "stamp_newyork.png"
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c35",
+   "video": "v08",
+   "videoId": "8191362",
+   "submitter": "",
+   "label": "v08",
+   "src": "https://tribute-production-encode.b-cdn.net/54/a1787dcbd74f7c844064aac93a7c32/114880.mp4",
+   "trimStart": 12.52,
+   "trimEnd": 27.36,
+   "start": 245.34,
+   "duration": 14.84,
+   "text": "j'aurais bien profité pour demander ce numéro d'un mec qui est bien beau gosse de suisse bien gentil comprend pas beaucoup de choses mais ce sera bien pour moi quoi.",
+   "section": "newyork",
+   "visualOnly": false,
+   "showNameLabel": false,
+   "fit": "full",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -21.6,
+    "clipLufs": -21.4,
+    "targetLufs": -16.0,
+    "gainDb": 5.4,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.0,
+     3.59,
+     "…to wish you a happy birthday. But I'd also like to ask for the number"
+    ],
+    [
+     4.6,
+     7.34,
+     "of a really handsome guy from Switzerland."
+    ],
+    [
+     9.09,
+     14.46,
+     "Very sweet, doesn't understand much, but he'd be perfect for me."
+    ]
+   ]
+  },
+  {
+   "type": "slide",
+   "id": "m_ny",
+   "start": 260.18,
+   "duration": 8.0,
+   "section": "newyork",
+   "props": {
+    "kind": "montage",
+    "photos": [
+     "p21.jpg",
+     "p28.jpg",
+     "p12.jpg",
+     "p09.jpg",
+     "p42.jpg"
+    ],
+    "aspects": [
+     0.954,
+     0.856,
+     0.751,
+     0.751,
+     0.75
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c37",
+   "video": "v15",
+   "videoId": "8191284",
+   "submitter": "Marylou",
+   "label": "Marylou",
+   "src": "https://tribute-production-encode.b-cdn.net/e3/9ac08fcbe94c0d9fe63f4b34b9d1b3/IMG_5867.mp4",
+   "trimStart": 1.68,
+   "trimEnd": 6.8,
+   "start": 268.18,
+   "duration": 5.12,
+   "text": "Hey, sexy mama. Yeah. I wish you a happy birthday.",
+   "section": "newyork",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -23.4,
+    "clipLufs": -19.9,
+    "targetLufs": -16.0,
+    "gainDb": 3.9,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c38",
+   "video": "v15",
+   "videoId": "8191284",
+   "submitter": "Marylou",
+   "label": "Marylou",
+   "src": "https://tribute-production-encode.b-cdn.net/e3/9ac08fcbe94c0d9fe63f4b34b9d1b3/IMG_5867.mp4",
+   "trimStart": 24.12,
+   "trimEnd": 33.44,
+   "start": 273.3,
+   "duration": 9.32,
+   "text": "It's it's, it it crushes my heart a little thinking I'm not here today with you to hug you and, and give you my love and my tenderness.",
+   "section": "newyork",
+   "visualOnly": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -23.4,
+    "clipLufs": -24.9,
+    "targetLufs": -16.0,
+    "gainDb": 8.9,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c39",
+   "video": "v44",
+   "videoId": "8193252",
+   "submitter": "Oleg",
+   "label": "Oleg",
+   "src": "https://tribute-production-encode.b-cdn.net/66/1f53a51ec04c2785a03d634cfcd87e/IMG_1610.mp4",
+   "trimStart": 52.36,
+   "trimEnd": 61.28,
+   "start": 282.62,
+   "duration": 8.92,
+   "text": "Да, постоянно лови волну. Да, и чтобы рядом были классные люди, которые поддерживают, поднимают настроение.",
+   "section": "newyork",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "full",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -22.9,
+    "clipLufs": -29.4,
+    "targetLufs": -16.0,
+    "gainDb": 13.4,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.17,
+     2.67,
+     "Always catch the wave."
+    ],
+    [
+     2.98,
+     8.55,
+     "And may there always be great people around you who support you and lift your spirits."
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c40",
+   "video": "v49",
+   "videoId": "8195621",
+   "submitter": "Nina Bulatskaya",
+   "label": "Nina Bulatskaya",
+   "src": "https://tribute-production-encode.b-cdn.net/8e/6e960c42854c9cbd35b5f89fdd97cb/IMG_6338.mp4",
+   "trimStart": 1.84,
+   "trimEnd": 11.68,
+   "start": 291.54,
+   "duration": 9.84,
+   "text": "Happy birthday, my all your dreams come to. Я тебя очень люблю и очень рада, что ты есть в моей жизни. С днем рождения!",
+   "section": "newyork",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -32.1,
+    "clipLufs": -33.1,
+    "targetLufs": -16.0,
+    "gainDb": 16.0,
+    "trimDb": 5.0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.16,
+     4.42,
+     "Happy birthday, may all your dreams come true."
+    ],
+    [
+     4.56,
+     8.42,
+     "I love you so much, and I'm so glad you're in my life."
+    ],
+    [
+     8.48,
+     9.46,
+     "Happy birthday!"
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c41",
+   "video": "v47",
+   "videoId": "8195728",
+   "submitter": "Irena Kukhta",
+   "label": "Irena Kukhta",
+   "src": "https://tribute-production-encode.b-cdn.net/5d/fb237a3a2e4d00b65fd987044d3818/IMG_0220.mp4",
+   "trimStart": 0.0,
+   "trimEnd": 16.56,
+   "start": 301.38,
+   "duration": 16.56,
+   "text": "Так, кому исполняется 40 лет? Нашей красавице Лере? Ты выглядишь шикарно, я очень горжусь тобой. С днем рождения, я тебя очень люблю, и то, что ты стала мамой, для меня, кажется, это самый лучший подарок.",
+   "section": "newyork",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -24.3,
+    "clipLufs": -23.4,
+    "targetLufs": -16.0,
+    "gainDb": 7.4,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.0,
+     5.94,
+     "So, who's turning 40? Our beautiful Lera?"
+    ],
+    [
+     6.0,
+     8.8,
+     "You look gorgeous. I'm so proud of you."
+    ],
+    [
+     8.8,
+     12.42,
+     "Happy birthday, I love you so much,"
+    ],
+    [
+     12.64,
+     16.18,
+     "and you becoming a mom, to me, feels like the very best gift."
+    ]
+   ]
+  },
+  {
+   "type": "slide",
+   "id": "s6",
+   "start": 317.94,
+   "duration": 3.2,
+   "section": "travels",
+   "props": {
+    "kind": "section",
+    "kicker": "Chapter six",
+    "title": "Puerto Escondido & beyond",
+    "stamp": "stamp_puerto.png"
+   }
+  },
+  {
+   "type": "slide",
+   "id": "m_travel",
+   "start": 321.14,
+   "duration": 8.0,
+   "section": "travels",
+   "props": {
+    "kind": "montage",
+    "photos": [
+     "p17.jpg",
+     "p19.jpg",
+     "p186.jpg",
+     "p16.jpg",
+     "p184.jpg"
+    ],
+    "aspects": [
+     1.073,
+     1.531,
+     1.333,
+     1.037,
+     0.75
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c44",
+   "video": "v21",
+   "videoId": "8191009",
+   "submitter": "",
+   "label": "Rodo",
+   "src": "https://tribute-production-encode.b-cdn.net/42/bf1741d82447d8ac62bc152d5bf743/114720.mp4",
+   "trimStart": 17.88,
+   "trimEnd": 26.72,
+   "start": 329.14,
+   "duration": 8.84,
+   "text": "We saw each other, I was helping you getting off the floor because you had a very bad fresh injury in your leg. It was horrible.",
+   "section": "travels",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -21.4,
+    "clipLufs": -25.4,
+    "targetLufs": -16.0,
+    "gainDb": 9.4,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "slide",
+   "id": "m_injury",
+   "start": 337.98,
+   "duration": 5.5,
+   "section": "travels",
+   "props": {
+    "kind": "montage",
+    "photos": [
+     "p50.jpg",
+     "p54.jpg",
+     "p60.jpg"
+    ],
+    "aspects": [
+     0.75,
+     0.462,
+     1.942
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c46",
+   "video": "v21",
+   "videoId": "8191009",
+   "submitter": "",
+   "label": "Rodo",
+   "src": "https://tribute-production-encode.b-cdn.net/42/bf1741d82447d8ac62bc152d5bf743/114720.mp4",
+   "trimStart": 34.2,
+   "trimEnd": 46.04,
+   "start": 343.48,
+   "duration": 11.84,
+   "text": "Right? We were having a blast, out there trying. We're not the best, but we were out there. Right? I've seen you skate. Right? But I've never actually saw you scared. And that was very powerful to me.",
+   "section": "travels",
+   "visualOnly": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -21.4,
+    "clipLufs": -20.5,
+    "targetLufs": -16.0,
+    "gainDb": 4.5,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c47",
+   "video": "v34",
+   "videoId": "8188114",
+   "submitter": "Claudio Marquez",
+   "label": "Claudio Marquez",
+   "src": "https://tribute-production-encode.b-cdn.net/bb/7d7bac40064c2987d3eb0e4ef870a4/IMG_4257.mp4",
+   "trimStart": 27.92,
+   "trimEnd": 38.24,
+   "start": 355.32,
+   "duration": 10.32,
+   "text": "Let's let's make plans. We go to the Russian Banya. We go surfing. And we hang out and get some tan.",
+   "section": "travels",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -17.9,
+    "clipLufs": -17.3,
+    "targetLufs": -16.0,
+    "gainDb": 1.3,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c48",
+   "video": "v07",
+   "videoId": "8192051",
+   "submitter": "Vitalii",
+   "label": "Vitalii",
+   "src": "https://tribute-production-encode.b-cdn.net/ff/f3d446ff69412ba075df2d37811bff/IMG_0147.mp4",
+   "trimStart": 10.32,
+   "trimEnd": 15.28,
+   "start": 365.64,
+   "duration": 4.96,
+   "text": "Porque, Puerto Rico, cuidado, la reina está aquí.",
+   "section": "travels",
+   "visualOnly": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -19.4,
+    "clipLufs": -16.9,
+    "targetLufs": -16.0,
+    "gainDb": 0.9,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.16,
+     4.89,
+     "Because, Puerto Rico, watch out: the queen is here."
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c49",
+   "video": "v43",
+   "videoId": "8193396",
+   "submitter": "Sandra Keijzer",
+   "label": "Sandra Keijzer",
+   "src": "https://tribute-production-encode.b-cdn.net/59/e57fc2f2144472872f29642630308d/IMG_9351.mp4",
+   "trimStart": 6.72,
+   "trimEnd": 13.44,
+   "start": 370.6,
+   "duration": 6.72,
+   "text": "Happy happy birthday. We love you, and we hope you have a great fortieth.",
+   "section": "travels",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -16.7,
+    "clipLufs": -16.0,
+    "targetLufs": -16.0,
+    "gainDb": 0.0,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "slide",
+   "id": "m_andrade",
+   "start": 377.32,
+   "duration": 5.5,
+   "section": "travels",
+   "props": {
+    "kind": "montage",
+    "photos": [
+     "p101.jpg",
+     "p105.jpg",
+     "p106.jpg"
+    ],
+    "aspects": [
+     0.769,
+     0.998,
+     0.567
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c51",
+   "video": "v32",
+   "videoId": "8188340",
+   "submitter": "Jorge Andrade",
+   "label": "Jorge Andrade",
+   "src": "https://tribute-production-encode.b-cdn.net/a1/9469f071584c5084b58fd916cbc574/IMG_2658.mp4",
+   "trimStart": 57.32,
+   "trimEnd": 73.04,
+   "start": 382.82,
+   "duration": 15.72,
+   "text": "So couple of dad jokes. You're not 40. You're 18 plus 22 of knowledge and experience. Right? And do you know how you know you're 40? Because your back goes out more than you do.",
+   "section": "travels",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -23.7,
+    "clipLufs": -23.7,
+    "targetLufs": -16.0,
+    "gainDb": 7.7,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "slide",
+   "id": "s7",
+   "start": 398.54,
+   "duration": 3.2,
+   "section": "liora",
+   "props": {
+    "kind": "section",
+    "kicker": "Chapter seven",
+    "title": "Liora",
+    "drawn": {
+     "shape": "rect",
+     "top": "WELCOME",
+     "main": "LIORA",
+     "bottom": "★ 2026 ★",
+     "color": "#b8573b"
+    }
+   }
+  },
+  {
+   "type": "slide",
+   "id": "m_liora",
+   "start": 401.74,
+   "duration": 8.0,
+   "section": "liora",
+   "props": {
+    "kind": "montage",
+    "photos": [
+     "p83.jpg",
+     "p38.jpg",
+     "p85.jpg",
+     "p43.jpg",
+     "p36.jpg"
+    ],
+    "aspects": [
+     0.75,
+     0.75,
+     0.75,
+     0.75,
+     0.75
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c54",
+   "video": "v40",
+   "videoId": "8186449",
+   "submitter": "Eleanora and Vladimir",
+   "label": "Eleanora & Vladimir",
+   "src": "https://tribute-production-encode.b-cdn.net/44/3ca1f5b5f44ace93891651336fc05a/IMG_6988.mp4",
+   "trimStart": 84.08,
+   "trimEnd": 94.36,
+   "start": 409.74,
+   "duration": 10.28,
+   "text": "А теперь уже у тебя у самой такая же щекастая девочка, тоже с круглыми глазами, тоже, наверное, на тебя вопросительно смотрит.",
+   "section": "liora",
+   "visualOnly": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -23.2,
+    "clipLufs": -24.5,
+    "targetLufs": -16.0,
+    "gainDb": 8.5,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.19,
+     6.45,
+     "And now you have your own chubby-cheeked girl,"
+    ],
+    [
+     6.45,
+     9.97,
+     "with round eyes too, probably looking at you just as questioningly."
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c55",
+   "video": "v20",
+   "videoId": "8191026",
+   "submitter": "Eric Inge",
+   "label": "Eric Inge",
+   "src": "https://tribute-production-encode.b-cdn.net/09/0bd531fa8a4d579d8eb5626db12b6c/IMG_2484.mp4",
+   "trimStart": 24.88,
+   "trimEnd": 31.36,
+   "start": 420.02,
+   "duration": 6.48,
+   "text": "I believe you're starting it already very, very well being a mom and being a partner.",
+   "section": "liora",
+   "visualOnly": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -25.2,
+    "clipLufs": -24.3,
+    "targetLufs": -16.0,
+    "gainDb": 8.3,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c56",
+   "video": "v12",
+   "videoId": "8191357",
+   "submitter": "",
+   "label": "v12",
+   "src": "https://tribute-production-encode.b-cdn.net/2b/4c9d61672248c08f85bcdae4dfcf64/114820.mp4",
+   "trimStart": 14.0,
+   "trimEnd": 19.0,
+   "start": 426.5,
+   "duration": 5.0,
+   "text": "",
+   "section": "liora",
+   "visualOnly": true,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -41.9,
+    "clipLufs": -40.8,
+    "targetLufs": -16.0,
+    "gainDb": 0.0,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c57",
+   "video": "v19",
+   "videoId": "8191074",
+   "submitter": "Margarita E",
+   "label": "Margarita E",
+   "src": "https://tribute-production-encode.b-cdn.net/d5/5f33dc3df844b0b9efe5808ceb2118/IMG_5248.mp4",
+   "trimStart": 36.96,
+   "trimEnd": 43.44,
+   "start": 431.5,
+   "duration": 6.48,
+   "text": "Valeria, I send you the biggest hug. I'm so happy for you and for your new family.",
+   "section": "liora",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -22.7,
+    "clipLufs": -21.9,
+    "targetLufs": -16.0,
+    "gainDb": 5.9,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "slide",
+   "id": "s8",
+   "start": 437.98,
+   "duration": 3.2,
+   "section": "finale",
+   "props": {
+    "kind": "section",
+    "kicker": "And above all",
+    "title": "Valeriya",
+    "drawn": {
+     "shape": "circle",
+     "top": "VALERIYA",
+     "main": "40",
+     "bottom": "AND COUNTING",
+     "color": "#4d6b6a"
+    }
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c59",
+   "video": "v31",
+   "videoId": "8188757",
+   "submitter": "Shakir Dzheyranov",
+   "label": "Shakir Dzheyranov",
+   "src": "https://tribute-production-encode.b-cdn.net/ae/4242dbeb7a4a898815eba78aba8e0b/IMG_5098.mp4",
+   "trimStart": 35.2,
+   "trimEnd": 46.84,
+   "start": 441.18,
+   "duration": 11.64,
+   "text": "I know you as a fun, energetic, loving, adventurous, open person. And I I wish you to stay like that and keep sharing it with people around you.",
+   "section": "finale",
+   "visualOnly": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -20.8,
+    "clipLufs": -20.9,
+    "targetLufs": -16.0,
+    "gainDb": 4.9,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c60",
+   "video": "v05",
+   "videoId": "8192593",
+   "submitter": "Inga  Eiriksdottir",
+   "label": "Inga Eiriksdottir",
+   "src": "https://tribute-production-encode.b-cdn.net/4f/b44c36ae9a4a23b5d5a165f34e8c5d/IMG_9127.mp4",
+   "trimStart": 18.52,
+   "trimEnd": 28.28,
+   "start": 452.82,
+   "duration": 9.76,
+   "text": "You are really special and have an amazing presence. So much energy, life force, and, yeah, I'm lucky to be your friend.",
+   "section": "finale",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -22.6,
+    "clipLufs": -21.6,
+    "targetLufs": -16.0,
+    "gainDb": 5.6,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c61",
+   "video": "v40",
+   "videoId": "8186449",
+   "submitter": "Eleanora and Vladimir",
+   "label": "Eleanora & Vladimir",
+   "src": "https://tribute-production-encode.b-cdn.net/44/3ca1f5b5f44ace93891651336fc05a/IMG_6988.mp4",
+   "trimStart": 187.6,
+   "trimEnd": 208.76,
+   "start": 462.58,
+   "duration": 21.16,
+   "text": "Ну и желаю тебе, например, проснуться завтра утром и сказать себе: Черт возьми, да! Я проживаю именно ту жизнь, о которой всегда мечтала. А помнишь, о чем она мечтала, сидя на горшке? В центре? Americanboy, Americanboy уеду с тобой.",
+   "section": "finale",
+   "visualOnly": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -23.2,
+    "clipLufs": -21.4,
+    "targetLufs": -16.0,
+    "gainDb": 5.4,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.18,
+     5.33,
+     "And I wish you could wake up tomorrow and say to yourself:"
+    ],
+    [
+     5.33,
+     11.09,
+     "“Hell yes! I'm living exactly the life I always dreamed of.”"
+    ],
+    [
+     11.55,
+     14.93,
+     "Remember what you dreamed about, sitting on the potty?"
+    ],
+    [
+     17.33,
+     20.79,
+     "♪ American boy, American boy, take me away with you! ♪"
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c62",
+   "video": "v28",
+   "videoId": "8190320",
+   "submitter": "olya",
+   "label": "Olya",
+   "src": "https://tribute-production-encode.b-cdn.net/9c/74d980a837431089d08d218fdbb69e/IMG_3649.mp4",
+   "trimStart": 21.56,
+   "trimEnd": 27.76,
+   "start": 483.74,
+   "duration": 6.2,
+   "text": "Впереди только круче и круче и кайфовее, поэтому на самом деле эта декада новая,",
+   "section": "finale",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -18.8,
+    "clipLufs": -21.0,
+    "targetLufs": -16.0,
+    "gainDb": 5.0,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.19,
+     3.08,
+     "From here it only gets cooler and cooler,"
+    ],
+    [
+     3.94,
+     5.96,
+     "so this new decade is going to be amazing."
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c63",
+   "video": "v46",
+   "videoId": "8194269",
+   "submitter": "",
+   "label": "Olya, Oda & Grusha",
+   "src": "https://tribute-production-encode.b-cdn.net/29/92a8edc35543feb8f315a9187b1fa7/115538.mp4",
+   "trimStart": 15.36,
+   "trimEnd": 25.32,
+   "start": 489.94,
+   "duration": 9.96,
+   "text": "чтобы твои друзья потрясающие всегда были рядом, тусовались, обнимались, устраивали всякие классные совместные вечеринки, чтобы ты никогда не скучала.",
+   "section": "finale",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "full",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -20.0,
+    "clipLufs": -19.3,
+    "targetLufs": -16.0,
+    "gainDb": 3.3,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.18,
+     4.28,
+     "May your amazing friends always be close, hanging out and hugging,"
+    ],
+    [
+     5.78,
+     9.96,
+     "throwing great parties together, so you're never bored."
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c64",
+   "video": "v46",
+   "videoId": "8194269",
+   "submitter": "",
+   "label": "Olya, Oda & Grusha",
+   "src": "https://tribute-production-encode.b-cdn.net/29/92a8edc35543feb8f315a9187b1fa7/115538.mp4",
+   "trimStart": 38.08,
+   "trimEnd": 41.92,
+   "start": 499.9,
+   "duration": 3.84,
+   "text": "Мы тебя любим! Мы тебя любим!",
+   "section": "finale",
+   "visualOnly": false,
+   "showNameLabel": false,
+   "fit": "full",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -20.0,
+    "clipLufs": -17.4,
+    "targetLufs": -16.0,
+    "gainDb": 1.4,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.18,
+     1.24,
+     "We love you!"
+    ],
+    [
+     2.65,
+     3.56,
+     "We love you!"
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c65",
+   "video": "v48",
+   "videoId": "8195700",
+   "submitter": "Jo Kessler",
+   "label": "Jo Kessler",
+   "src": "https://tribute-production-encode.b-cdn.net/7d/026ca2a54f4074aa6f5c34a99e515a/IMG_5622.mp4",
+   "trimStart": 0.88,
+   "trimEnd": 13.28,
+   "start": 503.74,
+   "duration": 12.4,
+   "text": "Hi, Valeria. Hi. Happy birthday. We miss you, and we love you so much. And we're sad that we're not with you on your birthday, but, we hope you have a great day, and we can't wait to meet the rest of the gang.",
+   "section": "finale",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "full",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -24.5,
+    "clipLufs": -23.6,
+    "targetLufs": -16.0,
+    "gainDb": 12.6,
+    "trimDb": 5.0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c66",
+   "video": "v48",
+   "videoId": "8195700",
+   "submitter": "Jo Kessler",
+   "label": "Jo Kessler",
+   "src": "https://tribute-production-encode.b-cdn.net/7d/026ca2a54f4074aa6f5c34a99e515a/IMG_5622.mp4",
+   "trimStart": 14.48,
+   "trimEnd": 18.76,
+   "start": 516.14,
+   "duration": 4.28,
+   "text": "And you have some babysitters here, and these fun pups maybe will join.",
+   "section": "finale",
+   "visualOnly": false,
+   "showNameLabel": false,
+   "fit": "full",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -24.5,
+    "clipLufs": -26.2,
+    "targetLufs": -16.0,
+    "gainDb": 15.2,
+    "trimDb": 5.0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "slide",
+   "id": "m_valeriya",
+   "start": 520.42,
+   "duration": 9.0,
+   "section": "finale",
+   "props": {
+    "kind": "montage",
+    "photos": [
+     "p14.jpg",
+     "p87.jpg",
+     "p78.jpg",
+     "p72.jpg",
+     "p144.jpg"
+    ],
+    "aspects": [
+     0.563,
+     0.75,
+     0.75,
+     0.563,
+     0.751
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c68",
+   "video": "v18",
+   "videoId": "8191163",
+   "submitter": "Jacqueline Tse",
+   "label": "Jacqueline Tse",
+   "src": "https://tribute-production-encode.b-cdn.net/55/4622a046c446838f45f77797fa4de8/81686195905__9390A27B-39FF-4CBB-B439-5F96E5E97FAB.mp4",
+   "trimStart": 1.04,
+   "trimEnd": 5.76,
+   "start": 529.42,
+   "duration": 4.72,
+   "text": "Happy 40, Valeria. Here is the best decade ever.",
+   "section": "finale",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -31.3,
+    "clipLufs": -32.8,
+    "targetLufs": -16.0,
+    "gainDb": 16.0,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c69",
+   "video": "v41",
+   "videoId": "8186447",
+   "submitter": "Marta & Gogas",
+   "label": "Marta & Gogas",
+   "src": "https://tribute-production-encode.b-cdn.net/74/d89cff47ab49ff96eaf5a5c5ce9637/copy_07EDAEE2-202E-4C3B-9A69-4BF07804EDC7.mp4",
+   "trimStart": 37.32,
+   "trimEnd": 43.16,
+   "start": 534.14,
+   "duration": 5.84,
+   "text": "Here's to you, to, to 40, and to all beautiful things is still to come.",
+   "section": "finale",
+   "visualOnly": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -15.7,
+    "clipLufs": -16.8,
+    "targetLufs": -16.0,
+    "gainDb": 0.8,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c70",
+   "video": "v23",
+   "videoId": "8190990",
+   "submitter": "Marat",
+   "label": "Marat",
+   "src": "https://tribute-production-encode.b-cdn.net/63/11a5d1d1984dceaabcd6c8a5c7dd14/81683732222__2F5B1683-C0BF-4D8B-B645-FECA7789F5F1.mp4",
+   "trimStart": 0.0,
+   "trimEnd": 13.32,
+   "start": 539.98,
+   "duration": 13.32,
+   "text": "",
+   "section": "finale",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -24.9,
+    "clipLufs": -23.1,
+    "targetLufs": -16.0,
+    "gainDb": 7.1,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.0,
+     5.6,
+     "♪ Happy birthday to you, happy birthday to you ♪"
+    ],
+    [
+     5.6,
+     11.55,
+     "♪ Happy birthday, dear Valeria ♪"
+    ],
+    [
+     11.55,
+     13.31,
+     "♪ Happy birthday to you! ♪"
+    ]
+   ]
+  },
+  {
+   "type": "slide",
+   "id": "end",
+   "start": 553.3,
+   "duration": 4.0,
+   "section": "finale",
+   "props": {
+    "kind": "end",
+    "line1": "Happy 40th, Valeriya",
+    "line2": "The best is yet to come"
+   }
+  },
+  {
+   "type": "sting",
+   "id": "sting_outro",
+   "src": "tribute_outro_jingle_video_10s.mp4",
+   "start": 557.3,
+   "duration": 10.0,
+   "section": "finale"
+  }
+ ],
+ "music": {
+  "tracks": [
+   {
+    "file": "niece_piano.mp3",
+    "title": "Niece's piano (from v37)",
+    "from": "title"
+   },
+   {
+    "file": "Spring_In_My_Step_128k.mp3",
+    "title": "Spring In My Step",
+    "from": "c06"
+   },
+   {
+    "file": "As_We_Go_128k.mp3",
+    "title": "As We Go",
+    "from": "s1"
+   },
+   {
+    "file": "The_Bluest_Star_128k.mp3",
+    "title": "The Bluest Star",
+    "from": "s3"
+   },
+   {
+    "file": "Silver_Lakes_128k.mp3",
+    "title": "Silver Lakes",
+    "from": "s4"
+   },
+   {
+    "file": "Water_Lily_128k.mp3",
+    "title": "Water Lily",
+    "from": "s6"
+   },
+   {
+    "file": "Golden_Days_128k.mp3",
+    "title": "Golden Days",
+    "from": "s7"
+   },
+   {
+    "file": "Open_Highway_128k.mp3",
+    "title": "Open Highway",
+    "from": "s8"
+   }
+  ],
+  "openLufs": -18,
+  "duckDb": -19,
+  "rampDownSec": 0.6,
+  "rampUpSec": 0.7,
+  "crossfadeSec": 2.5,
+  "masterLimiter": 0.89,
+  "targetLufs": -16,
+  "endAt": null,
+  "resumeAt": null,
+  "off": [
+   "c01",
+   "c02"
+  ]
+ },
+ "unusedSubmissions": [
+  {
+   "video": "v09",
+   "videoId": "8191360",
+   "reason": "Silent archive clip of Valeriya walking through a house; no message"
+  },
+  {
+   "video": "v10",
+   "videoId": "8191359",
+   "reason": "Dark night party footage; no message"
+  },
+  {
+   "video": "v11",
+   "videoId": "8191358",
+   "reason": "Almost black night footage from a car"
+  },
+  {
+   "video": "v13",
+   "videoId": "8191354",
+   "reason": "Duplicate of v08"
+  },
+  {
+   "video": "v14",
+   "videoId": "8191353",
+   "reason": "Shorter version of the v08 archive clip"
+  },
+  {
+   "video": "v22",
+   "videoId": "8190993",
+   "reason": "Unnamed generic Portuguese video essay (4000 weeks); not a personal message"
+  },
+  {
+   "video": "v24",
+   "videoId": "8190652",
+   "reason": "Madina's same Frunzenskaya memory; v26 and v25 used instead"
+  },
+  {
+   "video": "v27",
+   "videoId": "8190582",
+   "reason": "Madina's child asking her age; Madina already appears twice"
+  },
+  {
+   "video": "v33",
+   "videoId": "8188119",
+   "reason": "Silent skateboarding clip; dropped for length (Claudio appears in v34)"
+  },
+  {
+   "video": "v45",
+   "videoId": "8193102",
+   "reason": "Margarita: a 1.6 s silent clip with no message"
+  }
+ ]
+}

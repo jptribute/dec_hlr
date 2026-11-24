@@ -1,0 +1,10 @@
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 6:44.32 (target 6:15.00 to 6:45.00)
+PASS  everyone appears: 33 of 33
+NOTE  not used: v01 (8181321) Silent animated card (Tom / Best wishes / Enjoy!), no submitter name
+NOTE  not used: v02 (8179376) Same silent animated card in pink, no submitter name
+PASS  no black frames over 0.6 s
+PASS  no unexpected silences over 0.7 s
+PASS  loudness -16.2 LUFS integrated (target -16)
+PASS  true peak -0.6 dBFS (at most -0.3, so the AAC encode doesn't clip)
+PASS  every speaker audible: clip medians -19.8 to -14.4 LUFS

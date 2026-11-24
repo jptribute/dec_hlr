@@ -1,0 +1,65 @@
+[
+ {
+  "file": "/home/jonnatan/hlr/lindsay-lecour/work/00_sting_intro.mkv",
+  "type": "sting",
+  "id": "sting_intro",
+  "section": "open",
+  "dur": 7.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/lindsay-lecour/work/01_title.mkv",
+  "type": "slide",
+  "id": "title",
+  "section": "open",
+  "dur": 5.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/lindsay-lecour/work/02_c02.mkv",
+  "type": "speech",
+  "id": "c02",
+  "section": "open",
+  "dur": 17.28
+ },
+ {
+  "file": "/home/jonnatan/hlr/lindsay-lecour/work/03_m1.mkv",
+  "type": "slide",
+  "id": "m1",
+  "section": "m1",
+  "dur": 90.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/lindsay-lecour/work/04_c04.mkv",
+  "type": "speech",
+  "id": "c04",
+  "section": "juan",
+  "dur": 44.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/lindsay-lecour/work/05_m2.mkv",
+  "type": "slide",
+  "id": "m2",
+  "section": "m2",
+  "dur": 84.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/lindsay-lecour/work/06_c06.mkv",
+  "type": "speech",
+  "id": "c06",
+  "section": "closing",
+  "dur": 82.8
+ },
+ {
+  "file": "/home/jonnatan/hlr/lindsay-lecour/work/07_end.mkv",
+  "type": "slide",
+  "id": "end",
+  "section": "closing",
+  "dur": 4.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/lindsay-lecour/work/08_sting_outro.mkv",
+  "type": "sting",
+  "id": "sting_outro",
+  "section": "closing",
+  "dur": 10.0
+ }
+]

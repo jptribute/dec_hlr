@@ -1,0 +1,536 @@
+{
+  "targetSec": 420,
+  "toleranceSec": 20,
+  "names": {
+    "v01": "Ramona Fullmer",
+    "v02": "Ruthie Ford",
+    "v03": "Casey Lozina",
+    "v04": "Marty Hatcher",
+    "v06": "Eric",
+    "v07": "Randy",
+    "v08": "Aria Almond",
+    "v09": "Shay Hulser",
+    "v10": "Adriana",
+    "v11": "Peter",
+    "v12": "Judith",
+    "v13": "Jennifer",
+    "v14": "Nancy",
+    "v15": "Stuart",
+    "v16": "Sandy",
+    "v18": "Ginger",
+    "v19": "Zach",
+    "v20": "The Fowler’s",
+    "v21": "Lily + Jay + George",
+    "v22": "David Furnish",
+    "v23": "Gretchen",
+    "v24": "Toñito",
+    "v25": "Rita",
+    "v26": "Olega",
+    "v27": "Zach",
+    "v28": "Finn",
+    "v30": "Barb",
+    "v31": "Adrian",
+    "v32": "Andi",
+    "v33": "Sharon",
+    "v34": "Tanya",
+    "v35": "Mike Furimsky",
+    "v36": "Mike",
+    "v37": "Nell Cariola",
+    "v38": "John",
+    "v39": "Susan and Robert Bell",
+    "v41": "Kathe",
+    "v42": "Nancy",
+    "v43": "Anna",
+    "v44": "Rod",
+    "v45": "Eric and Kerry",
+    "v46": "Frank Imburgio",
+    "v47": "Sue Bach",
+    "v48": "Darrell Bach"
+  },
+  "sections": {
+    "intro": "Hellos",
+    "s1": "Part I: The man we know",
+    "s2": "Part II: Stories and memories",
+    "closing": "Part III: Here's to many, many more"
+  },
+  "edl": [
+    [
+      "sting",
+      "intro"
+    ],
+    [
+      "slide",
+      "title",
+      5.0
+    ],
+    [
+      "section",
+      "intro"
+    ],
+    [
+      "clip",
+      "v45",
+      6.9,
+      13.15
+    ],
+    [
+      "clip",
+      "v03",
+      0.7,
+      3.2
+    ],
+    [
+      "clip",
+      "v38",
+      2.7,
+      8.5
+    ],
+    [
+      "clip",
+      "v27",
+      2.8,
+      4.6
+    ],
+    [
+      "clip",
+      "v04",
+      0.4,
+      2.2
+    ],
+    [
+      "clip",
+      "v24",
+      0.0,
+      4.3
+    ],
+    [
+      "clip",
+      "v15",
+      0.1,
+      4.6
+    ],
+    [
+      "clip",
+      "v25",
+      0.5,
+      2.5
+    ],
+    [
+      "clip",
+      "v19",
+      0.8,
+      2.3
+    ],
+    [
+      "clip",
+      "v34",
+      12.8,
+      22.0
+    ],
+    [
+      "clip",
+      "v14",
+      12.8,
+      15.8
+    ],
+    [
+      "section",
+      "s1"
+    ],
+    [
+      "slide",
+      "s1",
+      4.0
+    ],
+    [
+      "clip",
+      "v23",
+      20.5,
+      31.2
+    ],
+    [
+      "clip",
+      "v38",
+      69.9,
+      79.7
+    ],
+    [
+      "clip",
+      "v44",
+      12.7,
+      26.7
+    ],
+    [
+      "clip",
+      "v16",
+      27.4,
+      37.3
+    ],
+    [
+      "clip",
+      "v14",
+      40.9,
+      53.0
+    ],
+    [
+      "clip",
+      "v43",
+      5.2,
+      11.1
+    ],
+    [
+      "clip",
+      "v18",
+      28.0,
+      35.5
+    ],
+    [
+      "clip",
+      "v22",
+      24.1,
+      30.7
+    ],
+    [
+      "clip",
+      "v01",
+      68.9,
+      79.0
+    ],
+    [
+      "clip",
+      "v11",
+      29.1,
+      36.1
+    ],
+    [
+      "clip",
+      "v46",
+      6.1,
+      12.4
+    ],
+    [
+      "section",
+      "s2"
+    ],
+    [
+      "slide",
+      "s2",
+      4.0
+    ],
+    [
+      "clip",
+      "v35",
+      9.2,
+      18.5
+    ],
+    [
+      "clip",
+      "v47",
+      3.5,
+      13.8
+    ],
+    [
+      "clip",
+      "v33",
+      5.3,
+      14.5
+    ],
+    [
+      "clip",
+      "v33",
+      22.1,
+      28.1
+    ],
+    [
+      "clip",
+      "v37",
+      8.0,
+      14.4
+    ],
+    [
+      "clip",
+      "v41",
+      19.6,
+      28.3
+    ],
+    [
+      "clip",
+      "v39",
+      35.8,
+      44.8
+    ],
+    [
+      "clip",
+      "v02",
+      29.3,
+      42.4
+    ],
+    [
+      "clip",
+      "v07",
+      20.1,
+      26.4
+    ],
+    [
+      "clip",
+      "v13",
+      51.5,
+      57.0
+    ],
+    [
+      "clip",
+      "v13",
+      71.6,
+      79.4
+    ],
+    [
+      "clip",
+      "v48",
+      10.3,
+      20.3
+    ],
+    [
+      "clip",
+      "v30",
+      1.2,
+      11.4
+    ],
+    [
+      "clip",
+      "v36",
+      17.5,
+      26.9
+    ],
+    [
+      "clip",
+      "v08",
+      7.6,
+      15.5
+    ],
+    [
+      "clip",
+      "v42",
+      35.1,
+      45.7
+    ],
+    [
+      "clip",
+      "v20",
+      17.3,
+      23.1
+    ],
+    [
+      "slide",
+      "message",
+      7.0
+    ],
+    [
+      "clip",
+      "v11",
+      6.2,
+      12.1
+    ],
+    [
+      "slide",
+      "montage",
+      12.0
+    ],
+    [
+      "section",
+      "closing"
+    ],
+    [
+      "slide",
+      "s3",
+      5.0
+    ],
+    [
+      "clip",
+      "v31",
+      0.5,
+      8.3
+    ],
+    [
+      "clip",
+      "v26",
+      20.3,
+      25.3
+    ],
+    [
+      "clip",
+      "v01",
+      89.0,
+      93.9
+    ],
+    [
+      "manual",
+      "v21",
+      0.2,
+      18.0
+    ],
+    [
+      "clip",
+      "v21",
+      27.9,
+      32.9
+    ],
+    [
+      "clip",
+      "v10",
+      0.3,
+      3.0
+    ],
+    [
+      "clip",
+      "v28",
+      14.1,
+      18.4
+    ],
+    [
+      "clip",
+      "v12",
+      23.6,
+      30.5
+    ],
+    [
+      "clip",
+      "v32",
+      11.8,
+      22.0
+    ],
+    [
+      "clip",
+      "v06",
+      0.7,
+      3.0
+    ],
+    [
+      "clip",
+      "v09",
+      1.6,
+      6.2
+    ],
+    [
+      "slide",
+      "end",
+      3.5
+    ],
+    [
+      "sting",
+      "outro"
+    ]
+  ],
+  "slides": {
+    "title": {
+      "kind": "title",
+      "kicker": "Celebrating the 80th birthday of",
+      "name_lines": [
+        "Fred",
+        "Hulser"
+      ],
+      "subline": "With love from family and friends",
+      "photo": "p18.jpg",
+      "art": "art_washes.png",
+      "numeral": "80"
+    },
+    "s1": {
+      "kind": "section",
+      "numeral": "I",
+      "kicker": "Part one",
+      "title": "The man we know",
+      "art": "art_washes.png"
+    },
+    "s2": {
+      "kind": "section",
+      "numeral": "II",
+      "kicker": "Part two",
+      "title": "Stories and memories",
+      "art": "art_washes.png"
+    },
+    "message": {
+      "kind": "message",
+      "kicker": "A note from Theresa & Derek",
+      "text": "Fred asked us to model for his portrait painting group. Hardest $50 we ever had to work for. Happy birthday, and keep on painting!",
+      "art": "art_washes.png"
+    },
+    "montage": {
+      "kind": "montage",
+      "photos": [
+        "p01.jpg",
+        "p08.jpg",
+        "p49.jpg",
+        "p26.jpg"
+      ]
+    },
+    "s3": {
+      "kind": "section",
+      "numeral": "III",
+      "kicker": "Part three",
+      "title": "Here's to many, many more",
+      "photos": [
+        "p26.jpg",
+        "p42.jpg"
+      ]
+    },
+    "end": {
+      "kind": "end",
+      "line1": "Happy 80th, Fred",
+      "line2": "With love from all of us",
+      "art": "art_washes.png"
+    }
+  },
+  "music": [
+    {
+      "file": "Getting_There_128k.mp3",
+      "title": "Getting There"
+    },
+    {
+      "file": "Spring_In_My_Step_128k.mp3",
+      "title": "Spring In My Step",
+      "from": "s1"
+    },
+    {
+      "file": "57_full_human-evolution_0178.mp3",
+      "title": "Human Evolution",
+      "from": "s2"
+    },
+    {
+      "file": "Golden_Days_128k.mp3",
+      "title": "Golden Days",
+      "from": "montage"
+    }
+  ],
+  "musicOff": [
+    "v21",
+    "v32"
+  ],
+  "design": {
+    "mode": "light",
+    "direction": "Painter's studio (Canva A, DAHbkwmRH0c): warm linen field (#eadfc9) with loose cerulean and ochre watercolor washes in the corners, deep navy type, Allura script for the name and section titles over Cormorant Garamond caps and Montserrat; slow push on Fred's sailor-cap portrait, letter-rise reveals",
+    "palette": {
+      "bg": "#efe6d3",
+      "bgDeep": "#e3d6bc",
+      "text": "#1d2b57",
+      "accent": "#c99a24",
+      "highlight": "#b9871a",
+      "muted": "#55688f"
+    },
+    "fonts": {
+      "display": "Cormorant Garamond",
+      "body": "Montserrat",
+      "script": "Allura"
+    }
+  },
+  "gainTrim": {
+    "v13": 4
+  },
+  "unused": {
+    "v05": "Silent designed card (\"Hey Fred / Dad / Opa! You are loved!\") with no submitter name",
+    "v17": "David Furnish's camera was off (black screen, audio only); his second video v22 is used",
+    "v29": "Barb & Mike: a photo slideshow with music and no speech; Barb's own message v30 is used",
+    "v40": "Kathe: a short riddle fragment at night; her message v41 is used"
+  },
+  "_notes": {
+    "v14,v23": "Source audio raised +10 dB in src/videos (originals kept as *.orig.mp4): both hit the +16 dB clip-gain cap and stayed under -20 LUFS"
+  }
+}

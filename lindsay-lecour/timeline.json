@@ -1,0 +1,560 @@
+{
+ "schema": "tribute-hlr-timeline",
+ "version": 1,
+ "tributeId": 430140,
+ "occasion": "Birthday Tribute for Lindsay Lecour",
+ "recipient": "Lindsay Lecour",
+ "fps": 25,
+ "width": 1920,
+ "height": 1080,
+ "durationSec": 344.58,
+ "durationInFrames": 8614,
+ "design": {
+  "mode": "dark",
+  "direction": "Gilded botanical (Canva A, DAHakZHLcKA), rebuilt with the Tribute's own 'L' monogram wreath: deep olive-green field sampled from the monogram (#202e1d), antique gold line art, warm cream type; Cormorant Garamond + Montserrat; wreath draws on with a sweeping mask, faint '50' behind, letter-rise name",
+  "palette": {
+   "bg": "#2a3d25",
+   "bgDeep": "#172314",
+   "text": "#f4ecd8",
+   "accent": "#c9a75f",
+   "highlight": "#d9bb75",
+   "muted": "#bfc4ab"
+  },
+  "fonts": {
+   "display": "Cormorant Garamond",
+   "body": "Montserrat"
+  },
+  "nameLabel": {
+   "position": "bottom-left",
+   "inSec": 0.25,
+   "outSec": 3.6
+  }
+ },
+ "sections": [
+  {
+   "id": "open",
+   "title": "Opening",
+   "start": 12.5,
+   "end": 29.78
+  },
+  {
+   "id": "m1",
+   "title": "Photos I",
+   "start": 29.78,
+   "end": 119.78
+  },
+  {
+   "id": "juan",
+   "title": "Juan's song",
+   "start": 119.78,
+   "end": 163.78
+  },
+  {
+   "id": "m2",
+   "title": "Photos II",
+   "start": 163.78,
+   "end": 247.78
+  },
+  {
+   "id": "closing",
+   "title": "Sarah's closing",
+   "start": 247.78,
+   "end": 344.58
+  }
+ ],
+ "items": [
+  {
+   "type": "sting",
+   "id": "sting_intro",
+   "src": "tribute_intro_jingle_video_7s.mp4",
+   "start": 0.0,
+   "duration": 7.0,
+   "section": "open"
+  },
+  {
+   "type": "slide",
+   "id": "title",
+   "start": 7.0,
+   "duration": 5.5,
+   "section": "open",
+   "props": {
+    "kind": "title",
+    "kicker": "Celebrating fifty years of",
+    "name_lines": [
+     "Lindsay",
+     "Lecour"
+    ],
+    "subline": "With love from family and friends",
+    "art": "wreath_gold.png"
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c02",
+   "video": "v17",
+   "videoId": "8161808",
+   "submitter": "Familia Saravia",
+   "label": "Familia Saravia",
+   "src": "https://tribute-production-encode.b-cdn.net/65/3048d4895c4eda925a27e918333095/IMG_5242.mp4",
+   "trimStart": 0.0,
+   "trimEnd": 17.28,
+   "start": 12.5,
+   "duration": 17.28,
+   "text": "",
+   "section": "open",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -17.5,
+    "clipLufs": -14.9,
+    "targetLufs": -16.0,
+    "gainDb": 2.9,
+    "trimDb": 4,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "slide",
+   "id": "m1",
+   "start": 29.78,
+   "duration": 90.0,
+   "section": "m1",
+   "props": {
+    "kind": "montage",
+    "photos": [
+     "p39.jpg",
+     "p40.jpg",
+     "p04.jpg",
+     "p03.jpg",
+     "p11.jpg",
+     "p12.jpg",
+     "p13.jpg",
+     "p14.jpg",
+     "p10.jpg",
+     "p08.jpg",
+     "p09.jpg",
+     "p05.jpg",
+     "p06.jpg",
+     "p07.jpg",
+     "p15.jpg",
+     "p16.jpg",
+     "p17.jpg",
+     "p26.jpg",
+     "p27.jpg",
+     "p33.jpg",
+     "p35.jpg",
+     "p23.jpg",
+     "p24.jpg",
+     "p25.jpg",
+     "p18.jpg",
+     "p19.jpg",
+     "p20.jpg",
+     "p29.jpg",
+     "p28.jpg",
+     "p30.jpg"
+    ],
+    "aspects": [
+     0.75,
+     0.75,
+     0.75,
+     1.331,
+     1.333,
+     1.333,
+     1.333,
+     1.333,
+     0.75,
+     0.75,
+     1.333,
+     0.75,
+     0.75,
+     1.334,
+     1.333,
+     1.0,
+     1.0,
+     0.75,
+     1.333,
+     0.75,
+     0.75,
+     1.341,
+     0.683,
+     0.764,
+     1.198,
+     1.333,
+     1.333,
+     1.333,
+     1.333,
+     1.361
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c04",
+   "video": "v01",
+   "videoId": "8181316",
+   "submitter": "Juan Ignacio Lecour",
+   "label": "Juan Ignacio Lecour",
+   "src": "https://tribute-production-encode.b-cdn.net/1b/4566bfad404c11a3bf51c5c2661c55/IMG_2131.mp4",
+   "trimStart": 0.0,
+   "trimEnd": 44.0,
+   "start": 119.78,
+   "duration": 44.0,
+   "text": "",
+   "section": "juan",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -15.2,
+    "clipLufs": -15.2,
+    "targetLufs": -16.0,
+    "gainDb": -0.8,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     9.0,
+     12.2,
+     "Your daughter will save mankind"
+    ],
+    [
+     15.6,
+     18.8,
+     "Your son will be a poker star"
+    ],
+    [
+     22.1,
+     25.3,
+     "Your husband is Alt-Right"
+    ],
+    [
+     28.5,
+     32.0,
+     "And Dixie is all he loves"
+    ],
+    [
+     34.7,
+     39.6,
+     "Happy birthday, Lindsay, you're no longer 49"
+    ],
+    [
+     41.3,
+     44.0,
+     "We all know Manuel married up"
+    ]
+   ]
+  },
+  {
+   "type": "slide",
+   "id": "m2",
+   "start": 163.78,
+   "duration": 84.0,
+   "section": "m2",
+   "props": {
+    "kind": "montage",
+    "photos": [
+     "p31.jpg",
+     "p32.jpg",
+     "p21.jpg",
+     "p22.jpg",
+     "p34.jpg",
+     "p36.jpg",
+     "p37.jpg",
+     "p38.jpg",
+     "p41.jpg",
+     "p42.jpg",
+     "p43.jpg",
+     "p44.jpg",
+     "p45.jpg",
+     "p46.jpg",
+     "p47.jpg",
+     "p48.jpg",
+     "p49.jpg",
+     "p50.jpg",
+     "p51.jpg",
+     "p52.jpg",
+     "p53.jpg",
+     "p54.jpg",
+     "p55.jpg",
+     "p58.jpg",
+     "p60.jpg",
+     "p61.jpg",
+     "p59.jpg",
+     "p57.jpg"
+    ],
+    "aspects": [
+     0.75,
+     0.75,
+     0.75,
+     0.75,
+     0.562,
+     0.631,
+     0.637,
+     1.03,
+     0.75,
+     0.803,
+     0.743,
+     0.75,
+     0.75,
+     1.333,
+     0.75,
+     0.914,
+     1.333,
+     1.333,
+     0.75,
+     1.333,
+     0.75,
+     0.75,
+     0.637,
+     1.333,
+     0.75,
+     0.75,
+     0.667,
+     0.75
+    ]
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c06",
+   "video": "v08",
+   "videoId": "8176620",
+   "submitter": "Sarah",
+   "label": "Sarah",
+   "src": "https://tribute-production-encode.b-cdn.net/1f/315bf4c1214eb0a4cc81bec4197884/IMG_8943.mp4",
+   "trimStart": 0.0,
+   "trimEnd": 82.8,
+   "start": 247.78,
+   "duration": 82.8,
+   "text": "Lindsay is 50. I swear it can't be true. She's got more energy than the two of us times two. She's always put together and her house is pristine. I've never seen a home so impossibly clean. She plans every detail while I wing it every day. And somehow keeps everything running her perfectly organized way. She's always in a new outfit looking fabulous head to toe. It's a revolving rental door, a never ending fashion show. She taught me how to play paddle then crushed me with glee. And I trained that competitor so you can blame me. Her husband's from Argentina. Mine's Cuban, you see. But her Spanish is better than Ashley's. How can that be? From Seattle to Surfside, she's brought all her style. And somehow makes hard work look easy all the while. She loves her mountain house, fresh air and a view. And escaping to nature when there's nothing to do. Then there's her beloved Dixie, the dog she adores. Who may be the only one allowed to mess up her floors. She's a yogi, of bookworm, a wonderful mom. But get her on a paddle court and all bets are gone. She's smart and hardworking, but always makes time to play. Suggest a fun adventure, and she's already on her way. She's always up for trying something new no matter how small. And that's one of the many things we love about her most of all. So cheers to your 50. Let the next chapter begin. We love you Lindsay. Now go out there and win.",
+   "section": "closing",
+   "visualOnly": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -22.0,
+    "clipLufs": -22.0,
+    "targetLufs": -16.0,
+    "gainDb": 6.0,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   },
+   "subtitles": [
+    [
+     0.16,
+     2.98,
+     "Lindsay is 50. I swear it can't be true."
+    ],
+    [
+     3.2,
+     5.86,
+     "She's got more energy than the two of us times two."
+    ],
+    [
+     5.92,
+     8.58,
+     "She's always put together and her house is pristine."
+    ],
+    [
+     9.04,
+     11.38,
+     "I've never seen a home so impossibly clean."
+    ],
+    [
+     11.6,
+     14.46,
+     "She plans every detail while I wing it every day,"
+    ],
+    [
+     14.85,
+     18.14,
+     "and somehow keeps everything running her perfectly organized way."
+    ],
+    [
+     18.2,
+     21.91,
+     "She's always in a new outfit, looking fabulous head to toe."
+    ],
+    [
+     22.12,
+     25.27,
+     "It's a revolving rental door, a never-ending fashion show."
+    ],
+    [
+     25.57,
+     28.7,
+     "She taught me how to play paddle, then crushed me with glee."
+    ],
+    [
+     28.93,
+     31.56,
+     "And I trained that competitor, so you can blame me."
+    ],
+    [
+     31.7,
+     34.76,
+     "Her husband's from Argentina. Mine's Cuban, you see."
+    ],
+    [
+     34.9,
+     37.72,
+     "But her Spanish is better than Ashley's. How can that be?"
+    ],
+    [
+     38.58,
+     41.64,
+     "From Seattle to Surfside, she's brought all her style,"
+    ],
+    [
+     41.94,
+     44.95,
+     "and somehow makes hard work look easy all the while."
+    ],
+    [
+     44.95,
+     47.84,
+     "She loves her mountain house, fresh air and a view,"
+    ],
+    [
+     48.47,
+     51.05,
+     "and escaping to nature when there's nothing to do."
+    ],
+    [
+     51.19,
+     53.92,
+     "Then there's her beloved Dixie, the dog she adores,"
+    ],
+    [
+     54.23,
+     56.97,
+     "who may be the only one allowed to mess up her floors."
+    ],
+    [
+     57.27,
+     60.02,
+     "She's a yogi, a bookworm, a wonderful mom."
+    ],
+    [
+     60.08,
+     62.82,
+     "But get her on a paddle court and all bets are gone."
+    ],
+    [
+     62.96,
+     66.18,
+     "She's smart and hardworking, but always makes time to play."
+    ],
+    [
+     66.32,
+     69.22,
+     "Suggest a fun adventure, and she's already on her way."
+    ],
+    [
+     69.44,
+     72.67,
+     "She's always up for trying something new, no matter how small,"
+    ],
+    [
+     72.81,
+     75.95,
+     "and that's one of the many things we love about her most of all."
+    ],
+    [
+     76.02,
+     79.08,
+     "So cheers to your 50. Let the next chapter begin."
+    ],
+    [
+     79.45,
+     82.67,
+     "We love you, Lindsay. Now go out there and win."
+    ]
+   ]
+  },
+  {
+   "type": "slide",
+   "id": "end",
+   "start": 330.58,
+   "duration": 4.0,
+   "section": "closing",
+   "props": {
+    "kind": "end",
+    "line1": "Happy 50th, Lindsay",
+    "line2": "We love you",
+    "art": "wreath_sides.png"
+   }
+  },
+  {
+   "type": "sting",
+   "id": "sting_outro",
+   "src": "tribute_outro_jingle_video_10s.mp4",
+   "start": 334.58,
+   "duration": 10.0,
+   "section": "closing"
+  }
+ ],
+ "music": {
+  "tracks": [
+   {
+    "file": "205_full_clap-tap_0102.mp3",
+    "title": "Clap Tap",
+    "from": "title"
+   },
+   {
+    "file": "212_full_hello-sunshine_0191.mp3",
+    "title": "Hello Sunshine",
+    "from": "m1"
+   },
+   {
+    "file": "184_full_good-people_0151.mp3",
+    "title": "Good People",
+    "from": "m2"
+   },
+   {
+    "file": "12_full_working-solutions_0145.mp3",
+    "title": "Working Solutions",
+    "from": "c06"
+   }
+  ],
+  "openLufs": -18,
+  "duckDb": -19,
+  "rampDownSec": 0.6,
+  "rampUpSec": 0.7,
+  "crossfadeSec": 2.5,
+  "masterLimiter": 0.89,
+  "targetLufs": -16,
+  "endAt": null,
+  "resumeAt": null,
+  "off": [
+   "c02",
+   "c04"
+  ]
+ },
+ "unusedSubmissions": [
+  {
+   "video": "v03",
+   "videoId": "8179305",
+   "reason": "Silent designed card ('Hey Lindsay! You are loved! Happy Birthday') with no submitter name"
+  },
+  {
+   "video": "v16",
+   "videoId": "8162473",
+   "reason": "Duplicate upload of Stephanie Griggs's video (v15)"
+  }
+ ]
+}

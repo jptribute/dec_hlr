@@ -1,0 +1,509 @@
+{
+ "targetSec": 420,
+ "toleranceSec": 15,
+ "names": {
+  "v01": "Katya",
+  "v03": "Giovanni Oliveti",
+  "v04": "Alice Ciobanu",
+  "v05": "Rohan Mehta",
+  "v06": "Riki Masi",
+  "v07": "Vinita Agarwal",
+  "v08": "Samantha Bauer",
+  "v10": "Samantha Bauer",
+  "v11": "Arianna",
+  "v12": "Ray Vasson",
+  "v17": "Anjani",
+  "v18": "Marina Reale",
+  "v19": "Christine Yang",
+  "v20": "Zoe",
+  "v21": "Bella",
+  "v23": "Pramod",
+  "v24": "Mary Aydin",
+  "v25": "Rayaan Teja",
+  "v26": "Nate Blum",
+  "v27": "Vinita Agarwal",
+  "v28": "Reya Mehta",
+  "v29": "Reya Mehta",
+  "v31": "Rumi Mehta",
+  "v32": "Sophia Dugan",
+  "v33": "Issabella Moreno",
+  "v34": "Eva",
+  "v35": "Tina",
+  "v36": "Fiona Foulois"
+ },
+ "noLabel": [
+  "v13",
+  "v14",
+  "v16",
+  "v22"
+ ],
+ "sections": {
+  "intro": "Happy 21st, Mia",
+  "s1": "Part I: Who you are",
+  "s2": "Part II: The memories",
+  "closing": "Part III: Here's to 21"
+ },
+ "edl": [
+  [
+   "sting",
+   "intro"
+  ],
+  [
+   "slide",
+   "title",
+   5.0
+  ],
+  [
+   "section",
+   "intro"
+  ],
+  [
+   "clip",
+   "v18",
+   0.24,
+   2.66
+  ],
+  [
+   "clip",
+   "v20",
+   0.16,
+   2.1
+  ],
+  [
+   "clip",
+   "v25",
+   0.4,
+   2.98
+  ],
+  [
+   "clip",
+   "v22",
+   1.04,
+   3.52
+  ],
+  [
+   "clip",
+   "v36",
+   0.4,
+   3.62
+  ],
+  [
+   "visual",
+   "v26",
+   0.0,
+   2.6
+  ],
+  [
+   "clip",
+   "v28",
+   0.48,
+   2.34
+  ],
+  [
+   "clip",
+   "v10",
+   0.32,
+   8.26
+  ],
+  [
+   "clip",
+   "v24",
+   0.72,
+   4.16
+  ],
+  [
+   "clip",
+   "v07",
+   6.0,
+   8.5
+  ],
+  [
+   "clip",
+   "v25",
+   11.04,
+   13.1
+  ],
+  [
+   "clip",
+   "v07",
+   18.3,
+   22.54
+  ],
+  [
+   "section",
+   "s1"
+  ],
+  [
+   "slide",
+   "s1",
+   4.0
+  ],
+  [
+   "clip",
+   "v06",
+   20.38,
+   33.17
+  ],
+  [
+   "clip",
+   "v33",
+   11.46,
+   18.52
+  ],
+  [
+   "clip",
+   "v20",
+   13.57,
+   22.71
+  ],
+  [
+   "clip",
+   "v12",
+   42.53,
+   57.98
+  ],
+  [
+   "clip",
+   "v36",
+   18.95,
+   27.11
+  ],
+  [
+   "clip",
+   "v19",
+   76.69,
+   87.25
+  ],
+  [
+   "clip",
+   "v32",
+   3.12,
+   8.66
+  ],
+  [
+   "clip",
+   "v06",
+   94.92,
+   108.3
+  ],
+  [
+   "clip",
+   "v11",
+   68.21,
+   71.33
+  ],
+  [
+   "manual",
+   "v14",
+   3.4,
+   5.3
+  ],
+  [
+   "manual",
+   "v14",
+   19.9,
+   24.7
+  ],
+  [
+   "visual",
+   "v16",
+   10.0,
+   15.0
+  ],
+  [
+   "clip",
+   "v13",
+   0.08,
+   4.58
+  ],
+  [
+   "section",
+   "s2"
+  ],
+  [
+   "slide",
+   "s2",
+   4.0
+  ],
+  [
+   "clip",
+   "v23",
+   34.5,
+   48.91
+  ],
+  [
+   "clip",
+   "v18",
+   26.85,
+   30.23
+  ],
+  [
+   "clip",
+   "v21",
+   55.42,
+   63.12
+  ],
+  [
+   "clip",
+   "v05",
+   12.72,
+   20.39
+  ],
+  [
+   "clip",
+   "v25",
+   25.87,
+   32.85
+  ],
+  [
+   "clip",
+   "v31",
+   10.64,
+   17.68
+  ],
+  [
+   "clip",
+   "v06",
+   85.67,
+   94.75
+  ],
+  [
+   "clip",
+   "v04",
+   6.48,
+   17.89
+  ],
+  [
+   "clip",
+   "v21",
+   25.46,
+   36.31
+  ],
+  [
+   "clip",
+   "v34",
+   6.56,
+   20.84
+  ],
+  [
+   "clip",
+   "v35",
+   7.28,
+   12.18
+  ],
+  [
+   "clip",
+   "v12",
+   13.2,
+   28.25
+  ],
+  [
+   "clip",
+   "v05",
+   46.26,
+   56.2
+  ],
+  [
+   "slide",
+   "montage",
+   17.0
+  ],
+  [
+   "section",
+   "closing"
+  ],
+  [
+   "slide",
+   "s3",
+   5.0
+  ],
+  [
+   "clip",
+   "v24",
+   6.0,
+   10.74
+  ],
+  [
+   "clip",
+   "v03",
+   4.56,
+   10.66
+  ],
+  [
+   "clip",
+   "v01",
+   9.2,
+   19.15
+  ],
+  [
+   "clip",
+   "v20",
+   23.02,
+   28.23
+  ],
+  [
+   "clip",
+   "v23",
+   61.17,
+   69.61
+  ],
+  [
+   "clip",
+   "v07",
+   100.5,
+   107.3
+  ],
+  [
+   "clip",
+   "v06",
+   177.23,
+   183.72
+  ],
+  [
+   "clip",
+   "v12",
+   58.28,
+   64.54
+  ],
+  [
+   "clip",
+   "v11",
+   83.86,
+   93.86
+  ],
+  [
+   "clip",
+   "v11",
+   123.3,
+   134.41
+  ],
+  [
+   "clip",
+   "v17",
+   1.84,
+   9.54
+  ],
+  [
+   "clip",
+   "v17",
+   100.81,
+   111.22
+  ],
+  [
+   "clip",
+   "v17",
+   115.09,
+   121.51
+  ],
+  [
+   "slide",
+   "end",
+   3.5
+  ],
+  [
+   "sting",
+   "outro"
+  ]
+ ],
+ "slides": {
+  "title": {
+   "kind": "title",
+   "kicker": "Happy 21st birthday",
+   "name_lines": [
+    "Mia"
+   ],
+   "subline": "With love from London, New York,|Florence and everywhere in between",
+   "photo": "p303.jpg"
+  },
+  "s1": {
+   "kind": "section",
+   "numeral": "I",
+   "kicker": "Part one",
+   "title": "Who you are"
+  },
+  "s2": {
+   "kind": "section",
+   "numeral": "II",
+   "kicker": "Part two",
+   "title": "The memories"
+  },
+  "s3": {
+   "kind": "section",
+   "numeral": "III",
+   "kicker": "Part three",
+   "title": "Here's to 21"
+  },
+  "end": {
+   "kind": "end",
+   "line1": "We love you, Mia",
+   "line2": "Happy 21st birthday"
+  },
+  "montage": {
+   "kind": "montage",
+   "photos": [
+    "p34.jpg",
+    "p38.jpg",
+    "p63.jpg",
+    "p49.jpg",
+    "p36.jpg",
+    "p43.jpg",
+    "p118.jpg",
+    "p116.jpg",
+    "p115.jpg",
+    "p28.jpg",
+    "p97.jpg",
+    "p84.jpg",
+    "p03.jpg"
+   ]
+  }
+ },
+ "music": [
+  {
+   "file": "212_full_hello-sunshine_0191.mp3",
+   "title": "Hello Sunshine"
+  },
+  {
+   "file": "184_full_good-people_0151.mp3",
+   "title": "Good People",
+   "from": "s2"
+  },
+  {
+   "file": "Golden_Days_128k.mp3",
+   "title": "Golden Days",
+   "from": "montage"
+  }
+ ],
+ "musicOff": [
+  "v13",
+  "v14"
+ ],
+ "design": {
+  "mode": "dark",
+  "direction": "Emerald neon (Canva A, DAHbTdOAOzo): deep emerald room with a wet floor, a chartreuse neon '21' that flickers on and reflects below, fine gold flecks drifting; cream Bebas Neue caps, Great Vibes script accents, Montserrat body; Mia in a neon-edged portrait frame",
+  "palette": {
+   "bg": "#0e3d2d",
+   "bgDeep": "#03130d",
+   "text": "#f4ecd6",
+   "accent": "#d4f53c",
+   "highlight": "#d8b25c",
+   "muted": "#a9bfae"
+  },
+  "fonts": {
+   "display": "Bebas Neue",
+   "body": "Montserrat",
+   "script": "Great Vibes"
+  }
+ },
+ "gainTrim": {
+  "v17": 2.5
+ },
+ "unused": {
+  "v02": "Silent designed card (Hey Mia / You are loved / Happy 21st), no submitter name",
+  "v09": "Duplicate of v08 (Samantha Bauer's silent 3:16 AM clip)",
+  "v15": "Duplicate of v14 (toddler home video)",
+  "v30": "Duplicate of v29 (Reya Mehta); Reya appears from v28",
+  "v08": "Silent 3:16 AM clip from Samantha Bauer: no context without sound; her spoken v10 is used",
+  "v29": "Reya's baking take; cut for length, Reya appears from v28",
+  "v27": "Vinita's Mario Kart take; cut for length, Vinita appears from v07"
+ }
+}

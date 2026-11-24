@@ -1,0 +1,351 @@
+{
+ "targetSec": 240,
+ "toleranceSec": 15,
+ "names": {
+  "v02": "Matt Storey",
+  "v03": "Ella",
+  "v04": "Elliot",
+  "v05": "Sean Shirvani",
+  "v06": "Patty and Family",
+  "v07": "Raiden La Rowe",
+  "v08": "Anna Likhacheva",
+  "v09": "Cyndy",
+  "v10": "Nicole La Rowe",
+  "v11": "Adam & Jenny Gershon",
+  "v12": "Jason & Jenny",
+  "v13": "Hayley",
+  "v14": "Nicky Tenpas",
+  "v15": "Jim",
+  "v16": "Pete",
+  "v17": "Vi",
+  "v18": "Dad",
+  "v19": "Cole",
+  "v20": "Ty Phillippay",
+  "v21": "Cathy",
+  "v22": "Thom",
+  "v23": "Tenley Rusnak"
+ },
+ "sections": {
+  "intro": "Intro hellos",
+  "s1": "Part I: What you mean to us",
+  "s2": "Part II: Stories, trips and dance moves",
+  "closing": "Part III: Here's to 53"
+ },
+ "edl": [
+  [
+   "sting",
+   "intro"
+  ],
+  [
+   "slide",
+   "title",
+   5.0
+  ],
+  [
+   "section",
+   "intro"
+  ],
+  [
+   "clip",
+   "v14",
+   1.76,
+   4.58
+  ],
+  [
+   "clip",
+   "v06",
+   2.08,
+   6.98
+  ],
+  [
+   "clip",
+   "v02",
+   1.12,
+   3.78
+  ],
+  [
+   "clip",
+   "v02",
+   8.64,
+   10.98
+  ],
+  [
+   "clip",
+   "v07",
+   0.48,
+   4.18
+  ],
+  [
+   "clip",
+   "v08",
+   3.52,
+   10.9
+  ],
+  [
+   "clip",
+   "v15",
+   1.04,
+   5.78
+  ],
+  [
+   "clip",
+   "v11",
+   0.56,
+   3.2
+  ],
+  [
+   "section",
+   "s1"
+  ],
+  [
+   "slide",
+   "s1",
+   4.0
+  ],
+  [
+   "clip",
+   "v09",
+   1.04,
+   10.5
+  ],
+  [
+   "clip",
+   "v09",
+   67.16,
+   75.64
+  ],
+  [
+   "clip",
+   "v10",
+   14.6,
+   23.73
+  ],
+  [
+   "clip",
+   "v21",
+   10.32,
+   16.2
+  ],
+  [
+   "clip",
+   "v22",
+   3.68,
+   15.18
+  ],
+  [
+   "clip",
+   "v13",
+   18.0,
+   26.09
+  ],
+  [
+   "section",
+   "s2"
+  ],
+  [
+   "slide",
+   "s2",
+   4.0
+  ],
+  [
+   "clip",
+   "v05",
+   4.96,
+   17.12
+  ],
+  [
+   "clip",
+   "v12",
+   15.54,
+   24.52
+  ],
+  [
+   "clip",
+   "v16",
+   4.48,
+   10.42
+  ],
+  [
+   "manual",
+   "v16",
+   64.5,
+   70.0
+  ],
+  [
+   "clip",
+   "v16",
+   93.44,
+   95.62
+  ],
+  [
+   "clip",
+   "v17",
+   15.84,
+   33.91
+  ],
+  [
+   "slide",
+   "montage",
+   12.0
+  ],
+  [
+   "section",
+   "closing"
+  ],
+  [
+   "slide",
+   "s3",
+   4.0
+  ],
+  [
+   "clip",
+   "v23",
+   24.25,
+   27.23
+  ],
+  [
+   "clip",
+   "v04",
+   2.64,
+   6.02
+  ],
+  [
+   "clip",
+   "v18",
+   0.8,
+   8.0
+  ],
+  [
+   "manual",
+   "v20",
+   17.0,
+   28.0
+  ],
+  [
+   "clip",
+   "v09",
+   143.86,
+   146.52
+  ],
+  [
+   "clip",
+   "v19",
+   9.2,
+   13.3
+  ],
+  [
+   "clip",
+   "v03",
+   1.04,
+   8.9
+  ],
+  [
+   "clip",
+   "v10",
+   37.37,
+   52.03
+  ],
+  [
+   "slide",
+   "end",
+   3.5
+  ],
+  [
+   "sting",
+   "outro"
+  ]
+ ],
+ "slides": {
+  "title": {
+   "kind": "title",
+   "kicker": "Happy 53rd birthday",
+   "name_lines": [
+    "Shawn",
+    "La Rowe"
+   ],
+   "subline": "With love from your family and friends",
+   "photo": "p19.jpg"
+  },
+  "s1": {
+   "kind": "section",
+   "numeral": "I",
+   "kicker": "Part one",
+   "title": "What you mean to us"
+  },
+  "s2": {
+   "kind": "section",
+   "numeral": "II",
+   "kicker": "Part two",
+   "title": "Stories, trips|and dance moves"
+  },
+  "montage": {
+   "kind": "montage",
+   "photos": [
+    "p15.jpg",
+    "p03.jpg",
+    "p18.jpg",
+    "p07.jpg",
+    "p20.jpg"
+   ]
+  },
+  "s3": {
+   "kind": "section",
+   "numeral": "III",
+   "kicker": "Part three",
+   "title": "Here's to 53"
+  },
+  "end": {
+   "kind": "end",
+   "line1": "Happy birthday,|Shawn",
+   "line2": "We love you"
+  }
+ },
+ "music": [
+  {
+   "file": "Sunflower_128k.mp3",
+   "title": "Sunflower"
+  },
+  {
+   "file": "116_full_where-we-go-2_0152.mp3",
+   "title": "Where We Go",
+   "from": "s2"
+  },
+  {
+   "file": "As_We_Go_128k.mp3",
+   "title": "As We Go",
+   "from": "montage"
+  }
+ ],
+ "musicOff": [
+  "v16",
+  "v20"
+ ],
+ "design": {
+  "mode": "light",
+  "direction": "Hermosa sunset: warm sand-cream field, espresso type, sunset tangerine and golden-hour accents with a little teal from the cover's balloons; Bricolage Grotesque bold name + DM Sans; light confetti, bouncy letter-rise name, sunny and relaxed",
+  "palette": {
+   "bg": "#fbf3e6",
+   "bgDeep": "#f3e2c9",
+   "text": "#2b2118",
+   "accent": "#e8673c",
+   "highlight": "#d98a1f",
+   "muted": "#7d6b5a"
+  },
+  "fonts": {
+   "display": "Bricolage Grotesque",
+   "body": "DM Sans"
+  },
+  "confetti": [
+   "#e8673c",
+   "#f2a541",
+   "#2f9c95",
+   "#f6c6a8",
+   "#2b2118"
+  ]
+ },
+ "gainTrim": {},
+ "unused": {
+  "v01": "Designed card ('Hey Shawn / You are loved / Happy 53rd Birthday') with no submitter name and no audio"
+ },
+ "masterLimiter": 0.84
+}

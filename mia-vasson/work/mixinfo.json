@@ -1,0 +1,445 @@
+{
+ "segments": [
+  {
+   "id": "sting_intro",
+   "type": "sting",
+   "section": "open",
+   "a": 0.0,
+   "b": 7.0
+  },
+  {
+   "id": "title",
+   "type": "slide",
+   "section": "open",
+   "a": 7.0,
+   "b": 12.0
+  },
+  {
+   "id": "c02",
+   "type": "speech",
+   "section": "intro",
+   "a": 12.0,
+   "b": 14.96
+  },
+  {
+   "id": "c03",
+   "type": "speech",
+   "section": "intro",
+   "a": 14.96,
+   "b": 17.28
+  },
+  {
+   "id": "c04",
+   "type": "speech",
+   "section": "intro",
+   "a": 17.28,
+   "b": 20.240000000000002
+  },
+  {
+   "id": "c05",
+   "type": "speech",
+   "section": "intro",
+   "a": 20.240000000000002,
+   "b": 22.8
+  },
+  {
+   "id": "c06",
+   "type": "speech",
+   "section": "intro",
+   "a": 22.8,
+   "b": 26.560000000000002
+  },
+  {
+   "id": "c07",
+   "type": "visual",
+   "section": "intro",
+   "a": 26.560000000000002,
+   "b": 29.160000000000004
+  },
+  {
+   "id": "c08",
+   "type": "speech",
+   "section": "intro",
+   "a": 29.160000000000004,
+   "b": 31.560000000000002
+  },
+  {
+   "id": "c09",
+   "type": "speech",
+   "section": "intro",
+   "a": 31.560000000000002,
+   "b": 39.96
+  },
+  {
+   "id": "c10",
+   "type": "speech",
+   "section": "intro",
+   "a": 39.96,
+   "b": 43.52
+  },
+  {
+   "id": "c11",
+   "type": "speech",
+   "section": "intro",
+   "a": 43.52,
+   "b": 46.56
+  },
+  {
+   "id": "c12",
+   "type": "speech",
+   "section": "intro",
+   "a": 46.56,
+   "b": 49.160000000000004
+  },
+  {
+   "id": "c13",
+   "type": "speech",
+   "section": "intro",
+   "a": 49.160000000000004,
+   "b": 53.92
+  },
+  {
+   "id": "s1",
+   "type": "slide",
+   "section": "s1",
+   "a": 53.92,
+   "b": 57.92
+  },
+  {
+   "id": "c15",
+   "type": "speech",
+   "section": "s1",
+   "a": 57.92,
+   "b": 71.28
+  },
+  {
+   "id": "c16",
+   "type": "speech",
+   "section": "s1",
+   "a": 71.28,
+   "b": 78.44
+  },
+  {
+   "id": "c17",
+   "type": "speech",
+   "section": "s1",
+   "a": 78.44,
+   "b": 88.0
+  },
+  {
+   "id": "c18",
+   "type": "speech",
+   "section": "s1",
+   "a": 88.0,
+   "b": 103.88
+  },
+  {
+   "id": "c19",
+   "type": "speech",
+   "section": "s1",
+   "a": 103.88,
+   "b": 112.16
+  },
+  {
+   "id": "c20",
+   "type": "speech",
+   "section": "s1",
+   "a": 112.16,
+   "b": 122.84
+  },
+  {
+   "id": "c21",
+   "type": "speech",
+   "section": "s1",
+   "a": 122.84,
+   "b": 128.36
+  },
+  {
+   "id": "c22",
+   "type": "speech",
+   "section": "s1",
+   "a": 128.36,
+   "b": 142.24
+  },
+  {
+   "id": "c23",
+   "type": "speech",
+   "section": "s1",
+   "a": 142.24,
+   "b": 145.28
+  },
+  {
+   "id": "c24",
+   "type": "speech",
+   "section": "s1",
+   "a": 145.28,
+   "b": 147.16
+  },
+  {
+   "id": "c25",
+   "type": "speech",
+   "section": "s1",
+   "a": 147.16,
+   "b": 152.0
+  },
+  {
+   "id": "c26",
+   "type": "visual",
+   "section": "s1",
+   "a": 152.0,
+   "b": 157.0
+  },
+  {
+   "id": "c27",
+   "type": "speech",
+   "section": "s1",
+   "a": 157.0,
+   "b": 161.64
+  },
+  {
+   "id": "s2",
+   "type": "slide",
+   "section": "s2",
+   "a": 161.64,
+   "b": 165.64
+  },
+  {
+   "id": "c29",
+   "type": "speech",
+   "section": "s2",
+   "a": 165.64,
+   "b": 180.35999999999999
+  },
+  {
+   "id": "c30",
+   "type": "speech",
+   "section": "s2",
+   "a": 180.35999999999999,
+   "b": 184.27999999999997
+  },
+  {
+   "id": "c31",
+   "type": "speech",
+   "section": "s2",
+   "a": 184.27999999999997,
+   "b": 192.47999999999996
+  },
+  {
+   "id": "c32",
+   "type": "speech",
+   "section": "s2",
+   "a": 192.47999999999996,
+   "b": 200.67999999999995
+  },
+  {
+   "id": "c33",
+   "type": "speech",
+   "section": "s2",
+   "a": 200.67999999999995,
+   "b": 207.75999999999996
+  },
+  {
+   "id": "c34",
+   "type": "speech",
+   "section": "s2",
+   "a": 207.75999999999996,
+   "b": 215.35999999999996
+  },
+  {
+   "id": "c35",
+   "type": "speech",
+   "section": "s2",
+   "a": 215.35999999999996,
+   "b": 224.47999999999996
+  },
+  {
+   "id": "c36",
+   "type": "speech",
+   "section": "s2",
+   "a": 224.47999999999996,
+   "b": 236.43999999999997
+  },
+  {
+   "id": "c37",
+   "type": "speech",
+   "section": "s2",
+   "a": 236.43999999999997,
+   "b": 247.39999999999998
+  },
+  {
+   "id": "c38",
+   "type": "speech",
+   "section": "s2",
+   "a": 247.39999999999998,
+   "b": 261.91999999999996
+  },
+  {
+   "id": "c39",
+   "type": "speech",
+   "section": "s2",
+   "a": 261.91999999999996,
+   "b": 267.35999999999996
+  },
+  {
+   "id": "c40",
+   "type": "speech",
+   "section": "s2",
+   "a": 267.35999999999996,
+   "b": 282.99999999999994
+  },
+  {
+   "id": "c41",
+   "type": "speech",
+   "section": "s2",
+   "a": 282.99999999999994,
+   "b": 293.47999999999996
+  },
+  {
+   "id": "montage",
+   "type": "slide",
+   "section": "s2",
+   "a": 293.47999999999996,
+   "b": 310.47999999999996
+  },
+  {
+   "id": "s3",
+   "type": "slide",
+   "section": "closing",
+   "a": 310.47999999999996,
+   "b": 315.47999999999996
+  },
+  {
+   "id": "c44",
+   "type": "speech",
+   "section": "closing",
+   "a": 315.47999999999996,
+   "b": 320.43999999999994
+  },
+  {
+   "id": "c45",
+   "type": "speech",
+   "section": "closing",
+   "a": 320.43999999999994,
+   "b": 326.99999999999994
+  },
+  {
+   "id": "c46",
+   "type": "speech",
+   "section": "closing",
+   "a": 326.99999999999994,
+   "b": 337.47999999999996
+  },
+  {
+   "id": "c47",
+   "type": "speech",
+   "section": "closing",
+   "a": 337.47999999999996,
+   "b": 343.11999999999995
+  },
+  {
+   "id": "c48",
+   "type": "speech",
+   "section": "closing",
+   "a": 343.11999999999995,
+   "b": 352.03999999999996
+  },
+  {
+   "id": "c49",
+   "type": "speech",
+   "section": "closing",
+   "a": 352.03999999999996,
+   "b": 358.96
+  },
+  {
+   "id": "c50",
+   "type": "speech",
+   "section": "closing",
+   "a": 358.96,
+   "b": 366.0
+  },
+  {
+   "id": "c51",
+   "type": "speech",
+   "section": "closing",
+   "a": 366.0,
+   "b": 372.84
+  },
+  {
+   "id": "c52",
+   "type": "speech",
+   "section": "closing",
+   "a": 372.84,
+   "b": 383.23999999999995
+  },
+  {
+   "id": "c53",
+   "type": "speech",
+   "section": "closing",
+   "a": 383.23999999999995,
+   "b": 394.91999999999996
+  },
+  {
+   "id": "c54",
+   "type": "speech",
+   "section": "closing",
+   "a": 394.91999999999996,
+   "b": 403.15999999999997
+  },
+  {
+   "id": "c55",
+   "type": "speech",
+   "section": "closing",
+   "a": 403.15999999999997,
+   "b": 413.91999999999996
+  },
+  {
+   "id": "c56",
+   "type": "speech",
+   "section": "closing",
+   "a": 413.91999999999996,
+   "b": 420.52
+  },
+  {
+   "id": "end",
+   "type": "slide",
+   "section": "closing",
+   "a": 420.52,
+   "b": 424.03999999999996
+  },
+  {
+   "id": "sting_outro",
+   "type": "sting",
+   "section": "closing",
+   "a": 424.03999999999996,
+   "b": 434.03999999999996
+  }
+ ],
+ "music": [
+  {
+   "file": "212_full_hello-sunshine_0191.mp3",
+   "title": "Hello Sunshine",
+   "start": 7.0,
+   "end": 164.14,
+   "gainDb": -8.7
+  },
+  {
+   "file": "184_full_good-people_0151.mp3",
+   "title": "Good People",
+   "from": "s2",
+   "start": 161.64,
+   "end": 295.98,
+   "gainDb": -8.4
+  },
+  {
+   "file": "Golden_Days_128k.mp3",
+   "title": "Golden Days",
+   "from": "montage",
+   "start": 293.48,
+   "end": 434.04,
+   "gainDb": -3.8
+  }
+ ],
+ "masterGainDb": 0.6,
+ "start": 7.0,
+ "end": 424.03999999999996
+}

@@ -1,0 +1,10 @@
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 5:44.60 (target 4:45.00 to 6:45.00)
+FAIL  everyone appears: 3 of 20, missing ['Sol Lecour', 'Piti', 'India & Luz', 'Manuel', 'Jonathan Rubenstein', 'Lucia Lecour', 'Jesse Du Bey', 'Katy', 'Elsa bodkin', 'Kerry Donner', 'Renee Tischler', 'Stephanie Griggs', 'Steph Griggs', 'Sol', 'Ana Paula Ruano', 'Amy Small', 'Monika Gehlawat']
+NOTE  not used: v03 (8179305) Silent designed card ('Hey Lindsay! You are loved! Happy Birthday') with no submitter name
+NOTE  not used: v16 (8162473) Duplicate upload of Stephanie Griggs's video (v15)
+PASS  no black frames over 0.6 s
+PASS  no unexpected silences over 0.7 s
+PASS  loudness -16.1 LUFS integrated (target -16)
+PASS  true peak -0.9 dBFS (at most -0.3, so the AAC encode doesn't clip)
+PASS  every speaker audible: clip medians -17.9 to -14.0 LUFS

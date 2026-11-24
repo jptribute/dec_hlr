@@ -1,0 +1,440 @@
+{
+  "targetSec": 420,
+  "toleranceSec": 30,
+  "names": {
+    "v03": "Julia Littmann",
+    "v04": "Connor Morris",
+    "v05": "Amanda Axeen",
+    "v07": "Deb",
+    "v08": "Courtney Woolridge",
+    "v09": "Cliff",
+    "v12": "Jerry",
+    "v14": "The Sperdutes",
+    "v16": "Meghan",
+    "v17": "Mary Ann",
+    "v18": "Annie",
+    "v22": "Tom and Jessica",
+    "v23": "Jess Miller",
+    "v24": "Chris, John & John",
+    "v26": "John Morris III",
+    "v27": "Michael Morris",
+    "v28": "Kim Woolridge",
+    "v29": "Jean Durham",
+    "v30": "Jacob Klapper",
+    "v31": "Thomas Morris",
+    "v34": "Rob Steiner"
+  },
+  "sections": {
+    "intro": "Happy 80th",
+    "s1": "Part I: What you mean to us",
+    "s2": "Part II: Favorite memories",
+    "closing": "Part III: Cheers to eighty years"
+  },
+  "edl": [
+    [
+      "sting",
+      "intro"
+    ],
+    [
+      "slide",
+      "title",
+      5.0
+    ],
+    [
+      "section",
+      "intro"
+    ],
+    [
+      "clip",
+      "v04",
+      0.56,
+      7.78
+    ],
+    [
+      "clip",
+      "v16",
+      0.88,
+      6.02
+    ],
+    [
+      "clip",
+      "v23",
+      1.44,
+      7.86
+    ],
+    [
+      "clip",
+      "v05",
+      1.36,
+      8.42
+    ],
+    [
+      "clip",
+      "v24",
+      7.04,
+      12.18
+    ],
+    [
+      "visual",
+      "v03",
+      0.0,
+      2.2
+    ],
+    [
+      "clip",
+      "v14",
+      1.76,
+      9.3
+    ],
+    [
+      "clip",
+      "v22",
+      3.84,
+      11.38
+    ],
+    [
+      "manual",
+      "v06",
+      0.3,
+      13.3
+    ],
+    [
+      "section",
+      "s1"
+    ],
+    [
+      "slide",
+      "s1",
+      4.0
+    ],
+    [
+      "clip",
+      "v18",
+      5.52,
+      16.89
+    ],
+    [
+      "clip",
+      "v17",
+      102.19,
+      107.33
+    ],
+    [
+      "clip",
+      "v17",
+      110.82,
+      118.12
+    ],
+    [
+      "clip",
+      "v08",
+      11.84,
+      27.02
+    ],
+    [
+      "section",
+      "s2"
+    ],
+    [
+      "slide",
+      "s2",
+      4.0
+    ],
+    [
+      "clip",
+      "v15",
+      21.36,
+      28.02
+    ],
+    [
+      "clip",
+      "v27",
+      4.32,
+      20.54
+    ],
+    [
+      "clip",
+      "v02",
+      40.25,
+      54.06
+    ],
+    [
+      "clip",
+      "v15",
+      138.69,
+      151.81
+    ],
+    [
+      "slide",
+      "montage_silly",
+      15.0
+    ],
+    [
+      "clip",
+      "v34",
+      28.95,
+      44.08
+    ],
+    [
+      "clip",
+      "v07",
+      108.39,
+      117.46
+    ],
+    [
+      "slide",
+      "montage",
+      15.0
+    ],
+    [
+      "slide",
+      "message",
+      7.0
+    ],
+    [
+      "section",
+      "closing"
+    ],
+    [
+      "slide",
+      "s3",
+      4.0
+    ],
+    [
+      "clip",
+      "v29",
+      16.91,
+      22.68
+    ],
+    [
+      "clip",
+      "v28",
+      14.29,
+      21.82
+    ],
+    [
+      "manual",
+      "v21",
+      3.0,
+      28.34
+    ],
+    [
+      "clip",
+      "v20",
+      7.28,
+      14.1
+    ],
+    [
+      "clip",
+      "v26",
+      0.56,
+      3.94
+    ],
+    [
+      "clip",
+      "v30",
+      2.08,
+      20.25
+    ],
+    [
+      "clip",
+      "v12",
+      6.56,
+      15.85
+    ],
+    [
+      "clip",
+      "v09",
+      1.52,
+      6.66
+    ],
+    [
+      "clip",
+      "v13",
+      6.48,
+      11.77
+    ],
+    [
+      "clip",
+      "v35",
+      19.02,
+      28.09
+    ],
+    [
+      "clip",
+      "v32",
+      15.54,
+      26.29
+    ],
+    [
+      "clip",
+      "v11",
+      53.49,
+      62.55
+    ],
+    [
+      "slide",
+      "montage_sweet",
+      15.0
+    ],
+    [
+      "clip",
+      "v31",
+      0.88,
+      8.74
+    ],
+    [
+      "clip",
+      "v18",
+      113.0,
+      131.34
+    ],
+    [
+      "slide",
+      "end",
+      3.5
+    ],
+    [
+      "sting",
+      "outro"
+    ]
+  ],
+  "slides": {
+    "title": {
+      "kind": "title",
+      "kicker": "Celebrating 80 years of",
+      "name_lines": [
+        "Linda"
+      ],
+      "subline": "With love from family and friends",
+      "photo": "p150.jpg",
+      "art": "florals.png"
+    },
+    "s1": {
+      "kind": "section",
+      "numeral": "I",
+      "kicker": "Part one",
+      "title": "What you mean to us",
+      "art": "florals.png"
+    },
+    "s2": {
+      "kind": "section",
+      "numeral": "II",
+      "kicker": "Part two",
+      "title": "Favorite memories",
+      "art": "florals.png"
+    },
+    "s3": {
+      "kind": "section",
+      "numeral": "III",
+      "kicker": "Part three",
+      "title": "Cheers to eighty years",
+      "art": "florals.png"
+    },
+    "montage": {
+      "kind": "montage",
+      "photos": [
+        "p73.jpg",
+        "p71.jpg",
+        "p40.jpg",
+        "p46.jpg",
+        "p62.jpg"
+      ]
+    },
+    "message": {
+      "kind": "message",
+      "kicker": "A note from Jeannine",
+      "text": "You are the best dressed gal I know. Keep up the good work. Love and hugs, Jeannine.",
+      "art": "florals.png"
+    },
+    "end": {
+      "kind": "end",
+      "line1": "Happy 80th, Linda",
+      "line2": "With love from all of us",
+      "art": "florals.png"
+    },
+    "montage_silly": {
+      "kind": "montage",
+      "photos": [
+        "p44.jpg",
+        "p50.jpg",
+        "p53.jpg",
+        "p125.jpg",
+        "p138.jpg",
+        "p103.jpg"
+      ]
+    },
+    "montage_sweet": {
+      "kind": "montage",
+      "photos": [
+        "p17.jpg",
+        "p42.jpg",
+        "p110.jpg",
+        "p30.jpg",
+        "p159.jpg"
+      ]
+    }
+  },
+  "music": [
+    {
+      "file": "68ea6bb218ea4b949277b9b903eff806.mp3",
+      "title": "The Temptations - My Girl"
+    },
+    {
+      "file": "38d863700d5f4818a5cc6b3606ad017f.mp3",
+      "title": "I Can't Help Myself (Sugar Pie, Honey Bunch)",
+      "from": "s2"
+    },
+    {
+      "file": "db59089e15684d5abbbd5e10d5bc420b.mp3",
+      "title": "Sister Sledge - We Are Family",
+      "from": "s3"
+    }
+  ],
+  "musicOff": [
+    "v06",
+    "v21"
+  ],
+  "design": {
+    "mode": "light",
+    "direction": "Garden florals (Canva A, DAHb1B9xUwk): warm cream paper field framed by painted coral and blush peonies, sage anemones and ochre sprigs at the sides; deep leaf-green Alegreya Sans name, coral heart and spaced-caps Montserrat sublines; Linda in a gold ring that draws on, letter-rise name",
+    "palette": {
+      "bg": "#F3E9D9",
+      "bgDeep": "#EADCC4",
+      "text": "#2F5B41",
+      "accent": "#E27556",
+      "highlight": "#C49A45",
+      "muted": "#7A8C70"
+    },
+    "fonts": {
+      "display": "Alegreya Sans",
+      "body": "Montserrat"
+    }
+  },
+  "gainTrim": {
+    "v05": 6.0,
+    "v13": 3.0,
+    "v30": 4.0,
+    "v27": 2.0,
+    "v29": 4.5
+  },
+  "unused": {
+    "v01": "Silent animated 'Hey Linda!' card with no submitter name or audio",
+    "v10": "Duplicate upload of v09 (Cliff)",
+    "v19": "Duplicate upload of v18 (Annie)",
+    "v25": "Duplicate upload of v20",
+    "v33": "Longer duplicate take of v32"
+  },
+  "noLabel": [
+    "v02",
+    "v06",
+    "v11",
+    "v13",
+    "v15",
+    "v20",
+    "v21",
+    "v32",
+    "v35"
+  ],
+  "sourceBoost_note": "v05 audio +8 dB and v30 +4.5 dB baked into src/videos (originals in src/videos_orig) because the per-clip gain caps at +16 dB"
+}

@@ -1,0 +1,45 @@
+rendered title 125 9.2s
+rendered s1 100 6.6s
+ProtocolError: Protocol error (Page.bringToFront): Target closed. https://www.remotion.dev/docs/target-closed
+    at CDPSession._onClosed (file:///home/jonnatan/hlr/valery-bessmertnyy/remotion/node_modules/@remotion/renderer/dist/esm/index.mjs:1209:36)
+    at #onClose (file:///home/jonnatan/hlr/valery-bessmertnyy/remotion/node_modules/@remotion/renderer/dist/esm/index.mjs:1123:15)
+    at WebSocket.<anonymous> (file:///home/jonnatan/hlr/valery-bessmertnyy/remotion/node_modules/@remotion/renderer/dist/esm/index.mjs:3188:22)
+    at callListener (/home/jonnatan/hlr/valery-bessmertnyy/remotion/node_modules/ws/lib/event-target.js:290:14)
+    at WebSocket.onClose (/home/jonnatan/hlr/valery-bessmertnyy/remotion/node_modules/ws/lib/event-target.js:220:9)
+    at WebSocket.emit (node:events:517:28)
+    at WebSocket.emitClose (/home/jonnatan/hlr/valery-bessmertnyy/remotion/node_modules/ws/lib/websocket.js:265:10)
+    at Socket.socketOnClose (/home/jonnatan/hlr/valery-bessmertnyy/remotion/node_modules/ws/lib/websocket.js:1291:15)
+    at Socket.emit (node:events:517:28)
+    at TCP.<anonymous> (node:net:351:12) {
+  code: undefined,
+  originalMessage: ''
+}
+rendered s2 100 6.5s
+rendered montage 300 32.5s
+rendered s3 100 6.6s
+rendered end 88 5.8s
+rendered label_v01 46 2.8s
+rendered label_v04 81 4.4s
+rendered label_v13 100 5.4s
+rendered label_v16 98 5.3s
+rendered label_v22 100 5.3s
+rendered label_v15 86 4.8s
+rendered label_v12 100 5.5s
+rendered label_v08 100 5.3s
+rendered label_v21 100 5.4s
+rendered label_v02 100 5.4s
+rendered label_v17 100 5.4s
+rendered label_v03 100 5.5s
+rendered label_v19 100 5.8s
+rendered label_v26 100 5.5s
+rendered label_v11 100 5.5s
+rendered label_v18 100 5.4s
+rendered label_v06 100 5.3s
+rendered label_v07 79 4.4s
+rendered label_v14 100 5.4s
+rendered label_v23 100 5.3s
+rendered label_v24 100 5.3s
+rendered label_v20 100 5.3s
+rendered subs_c02 50 2.9s
+rendered subs_c14 233 11.7s
+rendered subs_c35 158 8.1s

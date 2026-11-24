@@ -1,0 +1,15 @@
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 7:14.04 (target 6:45.00 to 7:15.00)
+FAIL  everyone appears: 24 of 29, missing ['Samantha bauer', 'Samantha bauer', 'Vinita Agarwal', 'Reya mehta', 'Reya Mehta']
+NOTE  not used: v02 (8183767) Silent designed card (Hey Mia / You are loved / Happy 21st), no submitter name
+NOTE  not used: v09 (8182181) Duplicate of v08 (Samantha Bauer's silent 3:16 AM clip)
+NOTE  not used: v15 (8181535) Duplicate of v14 (toddler home video)
+NOTE  not used: v30 (8177696) Duplicate of v29 (Reya Mehta); Reya appears from v28
+NOTE  not used: v08 (8182190) Silent 3:16 AM clip from Samantha Bauer: no context without sound; her spoken v10 is used
+NOTE  not used: v29 (8177698) Reya's baking take; cut for length, Reya appears from v28
+NOTE  not used: v27 (8177825) Vinita's Mario Kart take; cut for length, Vinita appears from v07
+PASS  no black frames over 0.6 s
+PASS  no unexpected silences over 0.7 s
+PASS  loudness -16.1 LUFS integrated (target -16)
+PASS  true peak -0.9 dBFS (at most -0.3, so the AAC encode doesn't clip)
+FAIL  every speaker audible: clip medians -23.1 to -13.6 LUFS; quiet: ['Pramod at 2:45.64 (-21.1); add a gainTrim for v23', 'Rumi Mehta at 3:27.76 (-21.4); add a gainTrim for v31', 'Pramod at 5:43.12 (-23.1); add a gainTrim for v23']

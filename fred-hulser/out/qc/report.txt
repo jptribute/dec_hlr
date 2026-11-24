@@ -1,0 +1,12 @@
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 7:16.92 (target 6:40.00 to 7:20.00)
+FAIL  everyone appears: 44 of 47, missing ['David Furnish', 'Barb & Mike', 'Kathe']
+NOTE  not used: v05 (8189363) Silent designed card ("Hey Fred / Dad / Opa! You are loved!") with no submitter name
+NOTE  not used: v17 (8186285) David Furnish's camera was off (black screen, audio only); his second video v22 is used
+NOTE  not used: v29 (8185171) Barb & Mike: a photo slideshow with music and no speech; Barb's own message v30 is used
+NOTE  not used: v40 (8180378) Kathe: a short riddle fragment at night; her message v41 is used
+PASS  no black frames over 0.6 s
+PASS  no unexpected silences over 0.7 s
+PASS  loudness -16.4 LUFS integrated (target -16)
+PASS  true peak -0.8 dBFS (at most -0.3, so the AAC encode doesn't clip)
+PASS  every speaker audible: clip medians -20.0 to -13.8 LUFS

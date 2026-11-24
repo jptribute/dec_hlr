@@ -1,0 +1,502 @@
+{
+ "targetSec": 780,
+ "toleranceSec": 60,
+ "names": {
+  "v01": "Juan Ignacio Lecour",
+  "v02": "Sol Lecour & family",
+  "v04": "Piti",
+  "v05": "India & Luz",
+  "v06": "Manuel & the kids",
+  "v07": "Jonathan Rubenstein",
+  "v08": "Sarah",
+  "v09": "Lucia Lecour",
+  "v10": "Jesse Du Bey",
+  "v11": "Katy",
+  "v12": "Elsa Bodkin",
+  "v13": "Kerry Donner",
+  "v14": "Renee Tischler",
+  "v15": "Stephanie Griggs",
+  "v17": "Familia Saravia",
+  "v18": "Sol",
+  "v19": "Ana Paula Ruano",
+  "v20": "Amy Small",
+  "v21": "Monika Gehlawat"
+ },
+ "sections": {
+  "open": "Opening",
+  "m1": "Photos I",
+  "juan": "Juan's song",
+  "m2": "Photos II",
+  "family": "Family, near and far",
+  "friends": "Friends for life",
+  "closing": "Here's to fifty"
+ },
+ "edl": [
+  [
+   "sting",
+   "intro"
+  ],
+  [
+   "slide",
+   "title",
+   5.5
+  ],
+  [
+   "section",
+   "open"
+  ],
+  [
+   "manual",
+   "v17",
+   0.0,
+   70.4
+  ],
+  [
+   "section",
+   "m1"
+  ],
+  [
+   "slide",
+   "m1",
+   90.0
+  ],
+  [
+   "section",
+   "juan"
+  ],
+  [
+   "manual",
+   "v01",
+   0.0,
+   44.0
+  ],
+  [
+   "section",
+   "m2"
+  ],
+  [
+   "slide",
+   "m2",
+   87.0
+  ],
+  [
+   "section",
+   "family"
+  ],
+  [
+   "slide",
+   "s1",
+   4.0
+  ],
+  [
+   "manual",
+   "v02",
+   12.75,
+   20.5
+  ],
+  [
+   "manual",
+   "v02",
+   33.6,
+   41.3
+  ],
+  [
+   "clip",
+   "v02",
+   53.0,
+   65.7
+  ],
+  [
+   "clip",
+   "v04",
+   4.0,
+   21.7
+  ],
+  [
+   "clip",
+   "v18",
+   1.5,
+   6.95
+  ],
+  [
+   "clip",
+   "v18",
+   18.4,
+   33.2
+  ],
+  [
+   "clip",
+   "v05",
+   1.7,
+   13.4
+  ],
+  [
+   "clip",
+   "v05",
+   39.0,
+   49.1
+  ],
+  [
+   "clip",
+   "v12",
+   0.0,
+   24.0
+  ],
+  [
+   "clip",
+   "v19",
+   1.1,
+   11.1
+  ],
+  [
+   "clip",
+   "v19",
+   31.0,
+   37.2
+  ],
+  [
+   "section",
+   "friends"
+  ],
+  [
+   "slide",
+   "s2",
+   4.0
+  ],
+  [
+   "clip",
+   "v15",
+   0.4,
+   23.1
+  ],
+  [
+   "clip",
+   "v13",
+   1.1,
+   6.95
+  ],
+  [
+   "clip",
+   "v13",
+   63.4,
+   78.8
+  ],
+  [
+   "clip",
+   "v13",
+   172.2,
+   192.3
+  ],
+  [
+   "clip",
+   "v07",
+   0.0,
+   10.2
+  ],
+  [
+   "clip",
+   "v07",
+   39.7,
+   45.0
+  ],
+  [
+   "clip",
+   "v11",
+   0.6,
+   8.7
+  ],
+  [
+   "clip",
+   "v11",
+   60.8,
+   67.8
+  ],
+  [
+   "clip",
+   "v11",
+   129.2,
+   139.2
+  ],
+  [
+   "clip",
+   "v10",
+   1.3,
+   15.2
+  ],
+  [
+   "clip",
+   "v10",
+   34.8,
+   38.6
+  ],
+  [
+   "clip",
+   "v20",
+   26.4,
+   43.8
+  ],
+  [
+   "clip",
+   "v20",
+   134.7,
+   142.5
+  ],
+  [
+   "clip",
+   "v14",
+   1.7,
+   20.0
+  ],
+  [
+   "clip",
+   "v21",
+   0.8,
+   17.9
+  ],
+  [
+   "clip",
+   "v21",
+   45.7,
+   55.5
+  ],
+  [
+   "section",
+   "closing"
+  ],
+  [
+   "slide",
+   "s3",
+   4.5
+  ],
+  [
+   "clip",
+   "v09",
+   0.8,
+   12.2
+  ],
+  [
+   "manual",
+   "v06",
+   0.0,
+   31.6
+  ],
+  [
+   "clip",
+   "v08",
+   0.1,
+   82.7
+  ],
+  [
+   "slide",
+   "end",
+   4.0
+  ],
+  [
+   "sting",
+   "outro"
+  ]
+ ],
+ "slides": {
+  "title": {
+   "kind": "title",
+   "kicker": "Celebrating fifty years of",
+   "name_lines": [
+    "Lindsay",
+    "Lecour"
+   ],
+   "subline": "With love from family and friends",
+   "art": "wreath_gold.png"
+  },
+  "m1": {
+   "kind": "montage",
+   "photos": [
+    "p39.jpg",
+    "p40.jpg",
+    "p04.jpg",
+    "p03.jpg",
+    "p11.jpg",
+    "p12.jpg",
+    "p13.jpg",
+    "p14.jpg",
+    "p10.jpg",
+    "p08.jpg",
+    "p09.jpg",
+    "p05.jpg",
+    "p06.jpg",
+    "p07.jpg",
+    "p15.jpg",
+    "p16.jpg",
+    "p17.jpg",
+    "p26.jpg",
+    "p27.jpg",
+    "p33.jpg",
+    "p35.jpg",
+    "p23.jpg",
+    "p24.jpg",
+    "p25.jpg",
+    "p18.jpg",
+    "p19.jpg",
+    "p20.jpg",
+    "p29.jpg",
+    "p28.jpg",
+    "p30.jpg"
+   ]
+  },
+  "m2": {
+   "kind": "montage",
+   "photos": [
+    "p31.jpg",
+    "p32.jpg",
+    "p21.jpg",
+    "p22.jpg",
+    "p34.jpg",
+    "p36.jpg",
+    "p37.jpg",
+    "p38.jpg",
+    "p41.jpg",
+    "p42.jpg",
+    "p43.jpg",
+    "p44.jpg",
+    "p45.jpg",
+    "p46.jpg",
+    "p47.jpg",
+    "p48.jpg",
+    "p49.jpg",
+    "p50.jpg",
+    "p51.jpg",
+    "p52.jpg",
+    "p53.jpg",
+    "p54.jpg",
+    "p55.jpg",
+    "p58.jpg",
+    "p60.jpg",
+    "p61.jpg",
+    "p59.jpg",
+    "p57.jpg",
+    "p56.jpg"
+   ]
+  },
+  "s1": {
+   "kind": "section",
+   "numeral": "I",
+   "kicker": "Con cariño",
+   "title": "Family, near and far",
+   "art": "wreath_sides.png"
+  },
+  "s2": {
+   "kind": "section",
+   "numeral": "II",
+   "kicker": "With love",
+   "title": "Friends for life",
+   "art": "wreath_sides.png"
+  },
+  "s3": {
+   "kind": "section",
+   "numeral": "III",
+   "kicker": "And to close",
+   "title": "Here's to fifty",
+   "art": "wreath_sides.png"
+  },
+  "end": {
+   "kind": "end",
+   "line1": "Happy 50th, Lindsay",
+   "line2": "We love you",
+   "art": "wreath_sides.png"
+  }
+ },
+ "subtitles": {
+  "v01": [
+   [
+    9.0,
+    12.2,
+    "Your daughter will save mankind"
+   ],
+   [
+    15.6,
+    18.8,
+    "Your son will be a poker star"
+   ],
+   [
+    22.1,
+    25.3,
+    "Your husband is alright"
+   ],
+   [
+    28.5,
+    32.0,
+    "And Dixie is all he loves"
+   ],
+   [
+    34.7,
+    39.6,
+    "Happy birthday, Lindsay, you're no longer 49"
+   ],
+   [
+    41.3,
+    44.2,
+    "We all know Manuel married up"
+   ]
+  ]
+ },
+ "musicOff": [
+  "v17",
+  "v01"
+ ],
+ "music": [
+  {
+   "file": "205_full_clap-tap_0102.mp3",
+   "title": "Clap Tap",
+   "from": "title"
+  },
+  {
+   "file": "212_full_hello-sunshine_0191.mp3",
+   "title": "Hello Sunshine",
+   "from": "m1"
+  },
+  {
+   "file": "184_full_good-people_0151.mp3",
+   "title": "Good People",
+   "from": "m2"
+  },
+  {
+   "file": "Silver_Lakes_128k.mp3",
+   "title": "Silver Lakes",
+   "from": "s1"
+  },
+  {
+   "file": "57_full_human-evolution_0178.mp3",
+   "title": "Human Evolution",
+   "from": "s2"
+  },
+  {
+   "file": "12_full_working-solutions_0145.mp3",
+   "title": "Working Solutions",
+   "from": "s3"
+  }
+ ],
+ "design": {
+  "mode": "dark",
+  "direction": "Gilded botanical (Canva A, DAHakZHLcKA), rebuilt with the Tribute's own 'L' monogram wreath: deep olive-green field sampled from the monogram (#202e1d), antique gold line art, warm cream type; Cormorant Garamond + Montserrat; wreath draws on with a sweeping mask, faint '50' behind, letter-rise name",
+  "palette": {
+   "bg": "#2a3d25",
+   "bgDeep": "#172314",
+   "text": "#f4ecd8",
+   "accent": "#c9a75f",
+   "highlight": "#d9bb75",
+   "muted": "#bfc4ab"
+  },
+  "fonts": {
+   "display": "Cormorant Garamond",
+   "body": "Montserrat"
+  }
+ },
+ "gainTrim": {
+  "v06": 0,
+  "v17": 4,
+  "v12": 4
+ },
+ "unused": {
+  "v03": "Silent designed card ('Hey Lindsay! You are loved! Happy Birthday') with no submitter name",
+  "v16": "Duplicate upload of Stephanie Griggs's video (v15)"
+ }
+}

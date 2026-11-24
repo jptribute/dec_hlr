@@ -1,0 +1,333 @@
+{
+  "targetSec": 240,
+  "toleranceSec": 15,
+  "names": {
+    "v04": "Georgie Beale",
+    "v05": "Clare",
+    "v06": "Catherine, Melbourne Bettes",
+    "v07": "Dan Branchflower",
+    "v08": "Sana Dimian",
+    "v09": "Nona",
+    "v10": "Chantel",
+    "v11": "Rosa",
+    "v15": "Anita Fox",
+    "v16": "Harry, Rej & Oskar",
+    "v17": "Sinead Red Kennedy",
+    "v18": "Grace Vertigans",
+    "v19": "Helena",
+    "v20": "Dash",
+    "v22": "KC & Izzy",
+    "v23": "Alina",
+    "v02": "Neil Stonecold Steffensen"
+  },
+  "noLabel": [
+    "v03",
+    "v14"
+  ],
+  "sections": {
+    "intro": "Hello, Mac",
+    "s1": "What you mean to the Wombats",
+    "s2": "On and off the field",
+    "closing": "Welcome to the club"
+  },
+  "edl": [
+    [
+      "sting",
+      "intro"
+    ],
+    [
+      "slide",
+      "title",
+      5.0
+    ],
+    [
+      "section",
+      "intro"
+    ],
+    [
+      "manual",
+      "v14",
+      0.0,
+      2.7
+    ],
+    [
+      "clip",
+      "v04",
+      1.04,
+      3.7
+    ],
+    [
+      "clip",
+      "v05",
+      0.64,
+      3.78
+    ],
+    [
+      "clip",
+      "v08",
+      0.96,
+      4.5
+    ],
+    [
+      "clip",
+      "v06",
+      1.12,
+      3.94
+    ],
+    [
+      "clip",
+      "v16",
+      0.48,
+      10.5
+    ],
+    [
+      "clip",
+      "v02",
+      6.08,
+      12.0
+    ],
+    [
+      "section",
+      "s1"
+    ],
+    [
+      "slide",
+      "s1",
+      5.0
+    ],
+    [
+      "clip",
+      "v07",
+      7.44,
+      15.46
+    ],
+    [
+      "clip",
+      "v17",
+      0.4,
+      8.58
+    ],
+    [
+      "clip",
+      "v09",
+      2.0,
+      9.12
+    ],
+    [
+      "clip",
+      "v03",
+      4.32,
+      12.4
+    ],
+    [
+      "clip",
+      "v23",
+      8.56,
+      13.88
+    ],
+    [
+      "clip",
+      "v10",
+      23.25,
+      28.05
+    ],
+    [
+      "clip",
+      "v15",
+      73.5,
+      80.39
+    ],
+    [
+      "section",
+      "s2"
+    ],
+    [
+      "slide",
+      "s2",
+      5.0
+    ],
+    [
+      "clip",
+      "v10",
+      1.44,
+      18.14
+    ],
+    [
+      "clip",
+      "v11",
+      70.23,
+      76.5
+    ],
+    [
+      "clip",
+      "v07",
+      48.05,
+      55.59
+    ],
+    [
+      "clip",
+      "v20",
+      27.73,
+      51.84
+    ],
+    [
+      "clip",
+      "v11",
+      55.62,
+      60.68
+    ],
+    [
+      "clip",
+      "v18",
+      4.88,
+      11.28
+    ],
+    [
+      "section",
+      "closing"
+    ],
+    [
+      "slide",
+      "s3",
+      5.0
+    ],
+    [
+      "clip",
+      "v22",
+      8.08,
+      18.05
+    ],
+    [
+      "clip",
+      "v22",
+      32.46,
+      36.16
+    ],
+    [
+      "clip",
+      "v20",
+      67.55,
+      78.06
+    ],
+    [
+      "clip",
+      "v09",
+      29.27,
+      40.33
+    ],
+    [
+      "clip",
+      "v02",
+      36.51,
+      37.89
+    ],
+    [
+      "manual",
+      "v19",
+      8.0,
+      13.0
+    ],
+    [
+      "slide",
+      "end",
+      4.0
+    ],
+    [
+      "sting",
+      "outro"
+    ]
+  ],
+  "slides": {
+    "title": {
+      "kind": "title",
+      "kicker": "Singapore Wombats · Life Member",
+      "name_lines": [
+        "Catherine",
+        "“Mac” MacLean"
+      ],
+      "subline": "Singapore Australian Rules Football Club",
+      "photo": "mac_title.jpg",
+      "crest": "wombats_crest.png"
+    },
+    "s1": {
+      "kind": "section",
+      "numeral": "I",
+      "kicker": "Part one",
+      "title": "What you mean to the Wombats",
+      "photos": [
+        "p21.jpg",
+        "p36.jpg",
+        "p03.jpg"
+      ]
+    },
+    "s2": {
+      "kind": "section",
+      "numeral": "II",
+      "kicker": "Part two",
+      "title": "On and off the field",
+      "photos": [
+        "p27.jpg",
+        "p10.jpg",
+        "p34.jpg"
+      ]
+    },
+    "s3": {
+      "kind": "section",
+      "numeral": "III",
+      "kicker": "Part three",
+      "title": "Welcome to the club",
+      "photos": [
+        "p35.jpg",
+        "p60.jpg",
+        "p33.jpg"
+      ]
+    },
+    "end": {
+      "kind": "end",
+      "line1": "Congratulations, Mac",
+      "line2": "Life Member · Go Wombats",
+      "crest": "wombats_crest.png"
+    }
+  },
+  "music": [
+    {
+      "file": "March_On_128k.mp3",
+      "title": "March On"
+    },
+    {
+      "file": "Open_Highway_128k.mp3",
+      "title": "Open Highway",
+      "from": "s2"
+    },
+    {
+      "file": "Golden_Days_128k.mp3",
+      "title": "Golden Days",
+      "from": "s3"
+    }
+  ],
+  "design": {
+    "mode": "dark",
+    "direction": "Wombats guernsey: near-black navy field cut by the club's red V chevron sweeping in, white type, gold only for medals-and-trophy highlights; the club crest drops onto the title; Anton condensed caps name + Montserrat; punchy slide-in motion, no serif, no script",
+    "palette": {
+      "bg": "#141a2a",
+      "bgDeep": "#0a0d17",
+      "text": "#ffffff",
+      "accent": "#e3122d",
+      "highlight": "#f2c14e",
+      "muted": "#c9cedb"
+    },
+    "fonts": {
+      "display": "Anton",
+      "body": "Montserrat"
+    }
+  },
+  "gainTrim": {
+    "v02": 0
+  },
+  "unused": {
+    "v01": "Generic animated card ('Catherine / You are appreciated / All the best') with no submitter name and no audio",
+    "v12": "Rosa's pool-party footage: fun, but no room in 4 minutes (Rosa appears three times)",
+    "v13": "Rosa's pub celebration footage: no room in 4 minutes",
+    "v21": "Second take by the same Melbourne Bettes group as v06 (same words); v06 is used in the intro"
+  }
+}

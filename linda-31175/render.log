@@ -1,0 +1,38 @@
+ProtocolError: Protocol error (Page.bringToFront): Target closed. https://www.remotion.dev/docs/target-closed
+    at CDPSession._onClosed (file:///home/jonnatan/Documents/code/tribute/.agents/skills/tribute-highlight-reel/remotion/node_modules/@remotion/renderer/dist/esm/index.mjs:1209:36)
+    at #onClose (file:///home/jonnatan/Documents/code/tribute/.agents/skills/tribute-highlight-reel/remotion/node_modules/@remotion/renderer/dist/esm/index.mjs:1123:15)
+    at Connection.dispose (file:///home/jonnatan/Documents/code/tribute/.agents/skills/tribute-highlight-reel/remotion/node_modules/@remotion/renderer/dist/esm/index.mjs:1129:18)
+    at HeadlessBrowser.disconnect (file:///home/jonnatan/Documents/code/tribute/.agents/skills/tribute-highlight-reel/remotion/node_modules/@remotion/renderer/dist/esm/index.mjs:3812:21)
+    at HeadlessBrowser.close (file:///home/jonnatan/Documents/code/tribute/.agents/skills/tribute-highlight-reel/remotion/node_modules/@remotion/renderer/dist/esm/index.mjs:3808:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  code: undefined,
+  originalMessage: ''
+}
+rendered title 125 8.3s
+rendered s1 100 8.0s
+rendered s2 100 7.8s
+rendered montage 313 35.3s
+rendered message 175 13.5s
+rendered s3 100 7.9s
+rendered end 88 6.7s
+rendered label_v04 100 5.4s
+rendered label_v16 100 5.3s
+rendered label_v23 100 5.4s
+rendered label_v05 100 5.3s
+rendered label_v24 100 5.6s
+rendered label_v03 51 3.0s
+rendered label_v14 100 5.4s
+rendered label_v22 100 5.4s
+rendered label_v18 100 5.6s
+rendered label_v17 100 5.3s
+rendered label_v08 100 5.3s
+rendered label_v27 100 5.4s
+rendered label_v34 100 5.3s
+rendered label_v07 100 5.4s
+rendered label_v29 100 5.5s
+rendered label_v28 100 5.4s
+rendered label_v26 91 5.0s
+rendered label_v30 100 5.4s
+rendered label_v12 100 5.4s
+rendered label_v09 100 5.4s
+rendered label_v31 100 5.3s

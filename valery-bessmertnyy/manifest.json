@@ -1,0 +1,2986 @@
+{
+ "tribute_id": 432861,
+ "admin_url": "https://www.tribute.co/98c5e30660b2427992563a3c81a91528/tribute/tribute/432861/change/",
+ "occasion": "Birthday Tribute for Valery Bessmertnyy",
+ "recipients_name": "Valery Bessmertnyy",
+ "tribute_type": "Birthday",
+ "mode": "DIY Tribute",
+ "slug": "valery-bessmertnyy",
+ "welcome_message": "<p>I’m creating a Tribute video for Valery Bessmertnyy and would love for you to be part of it! Please take a few minutes to record a video, share a favorite memory, and wish him a happy 40th birthday.</p>",
+ "welcome_video_url": "",
+ "theme": {
+  "fontId": "montserrat",
+  "isDark": true,
+  "colorId": "yellow",
+  "emojiId": null,
+  "themeId": "fireworks",
+  "patternId": null,
+  "coverImage": "https://s3.us-west-004.backblazeb2.com/tribute-profile-pictures-production/default-cover-images/birthday/birthday_card_18.jpg"
+ },
+ "metadata": {
+  "ui_preferences": {
+   "editor": {
+    "useRve": true
+   },
+   "interactions": {
+    "occasion_date_prompted": true
+   },
+   "ctaDismissals": {
+    "ornament_promo_banner": true
+   },
+   "slideoutStates": {
+    "invitations_view": "individual"
+   },
+   "delivery_preference_history": [
+    {
+     "choice": "ill_share_it",
+     "source": "delivery_modal",
+     "timestamp": "2026-11-02T23:39:19.422Z"
+    },
+    {
+     "choice": "ill_share_it",
+     "source": "delivery_modal",
+     "timestamp": "2026-11-07T05:46:06.856Z"
+    }
+   ]
+  },
+  "package_history": {
+   "paid_mode": 1,
+   "initial_mode": 1,
+   "paid_hlr_price": 99,
+   "hlr_price_locked": true,
+   "processed_shopify_orders": {
+    "6969581305974": {
+     "processed_at": "2026-10-16T16:34:41.091754+00:00",
+     "hlr_in_legacy_amount": false
+    }
+   }
+  },
+  "complete_tribute": [
+   "2026-11-02T23:39:19.997227+00:00",
+   "2026-11-07T05:46:07.504606+00:00"
+  ],
+  "initial_checkout_": "2026-10-16T16:34:41.091754+00:00",
+  "marketplace_options": {
+   "goal": 100,
+   "goalEnabled": true,
+   "showToParticipants": true
+  },
+  "tribute_reopen_count": 1,
+  "purchase_6969581305974": "2026-10-16T16:34:42.192149+00:00"
+ },
+ "highlight_reel_video_url": "",
+ "final_video_url": "https://tribute-production-final-videos.tribute.co/render/ccfae57a-fad8-47de-8474-40a73af632f6/ac6a94ad-3f53-4fde-a805-516eeb80c691/video?cache=1794030843",
+ "creator": "john7557",
+ "collected_at": "2026-11-14T12:51:21.244Z",
+ "videos": [
+  {
+   "id": "8178951",
+   "name": "Adriana y Yolanda",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/2e/8937873c2e4e36b6d089cec79aad7e/copy_4E8BBC48-221B-4116-8761-791F7B32CBCA.mp4",
+   "duration": "13.96",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v01",
+   "file": "videos/v01.mp4"
+  },
+  {
+   "id": "8178223",
+   "name": "Christian Longue",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/8e/e1bed4f1a54d4eba9d25eb27974025/1000751206.mp4",
+   "duration": "55.47",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v02",
+   "file": "videos/v02.mp4"
+  },
+  {
+   "id": "8176399",
+   "name": "Chawy",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/fd/9e8eb947b0481598e8148c29f258cf/IMG_4439.mp4",
+   "duration": "23.72",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v03",
+   "file": "videos/v03.mp4"
+  },
+  {
+   "id": "8175762",
+   "name": "Samantha Francisco",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/ef/de264c8ede4144bfdd8c217b798bb6/81540768027__A7EA68EB-F1DF-48B7-9FEF-9D8DB4AA2B01.mp4",
+   "duration": "34.26",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v04",
+   "file": "videos/v04.mp4"
+  },
+  {
+   "id": "8175621",
+   "name": "",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/e1/75753678f848e3bc530fa19f8999dc/IMG_5968.mp4",
+   "duration": "7.64",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v05",
+   "file": "videos/v05.mp4"
+  },
+  {
+   "id": "8175265",
+   "name": "David Lyons",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/d7/76f699812042fa8699d20a7a082ff9/1000062374.mp4",
+   "duration": "44.92",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v06",
+   "file": "videos/v06.mp4"
+  },
+  {
+   "id": "8175216",
+   "name": "Saloni",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/4f/87c7d9406746ad815c014d34da656f/IMG_8044.mp4",
+   "duration": "46.16",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v07",
+   "file": "videos/v07.mp4"
+  },
+  {
+   "id": "8175135",
+   "name": "Mark Mansbridge",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/de/45688a535846aa84c1863a2e33058d/IMG_7091.mp4",
+   "duration": "169.12",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v08",
+   "file": "videos/v08.mp4"
+  },
+  {
+   "id": "8175130",
+   "name": "",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/d6/65b7d0d21f4c098b1fc8b3ede03c8f/IMG_7091.mp4",
+   "duration": "169.12",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v09",
+   "file": "videos/v09.mp4"
+  },
+  {
+   "id": "8175127",
+   "name": "",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/05/0038f884694de8ac41b2107891573e/EmojiMovie815337871.mp4",
+   "duration": "18.36",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v10",
+   "file": "videos/v10.mp4"
+  },
+  {
+   "id": "8174887",
+   "name": "Sushant Bandarpalle",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/85/437ce5678a41dcb7448dbfcbc6da29/81532859293__E9663031-FC1A-4209-884E-54C3F1A650FA.mp4",
+   "duration": "26.36",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v11",
+   "file": "videos/v11.mp4"
+  },
+  {
+   "id": "8174878",
+   "name": "Connie Ip",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/77/e6a26cfdf84c69b75534f8491ecdce/81532770365__E5607D84-A6D2-43E0-BB95-BBA13C1228F5.mp4",
+   "duration": "70.56",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v12",
+   "file": "videos/v12.mp4"
+  },
+  {
+   "id": "8174712",
+   "name": "Mason",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/f2/62753a8e3f4415abe3ee4157512a4a/8464.mp4",
+   "duration": "19.56",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v13",
+   "file": "videos/v13.mp4"
+  },
+  {
+   "id": "8174233",
+   "name": "Faustin",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/20/3bdabac9ed4fe988ea015b1402e8ec/1000361271.mp4",
+   "duration": "24.40",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v14",
+   "file": "videos/v14.mp4"
+  },
+  {
+   "id": "8173929",
+   "name": "Terrence Green",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/38/d62ab1dc4b444e8884114f23bea61d/20261101_104943.mp4",
+   "duration": "40.38",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v15",
+   "file": "videos/v15.mp4"
+  },
+  {
+   "id": "8173850",
+   "name": "Jose Tito",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/fa/9df3f4408a4284b307c0213d3b02fc/IMG_0209.mp4",
+   "duration": "13.84",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v16",
+   "file": "videos/v16.mp4"
+  },
+  {
+   "id": "8173754",
+   "name": "Elena Korsakova",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/d1/b3b2e53e7042d1936661db20cb2395/IMG_5049.mp4",
+   "duration": "39.42",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v17",
+   "file": "videos/v17.mp4"
+  },
+  {
+   "id": "8173729",
+   "name": "Stephanie Liu",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/2a/86c3d2468a41c6aa1fa1f382b1888b/IMG_4119.mp4",
+   "duration": "15.68",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v18",
+   "file": "videos/v18.mp4"
+  },
+  {
+   "id": "8173503",
+   "name": "Gerardo Santana",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/33/8401b6080d41b1a76d520768aae38d/recording-1793485264848.mp4",
+   "duration": "73.88",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v19",
+   "file": "videos/v19.mp4"
+  },
+  {
+   "id": "8173386",
+   "name": "Marie Cazeau",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/ab/c1ea3f67d04ce885449286a74b67e5/81517081587__4CB2DDA4-292A-44DB-A601-2D8D4503A5FF.mp4",
+   "duration": "24.16",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v20",
+   "file": "videos/v20.mp4"
+  },
+  {
+   "id": "8173123",
+   "name": "Haley Moore",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/b1/8b480a7dea404299577b83d433ce7b/81515533136__7CDBCB5B-832F-47A1-9457-ADDB96530E81.mp4",
+   "duration": "43.52",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v21",
+   "file": "videos/v21.mp4"
+  },
+  {
+   "id": "8172726",
+   "name": "Katie Allaway",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/0c/afd265fe45471698c7b6263f01c83f/IMG_5848.mp4",
+   "duration": "8.76",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v22",
+   "file": "videos/v22.mp4"
+  },
+  {
+   "id": "8170794",
+   "name": "Steve",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/3c/efb878697940459df5d7d3e505a035/IMG_9855.mp4",
+   "duration": "59.12",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v23",
+   "file": "videos/v23.mp4"
+  },
+  {
+   "id": "8169659",
+   "name": "Katherine Satsatin",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/7f/0e35e2738346abac8d2f252ca00b9c/copy_19C11B3D-3F4A-459E-90E9-EC4A8CBB15C8.mp4",
+   "duration": "29.20",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v24",
+   "file": "videos/v24.mp4"
+  },
+  {
+   "id": "8169385",
+   "name": "",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/c3/929dd3f031470aa0d22eddee7997c0/IMG_6979.mp4",
+   "duration": "56.52",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v25",
+   "file": "videos/v25.mp4"
+  },
+  {
+   "id": "8166620",
+   "name": "Gayle Kipnis",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/e5/04e4a9bbcf479f9cc2b070c43ba4ad/IMG_3392.mp4",
+   "duration": "67.08",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v26",
+   "file": "videos/v26.mp4"
+  },
+  {
+   "id": "8160023",
+   "name": "John Redinski",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/28/29ff18d70145599c700435ea59b75f/IMG_3912.mp4",
+   "duration": "7.52",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v27",
+   "file": "videos/v27.mp4"
+  },
+  {
+   "id": "8160008",
+   "name": "Saloni",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/8e/f138534cb74ea4946a782507f25f29/81386283328__242C180C-93D4-4CBB-95CF-67672D70A6C6.mp4",
+   "duration": "3.60",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v28",
+   "file": "videos/v28.mp4"
+  },
+  {
+   "id": "8160002",
+   "name": "Saloni",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/90/e24305105e4b88acdc6f78b7350093/81386257118__8323C398-C26E-417C-BD24-3EAAF6733CA4.mp4",
+   "duration": "3.08",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v29",
+   "file": "videos/v29.mp4"
+  }
+ ],
+ "photos": [
+  {
+   "submitter": "Samantha Francisco",
+   "url": "https://photos-r2.tribute.co/33e58afbb11b453fb9beceff514ada9b/bbfb5dfcc7b54f47a1e9b8d8007ae149.jpg"
+  },
+  {
+   "submitter": "Samantha Francisco",
+   "url": "https://photos-r2.tribute.co/33e58afbb11b453fb9beceff514ada9b/278099ec8a4745238fe6073e861abeb8.jpg"
+  },
+  {
+   "submitter": "Samantha Francisco",
+   "url": "https://photos-r2.tribute.co/33e58afbb11b453fb9beceff514ada9b/e2fc3626b19f4c588e3be52d56aef75e.jpg"
+  },
+  {
+   "submitter": "Samantha Francisco",
+   "url": "https://photos-r2.tribute.co/33e58afbb11b453fb9beceff514ada9b/5b365ce7b6aa400ebcf963693a58e329.jpg"
+  },
+  {
+   "submitter": "Samantha Francisco",
+   "url": "https://photos-r2.tribute.co/33e58afbb11b453fb9beceff514ada9b/5199bea2cd5d4ab483c1a48530e2e76c.jpg"
+  },
+  {
+   "submitter": "David Lyons",
+   "url": "https://photos-r2.tribute.co/1f8572bd9f634310b1477e8bab9fa983/5f29533fd5fe48459ee13f4891c51bdb.jpg"
+  },
+  {
+   "submitter": "David Lyons",
+   "url": "https://photos-r2.tribute.co/1f8572bd9f634310b1477e8bab9fa983/18678ecc39004049b0dca95d416574d7.jpg"
+  },
+  {
+   "submitter": "David Lyons",
+   "url": "https://photos-r2.tribute.co/1f8572bd9f634310b1477e8bab9fa983/e759cc20f6734bb49dfb6387118d7a88.jpg"
+  },
+  {
+   "submitter": "David Lyons",
+   "url": "https://photos-r2.tribute.co/1f8572bd9f634310b1477e8bab9fa983/f2d86699f8a94b96bcbbdb1abb5e91ab.jpg"
+  },
+  {
+   "submitter": "David Lyons",
+   "url": "https://photos-r2.tribute.co/1f8572bd9f634310b1477e8bab9fa983/d7a18c32d11e40d58a65356d552d05f8.jpg"
+  },
+  {
+   "submitter": "Saloni",
+   "url": "https://photos-r2.tribute.co/c8c20df83fe64307adbacc738aca2b59/d0992670d2cd4fd183de3d8cd6ade845.jpg"
+  },
+  {
+   "submitter": "Saloni",
+   "url": "https://photos-r2.tribute.co/c8c20df83fe64307adbacc738aca2b59/b2bc8f1cc5144e329fd41d0835800a7d.jpg"
+  },
+  {
+   "submitter": "Saloni",
+   "url": "https://photos-r2.tribute.co/c8c20df83fe64307adbacc738aca2b59/76f50ae9c93d4ef385899dfcc8fbe269.jpg"
+  },
+  {
+   "submitter": "Saloni",
+   "url": "https://photos-r2.tribute.co/c8c20df83fe64307adbacc738aca2b59/21e5c66c86984a8381e64a9e3e8b6935.jpg"
+  },
+  {
+   "submitter": "Saloni",
+   "url": "https://photos-r2.tribute.co/c8c20df83fe64307adbacc738aca2b59/14dd54da013c4c1da4518944cf9bed7c.jpg"
+  },
+  {
+   "submitter": "Mark Mansbridge",
+   "url": "https://photos-r2.tribute.co/009637b586894404989294454ed43b32/ce308bb12a7540d9a9f58acfa6661f72.jpg"
+  },
+  {
+   "submitter": "Mark Mansbridge",
+   "url": "https://photos-r2.tribute.co/009637b586894404989294454ed43b32/17502142393540f5b56101e9383bdb9c.jpg"
+  },
+  {
+   "submitter": "Mark Mansbridge",
+   "url": "https://photos-r2.tribute.co/009637b586894404989294454ed43b32/8a5a17fc548141c9b7e8e6194577faee.jpg"
+  },
+  {
+   "submitter": "Mark Mansbridge",
+   "url": "https://photos-r2.tribute.co/009637b586894404989294454ed43b32/04815a39e1af465e8c2dd82b3b5616e9.jpg"
+  },
+  {
+   "submitter": "Mark Mansbridge",
+   "url": "https://photos-r2.tribute.co/4761f07dc2a94487a41fb1e4cff96057/6feedd24aa8f4a658e71659e5f536606.jpg"
+  },
+  {
+   "submitter": "Mark Mansbridge",
+   "url": "https://photos-r2.tribute.co/4761f07dc2a94487a41fb1e4cff96057/f74c47e3918f401ea4a0e69a9b6ae54b.jpg"
+  },
+  {
+   "submitter": "Mark Mansbridge",
+   "url": "https://photos-r2.tribute.co/4761f07dc2a94487a41fb1e4cff96057/5511b9e58541452882941ab6538c4798.jpg"
+  },
+  {
+   "submitter": "Mark Mansbridge",
+   "url": "https://photos-r2.tribute.co/1a2182b0c91943419c285a31ad80c7aa/9f2198ec8a744ea08d6e61bc9a3a766f.jpg"
+  },
+  {
+   "submitter": "Mark Mansbridge",
+   "url": "https://photos-r2.tribute.co/282cfc388ec04b63999983efd84bccf4/400f0e2be8324159bfc4ff16aed06599.jpg"
+  },
+  {
+   "submitter": "Mark Mansbridge",
+   "url": "https://photos-r2.tribute.co/282cfc388ec04b63999983efd84bccf4/4acad659d4f84a0297fcb996c5b1f5e8.jpg"
+  },
+  {
+   "submitter": "Mark Mansbridge",
+   "url": "https://photos-r2.tribute.co/282cfc388ec04b63999983efd84bccf4/2ce988a089944017bffe5448d1ab61bf.jpg"
+  },
+  {
+   "submitter": "Mark Mansbridge",
+   "url": "https://photos-r2.tribute.co/d79e098d0e1646949e787c42393e69ef/afec3d94f8aa4f74bb8360613592e95d.jpg"
+  },
+  {
+   "submitter": "Mark Mansbridge",
+   "url": "https://photos-r2.tribute.co/d79e098d0e1646949e787c42393e69ef/9faa0540601d4bbaaa310822c6aaae31.jpg"
+  },
+  {
+   "submitter": "Mark Mansbridge",
+   "url": "https://photos-r2.tribute.co/ab9c7194f0c54a21916d42d6ad96682f/3a939ec0fa5e4846934e46933332cb14.jpg"
+  },
+  {
+   "submitter": "Mark Mansbridge",
+   "url": "https://photos-r2.tribute.co/ab9c7194f0c54a21916d42d6ad96682f/6de9587e890947b6acd5eec4a999eef1.jpg"
+  },
+  {
+   "submitter": "Mark Mansbridge",
+   "url": "https://photos-r2.tribute.co/ab9c7194f0c54a21916d42d6ad96682f/a1afc46cc3c540ff8377169f5b8e9e41.jpg"
+  },
+  {
+   "submitter": "Mark Mansbridge",
+   "url": "https://photos-r2.tribute.co/ab9c7194f0c54a21916d42d6ad96682f/2b599fe5a22845eabc749da8643dcfce.jpg"
+  },
+  {
+   "submitter": "Mark Mansbridge",
+   "url": "https://photos-r2.tribute.co/ab9c7194f0c54a21916d42d6ad96682f/d3faefb0f2744b00a86324947cc93341.jpg"
+  },
+  {
+   "submitter": "Elena Korsakova",
+   "url": "https://photos-r2.tribute.co/cad944f65c324548863d14180694323b/e3d49cf989d248608a65a6bc62396513.jpg"
+  },
+  {
+   "submitter": "Gerardo Santana",
+   "url": "https://photos-r2.tribute.co/f578158d972848bc964ae78ce5c5e362/eee463a09eb14d8caf8c16ec306cf49b.jpg"
+  },
+  {
+   "submitter": "Gerardo Santana",
+   "url": "https://photos-r2.tribute.co/f578158d972848bc964ae78ce5c5e362/175ff2ebb03d4bcfa30568b310813e4a.jpg"
+  },
+  {
+   "submitter": "Gerardo Santana",
+   "url": "https://photos-r2.tribute.co/f578158d972848bc964ae78ce5c5e362/d95d044caef249e887e823ef5f3360d7.jpg"
+  },
+  {
+   "submitter": "Gerardo Santana",
+   "url": "https://photos-r2.tribute.co/f578158d972848bc964ae78ce5c5e362/0f4109348d094d55a47a469be3fecd70.jpg"
+  },
+  {
+   "submitter": "Gerardo Santana",
+   "url": "https://photos-r2.tribute.co/f578158d972848bc964ae78ce5c5e362/6e5827fe942c4ba298ffe520c12dd59d.jpg"
+  },
+  {
+   "submitter": "Steve",
+   "url": "https://photos-r2.tribute.co/fdb79d58cf074bf183c4c74cadffeccb/d21c503c2c184fb7a3a21ab4e6872ef7.jpg"
+  },
+  {
+   "submitter": "Steve",
+   "url": "https://photos-r2.tribute.co/fdb79d58cf074bf183c4c74cadffeccb/9ad1bf7bc40245258ebe94fc7cfffcc1.jpg"
+  },
+  {
+   "submitter": "Steve",
+   "url": "https://photos-r2.tribute.co/fdb79d58cf074bf183c4c74cadffeccb/75572ecf73224a2099810aa66c9b0c27.jpg"
+  },
+  {
+   "submitter": "Steve",
+   "url": "https://photos-r2.tribute.co/fdb79d58cf074bf183c4c74cadffeccb/e39f0f48be2f4473a7a877184b13e9b3.jpg"
+  },
+  {
+   "submitter": "Steve",
+   "url": "https://photos-r2.tribute.co/fdb79d58cf074bf183c4c74cadffeccb/cc4990b03cb94b02ab0f204c5a3ba904.jpg"
+  },
+  {
+   "submitter": "Gayle Kipnis",
+   "url": "https://photos-r2.tribute.co/97b40a921f874b61a7047a19258b2348/324b50e2168740a5943cc28fc91206a4.jpg"
+  },
+  {
+   "submitter": "Gayle Kipnis",
+   "url": "https://photos-r2.tribute.co/97b40a921f874b61a7047a19258b2348/602e8dedbece4f838151fd2f2665c64c.jpg"
+  },
+  {
+   "submitter": "Gayle Kipnis",
+   "url": "https://photos-r2.tribute.co/97b40a921f874b61a7047a19258b2348/53598d492d85401d84d03c26816957f8.jpg"
+  },
+  {
+   "submitter": "Gayle Kipnis",
+   "url": "https://photos-r2.tribute.co/97b40a921f874b61a7047a19258b2348/7d0c0b36606c43dfaa9ed87f25fa978e.jpg"
+  },
+  {
+   "submitter": "Gayle Kipnis",
+   "url": "https://photos-r2.tribute.co/97b40a921f874b61a7047a19258b2348/887bd47e118445c9b279b4fb272e77bc.jpg"
+  },
+  {
+   "submitter": "John Redinski",
+   "url": "https://photos-r2.tribute.co/5eb91eb51d6242fe80916f0367573a23/e0f3c155f22b4c429697669bcb2cadb3.jpg"
+  }
+ ],
+ "schema": {
+  "version": 89,
+  "overlays": [
+   {
+    "id": 4113584757584438,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/557a4ebff7984325bce55e1b134990da/download/",
+    "top": 0,
+    "from": 1628,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/67/e6360f903f4f06a99111e034c69039/IMG_3392_0.jpg",
+    "mediaId": "557a4ebff7984325bce55e1b134990da",
+    "rotation": 0,
+    "uploader": "Gayle Kipnis",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/557a4ebff7984325bce55e1b134990da/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 2012,
+    "mediaSrcDuration": 67.08
+   },
+   {
+    "id": 4272235266049506,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/887bd47e118445c9b279b4fb272e77bc/download/",
+    "top": 0,
+    "from": 3640,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/887bd47e118445c9b279b4fb272e77bc/download/",
+    "mediaId": "887bd47e118445c9b279b4fb272e77bc",
+    "rotation": 0,
+    "uploader": "Gayle Kipnis",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 4259197666439290,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/7d0c0b36606c43dfaa9ed87f25fa978e/download/",
+    "top": 0,
+    "from": 3760,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/7d0c0b36606c43dfaa9ed87f25fa978e/download/",
+    "mediaId": "7d0c0b36606c43dfaa9ed87f25fa978e",
+    "rotation": 0,
+    "uploader": "Gayle Kipnis",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 2237756270168831,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/53598d492d85401d84d03c26816957f8/download/",
+    "top": 0,
+    "from": 3880,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/53598d492d85401d84d03c26816957f8/download/",
+    "mediaId": "53598d492d85401d84d03c26816957f8",
+    "rotation": 0,
+    "uploader": "Gayle Kipnis",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 3159198151522942,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/602e8dedbece4f838151fd2f2665c64c/download/",
+    "top": 0,
+    "from": 4000,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/602e8dedbece4f838151fd2f2665c64c/download/",
+    "mediaId": "602e8dedbece4f838151fd2f2665c64c",
+    "rotation": 0,
+    "uploader": "Gayle Kipnis",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 592572152484680,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/324b50e2168740a5943cc28fc91206a4/download/",
+    "top": 0,
+    "from": 4120,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/324b50e2168740a5943cc28fc91206a4/download/",
+    "mediaId": "324b50e2168740a5943cc28fc91206a4",
+    "rotation": 0,
+    "uploader": "Gayle Kipnis",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 3504982670355004,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/73a8ae1ec76d42edb361e8c6de15ade5/download/",
+    "top": 0,
+    "from": 4888,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/74/c64e594e5a4e6d97b4ee195be56df4/IMG_6979_0.jpg",
+    "mediaId": "73a8ae1ec76d42edb361e8c6de15ade5",
+    "rotation": 0,
+    "uploader": "",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/73a8ae1ec76d42edb361e8c6de15ade5/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 1696,
+    "mediaSrcDuration": 56.52
+   },
+   {
+    "id": 656572679043463,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/e12e1b4275cd4bedbdbbdef789343ac8/download/",
+    "top": 0,
+    "from": 6584,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/9a/829ff06ac8420888ea4049bde4b97d/copy_19C11B3D-3F4A-459E-90E9-EC4A8CBB15C8_0.jpg",
+    "mediaId": "e12e1b4275cd4bedbdbbdef789343ac8",
+    "rotation": 0,
+    "uploader": "Katherine Satsatin",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/e12e1b4275cd4bedbdbbdef789343ac8/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 876,
+    "mediaSrcDuration": 29.2
+   },
+   {
+    "id": 3899023435592342,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/f1a024880c0e49f6b008a60987d3f42b/download/",
+    "top": 0,
+    "from": 33810,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/31/802a0b871c4a8aa16eb148bb23e6a6/IMG_9855_0.jpg",
+    "mediaId": "f1a024880c0e49f6b008a60987d3f42b",
+    "rotation": 0,
+    "uploader": "Steve",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/f1a024880c0e49f6b008a60987d3f42b/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 1774,
+    "mediaSrcDuration": 59.12
+   },
+   {
+    "id": 1514545425694286,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/cc4990b03cb94b02ab0f204c5a3ba904/download/",
+    "top": 0,
+    "from": 33690,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/cc4990b03cb94b02ab0f204c5a3ba904/download/",
+    "mediaId": "cc4990b03cb94b02ab0f204c5a3ba904",
+    "rotation": 0,
+    "uploader": "Steve",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 1101857666869626,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/e39f0f48be2f4473a7a877184b13e9b3/download/",
+    "top": 0,
+    "from": 35704,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/e39f0f48be2f4473a7a877184b13e9b3/download/",
+    "mediaId": "e39f0f48be2f4473a7a877184b13e9b3",
+    "rotation": 0,
+    "uploader": "Steve",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 561423860213542,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/75572ecf73224a2099810aa66c9b0c27/download/",
+    "top": 0,
+    "from": 35944,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/75572ecf73224a2099810aa66c9b0c27/download/",
+    "mediaId": "75572ecf73224a2099810aa66c9b0c27",
+    "rotation": 0,
+    "uploader": "Steve",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 4263946723206194,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/9ad1bf7bc40245258ebe94fc7cfffcc1/download/",
+    "top": 0,
+    "from": 35584,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/9ad1bf7bc40245258ebe94fc7cfffcc1/download/",
+    "mediaId": "9ad1bf7bc40245258ebe94fc7cfffcc1",
+    "rotation": 0,
+    "uploader": "Steve",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 1460342853722956,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/d21c503c2c184fb7a3a21ab4e6872ef7/download/",
+    "top": 0,
+    "from": 35824,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/d21c503c2c184fb7a3a21ab4e6872ef7/download/",
+    "mediaId": "d21c503c2c184fb7a3a21ab4e6872ef7",
+    "rotation": 0,
+    "uploader": "Steve",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 2118232759360881,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/881d36b433f042799d120ef5f2aac84b/download/",
+    "top": 0,
+    "from": 8172,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/7d/d9921bc6c04a0da5a054dcbab1fc65/IMG_5848_0.jpg",
+    "mediaId": "881d36b433f042799d120ef5f2aac84b",
+    "rotation": 0,
+    "uploader": "Katie Allaway",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/881d36b433f042799d120ef5f2aac84b/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 263,
+    "mediaSrcDuration": 8.76
+   },
+   {
+    "id": 1872159359709916,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/eeed38e39a264500bd1816a70ddec912/download/",
+    "top": 0,
+    "from": 8435,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/a0/d970eeff5e44db868dc01a9d032e1b/81515533136__7CDBCB5B-832F-47A1-9457-ADDB96530E81_0.jpg",
+    "mediaId": "eeed38e39a264500bd1816a70ddec912",
+    "rotation": 0,
+    "uploader": "Haley Moore",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/eeed38e39a264500bd1816a70ddec912/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 1306,
+    "mediaSrcDuration": 43.52
+   },
+   {
+    "id": 469457624915758,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/8774d785cb434a7098c9ed6a964b0c42/download/",
+    "top": 0,
+    "from": 9741,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/23/a276e1d21247089900a12375c15baa/81517081587__4CB2DDA4-292A-44DB-A601-2D8D4503A5FF_0.jpg",
+    "mediaId": "8774d785cb434a7098c9ed6a964b0c42",
+    "rotation": 0,
+    "uploader": "Marie Cazeau",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/8774d785cb434a7098c9ed6a964b0c42/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 725,
+    "mediaSrcDuration": 24.16
+   },
+   {
+    "id": 2123383822358097,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/44e86545d7e54941b973939f0a527d14/download/",
+    "top": 0,
+    "from": 19349,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/3d/a5da97b1324281889ee968e272e16a/recording-1793485264848_0.jpg",
+    "mediaId": "44e86545d7e54941b973939f0a527d14",
+    "rotation": 0,
+    "uploader": "Gerardo Santana",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/44e86545d7e54941b973939f0a527d14/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 2216,
+    "mediaSrcDuration": 73.88
+   },
+   {
+    "id": 3618152308494307,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/6e5827fe942c4ba298ffe520c12dd59d/download/",
+    "top": 0,
+    "from": 22045,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/6e5827fe942c4ba298ffe520c12dd59d/download/",
+    "mediaId": "6e5827fe942c4ba298ffe520c12dd59d",
+    "rotation": 0,
+    "uploader": "Gerardo Santana",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 3420926238973922,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/0f4109348d094d55a47a469be3fecd70/download/",
+    "top": 0,
+    "from": 21565,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/0f4109348d094d55a47a469be3fecd70/download/",
+    "mediaId": "0f4109348d094d55a47a469be3fecd70",
+    "rotation": 0,
+    "uploader": "Gerardo Santana",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 1427389241362774,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/d95d044caef249e887e823ef5f3360d7/download/",
+    "top": 0,
+    "from": 21685,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/d95d044caef249e887e823ef5f3360d7/download/",
+    "mediaId": "d95d044caef249e887e823ef5f3360d7",
+    "rotation": 0,
+    "uploader": "Gerardo Santana",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 4320400204971353,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/175ff2ebb03d4bcfa30568b310813e4a/download/",
+    "top": 0,
+    "from": 21805,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/175ff2ebb03d4bcfa30568b310813e4a/download/",
+    "mediaId": "175ff2ebb03d4bcfa30568b310813e4a",
+    "rotation": 0,
+    "uploader": "Gerardo Santana",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 1135610381404671,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/eee463a09eb14d8caf8c16ec306cf49b/download/",
+    "top": 0,
+    "from": 21925,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/eee463a09eb14d8caf8c16ec306cf49b/download/",
+    "mediaId": "eee463a09eb14d8caf8c16ec306cf49b",
+    "rotation": 0,
+    "uploader": "Gerardo Santana",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 4066733572593028,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/2e583cda847841d68d0a434addba5248/download/",
+    "top": 0,
+    "from": 15420,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/06/6a11b39f7f43bf88a0fa1b636fb327/IMG_4119_0.jpg",
+    "mediaId": "2e583cda847841d68d0a434addba5248",
+    "rotation": 0,
+    "uploader": "Stephanie Liu",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/2e583cda847841d68d0a434addba5248/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 470,
+    "mediaSrcDuration": 15.68
+   },
+   {
+    "id": 3286018569646731,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/56e1590546014442a52914a2ad404a45/download/",
+    "top": 0,
+    "from": 10466,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/71/9c6971207b4b399831117f7bd374ab/IMG_5049_0.jpg",
+    "mediaId": "56e1590546014442a52914a2ad404a45",
+    "rotation": 0,
+    "uploader": "Elena Korsakova",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/56e1590546014442a52914a2ad404a45/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 1183,
+    "mediaSrcDuration": 39.42
+   },
+   {
+    "id": 3213379315729490,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/e3d49cf989d248608a65a6bc62396513/download/",
+    "top": 0,
+    "from": 11649,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/e3d49cf989d248608a65a6bc62396513/download/",
+    "mediaId": "e3d49cf989d248608a65a6bc62396513",
+    "rotation": 0,
+    "uploader": "Elena Korsakova",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 324275470339100,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/170dd4bb038b4b50b6c7e90394a59fec/download/",
+    "top": 0,
+    "from": 22165,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/e7/c78b87c9994505a80b6133d61b0e4c/IMG_0209_0.jpg",
+    "mediaId": "170dd4bb038b4b50b6c7e90394a59fec",
+    "rotation": 0,
+    "uploader": "Jose Tito",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/170dd4bb038b4b50b6c7e90394a59fec/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 415,
+    "mediaSrcDuration": 13.84
+   },
+   {
+    "id": 4485025763663935,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/9e08c5b33e7a4c6baf1cec52317758a2/download/",
+    "top": 0,
+    "from": 12501,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/08/7ee5a784834694bce927b4edfb5a34/20261101_104943_0.jpg",
+    "mediaId": "9e08c5b33e7a4c6baf1cec52317758a2",
+    "rotation": 0,
+    "uploader": "Terrence Green",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/9e08c5b33e7a4c6baf1cec52317758a2/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 1211,
+    "mediaSrcDuration": 40.38
+   },
+   {
+    "id": 1913974212968952,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/e67d5eaa292f490483fcd567abbc0ef7/download/",
+    "top": 0,
+    "from": 11769,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/a1/5620a241e74662838ab9788173502c/1000361271_0.jpg",
+    "mediaId": "e67d5eaa292f490483fcd567abbc0ef7",
+    "rotation": 0,
+    "uploader": "Faustin",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/e67d5eaa292f490483fcd567abbc0ef7/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 732,
+    "mediaSrcDuration": 24.4
+   },
+   {
+    "id": 129629194412882,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/b7e90b669fac4c20b72699e5e2bcbdcb/download/",
+    "top": 0,
+    "from": 31439,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/df/5da0ffccd14e4fb1b9e7991615d37a/8464_0.jpg",
+    "mediaId": "b7e90b669fac4c20b72699e5e2bcbdcb",
+    "rotation": 0,
+    "uploader": "Mason",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/b7e90b669fac4c20b72699e5e2bcbdcb/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 587,
+    "mediaSrcDuration": 19.56
+   },
+   {
+    "id": 1946120617078320,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/2b599fe5a22845eabc749da8643dcfce/download/",
+    "top": 0,
+    "from": 27654,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/2b599fe5a22845eabc749da8643dcfce/download/",
+    "mediaId": "2b599fe5a22845eabc749da8643dcfce",
+    "rotation": 0,
+    "uploader": "Mark Mansbridge",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 1211933882154920,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/a1afc46cc3c540ff8377169f5b8e9e41/download/",
+    "top": 0,
+    "from": 27774,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/a1afc46cc3c540ff8377169f5b8e9e41/download/",
+    "mediaId": "a1afc46cc3c540ff8377169f5b8e9e41",
+    "rotation": 0,
+    "uploader": "Mark Mansbridge",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 2669165494148615,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/6de9587e890947b6acd5eec4a999eef1/download/",
+    "top": 0,
+    "from": 27894,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/6de9587e890947b6acd5eec4a999eef1/download/",
+    "mediaId": "6de9587e890947b6acd5eec4a999eef1",
+    "rotation": 0,
+    "uploader": "Mark Mansbridge",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 124007866161657,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/3a939ec0fa5e4846934e46933332cb14/download/",
+    "top": 0,
+    "from": 28014,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/3a939ec0fa5e4846934e46933332cb14/download/",
+    "mediaId": "3a939ec0fa5e4846934e46933332cb14",
+    "rotation": 0,
+    "uploader": "Mark Mansbridge",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 3738133937019666,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/9faa0540601d4bbaaa310822c6aaae31/download/",
+    "top": 0,
+    "from": 28134,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/9faa0540601d4bbaaa310822c6aaae31/download/",
+    "mediaId": "9faa0540601d4bbaaa310822c6aaae31",
+    "rotation": 0,
+    "uploader": "Mark Mansbridge",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 1895948465658086,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/afec3d94f8aa4f74bb8360613592e95d/download/",
+    "top": 0,
+    "from": 28254,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/afec3d94f8aa4f74bb8360613592e95d/download/",
+    "mediaId": "afec3d94f8aa4f74bb8360613592e95d",
+    "rotation": 0,
+    "uploader": "Mark Mansbridge",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 521082103398162,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/4acad659d4f84a0297fcb996c5b1f5e8/download/",
+    "top": 0,
+    "from": 28374,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/4acad659d4f84a0297fcb996c5b1f5e8/download/",
+    "mediaId": "4acad659d4f84a0297fcb996c5b1f5e8",
+    "rotation": 0,
+    "uploader": "Mark Mansbridge",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 1592646579356664,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/400f0e2be8324159bfc4ff16aed06599/download/",
+    "top": 0,
+    "from": 28494,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/400f0e2be8324159bfc4ff16aed06599/download/",
+    "mediaId": "400f0e2be8324159bfc4ff16aed06599",
+    "rotation": 0,
+    "uploader": "Mark Mansbridge",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 877303494479799,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/9f2198ec8a744ea08d6e61bc9a3a766f/download/",
+    "top": 0,
+    "from": 28614,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/9f2198ec8a744ea08d6e61bc9a3a766f/download/",
+    "mediaId": "9f2198ec8a744ea08d6e61bc9a3a766f",
+    "rotation": 0,
+    "uploader": "Mark Mansbridge",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 2058758372683037,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/5511b9e58541452882941ab6538c4798/download/",
+    "top": 0,
+    "from": 28734,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/5511b9e58541452882941ab6538c4798/download/",
+    "mediaId": "5511b9e58541452882941ab6538c4798",
+    "rotation": 0,
+    "uploader": "Mark Mansbridge",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 440564630275053,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/f74c47e3918f401ea4a0e69a9b6ae54b/download/",
+    "top": 0,
+    "from": 28854,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/f74c47e3918f401ea4a0e69a9b6ae54b/download/",
+    "mediaId": "f74c47e3918f401ea4a0e69a9b6ae54b",
+    "rotation": 0,
+    "uploader": "Mark Mansbridge",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 3814330211692725,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/6feedd24aa8f4a658e71659e5f536606/download/",
+    "top": 0,
+    "from": 28974,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/6feedd24aa8f4a658e71659e5f536606/download/",
+    "mediaId": "6feedd24aa8f4a658e71659e5f536606",
+    "rotation": 0,
+    "uploader": "Mark Mansbridge",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 3015900059577394,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/04815a39e1af465e8c2dd82b3b5616e9/download/",
+    "top": 0,
+    "from": 29094,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/04815a39e1af465e8c2dd82b3b5616e9/download/",
+    "mediaId": "04815a39e1af465e8c2dd82b3b5616e9",
+    "rotation": 0,
+    "uploader": "Mark Mansbridge",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 1007609594969690,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/17502142393540f5b56101e9383bdb9c/download/",
+    "top": 0,
+    "from": 29214,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/17502142393540f5b56101e9383bdb9c/download/",
+    "mediaId": "17502142393540f5b56101e9383bdb9c",
+    "rotation": 0,
+    "uploader": "Mark Mansbridge",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 1725654071262015,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/ce308bb12a7540d9a9f58acfa6661f72/download/",
+    "top": 0,
+    "from": 29334,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/ce308bb12a7540d9a9f58acfa6661f72/download/",
+    "mediaId": "ce308bb12a7540d9a9f58acfa6661f72",
+    "rotation": 0,
+    "uploader": "Mark Mansbridge",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 2938493496083369,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/68789e3c66aa45368f8bb4e0a954b5a0/download/",
+    "top": 0,
+    "from": 15890,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/91/005afea3774a649f98e143f895a8d6/81532770365__E5607D84-A6D2-43E0-BB95-BBA13C1228F5_0.jpg",
+    "mediaId": "68789e3c66aa45368f8bb4e0a954b5a0",
+    "rotation": 0,
+    "uploader": "Connie Ip",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/68789e3c66aa45368f8bb4e0a954b5a0/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 2117,
+    "mediaSrcDuration": 70.56
+   },
+   {
+    "id": 3998691251288772,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/a9f3aa1d8da94237b17ea24e99048203/download/",
+    "top": 0,
+    "from": 18007,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/43/6586d318284f52a50c710cd42a336f/81532859293__E9663031-FC1A-4209-884E-54C3F1A650FA_0.jpg",
+    "mediaId": "a9f3aa1d8da94237b17ea24e99048203",
+    "rotation": 0,
+    "uploader": "Sushant Bandarpalle",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/a9f3aa1d8da94237b17ea24e99048203/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 791,
+    "mediaSrcDuration": 26.36
+   },
+   {
+    "id": 2988516464076825,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/7d5e5df58496427f8fed50fdb96ed713/download/",
+    "top": 0,
+    "from": 18798,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/fb/f2abf5b9b0498a8390baa023a28202/EmojiMovie815337871_0.jpg",
+    "mediaId": "7d5e5df58496427f8fed50fdb96ed713",
+    "rotation": 0,
+    "uploader": "",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/7d5e5df58496427f8fed50fdb96ed713/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 551,
+    "mediaSrcDuration": 18.36
+   },
+   {
+    "id": 1929551961985352,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/8be6ec219513494589f43074963978d8/download/",
+    "top": 0,
+    "from": 22580,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/fd/2635c78e7a49faa82965580def3e61/IMG_7091_0.jpg",
+    "mediaId": "8be6ec219513494589f43074963978d8",
+    "rotation": 0,
+    "uploader": "Mark Mansbridge",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/8be6ec219513494589f43074963978d8/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 5074,
+    "mediaSrcDuration": 169.12
+   },
+   {
+    "id": 1306120301062283,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/87aff7b413e94c269dd41afdfe328217/download/",
+    "top": 0,
+    "from": 29454,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/8b/8f378d7b544a189e12c49d703eba30/IMG_8044_0.jpg",
+    "mediaId": "87aff7b413e94c269dd41afdfe328217",
+    "rotation": 0,
+    "uploader": "Saloni",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/87aff7b413e94c269dd41afdfe328217/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 1385,
+    "mediaSrcDuration": 46.16
+   },
+   {
+    "id": 278772396510341,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/14dd54da013c4c1da4518944cf9bed7c/download/",
+    "top": 0,
+    "from": 30839,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/14dd54da013c4c1da4518944cf9bed7c/download/",
+    "mediaId": "14dd54da013c4c1da4518944cf9bed7c",
+    "rotation": 0,
+    "uploader": "Saloni",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 969219706276858,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/21e5c66c86984a8381e64a9e3e8b6935/download/",
+    "top": 0,
+    "from": 30959,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/21e5c66c86984a8381e64a9e3e8b6935/download/",
+    "mediaId": "21e5c66c86984a8381e64a9e3e8b6935",
+    "rotation": 0,
+    "uploader": "Saloni",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 797693435131333,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/76f50ae9c93d4ef385899dfcc8fbe269/download/",
+    "top": 0,
+    "from": 31079,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/76f50ae9c93d4ef385899dfcc8fbe269/download/",
+    "mediaId": "76f50ae9c93d4ef385899dfcc8fbe269",
+    "rotation": 0,
+    "uploader": "Saloni",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 3471849403827324,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/b2bc8f1cc5144e329fd41d0835800a7d/download/",
+    "top": 0,
+    "from": 31199,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/b2bc8f1cc5144e329fd41d0835800a7d/download/",
+    "mediaId": "b2bc8f1cc5144e329fd41d0835800a7d",
+    "rotation": 0,
+    "uploader": "Saloni",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 620182149349425,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/d0992670d2cd4fd183de3d8cd6ade845/download/",
+    "top": 0,
+    "from": 31319,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/d0992670d2cd4fd183de3d8cd6ade845/download/",
+    "mediaId": "d0992670d2cd4fd183de3d8cd6ade845",
+    "rotation": 0,
+    "uploader": "Saloni",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 3436117063455424,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/48d65fdd768c4bec94b2b8d52d340383/download/",
+    "top": 0,
+    "from": 13712,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/08/c27965c4144e2c835f1b3f3d489945/1000062374_0.jpg",
+    "mediaId": "48d65fdd768c4bec94b2b8d52d340383",
+    "rotation": 0,
+    "uploader": "David Lyons",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/48d65fdd768c4bec94b2b8d52d340383/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 1348,
+    "mediaSrcDuration": 44.92
+   },
+   {
+    "id": 4079230452551922,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/d7a18c32d11e40d58a65356d552d05f8/download/",
+    "top": 0,
+    "from": 15300,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/d7a18c32d11e40d58a65356d552d05f8/download/",
+    "mediaId": "d7a18c32d11e40d58a65356d552d05f8",
+    "rotation": 0,
+    "uploader": "David Lyons",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 3490125034181995,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/f2d86699f8a94b96bcbbdb1abb5e91ab/download/",
+    "top": 0,
+    "from": 15060,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/f2d86699f8a94b96bcbbdb1abb5e91ab/download/",
+    "mediaId": "f2d86699f8a94b96bcbbdb1abb5e91ab",
+    "rotation": 0,
+    "uploader": "David Lyons",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 417724055134570,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/e759cc20f6734bb49dfb6387118d7a88/download/",
+    "top": 0,
+    "from": 15180,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/e759cc20f6734bb49dfb6387118d7a88/download/",
+    "mediaId": "e759cc20f6734bb49dfb6387118d7a88",
+    "rotation": 0,
+    "uploader": "David Lyons",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 1961306266899391,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/46bc0df151f548ffb9cd9a08e76c3b39/download/",
+    "top": 0,
+    "from": 4240,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/5f/04ca8f0b6544e4a1a6610ab095b8f6/IMG_5968_0.jpg",
+    "mediaId": "46bc0df151f548ffb9cd9a08e76c3b39",
+    "rotation": 0,
+    "uploader": "",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/46bc0df151f548ffb9cd9a08e76c3b39/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 229,
+    "mediaSrcDuration": 7.64
+   },
+   {
+    "id": 1032579807436454,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/d837556ee00c401b985cebcdfa1804ef/download/",
+    "top": 0,
+    "from": 0,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/3e/99645344c8412a9b410af07a05cc84/81540768027__A7EA68EB-F1DF-48B7-9FEF-9D8DB4AA2B01_0.jpg",
+    "mediaId": "d837556ee00c401b985cebcdfa1804ef",
+    "rotation": 0,
+    "uploader": "Samantha Francisco",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/d837556ee00c401b985cebcdfa1804ef/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 1028,
+    "mediaSrcDuration": 34.26
+   },
+   {
+    "id": 1659356727745975,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/5199bea2cd5d4ab483c1a48530e2e76c/download/",
+    "top": 0,
+    "from": 1388,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/5199bea2cd5d4ab483c1a48530e2e76c/download/",
+    "mediaId": "5199bea2cd5d4ab483c1a48530e2e76c",
+    "rotation": 0,
+    "uploader": "Samantha Francisco",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 4130042499532318,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/5b365ce7b6aa400ebcf963693a58e329/download/",
+    "top": 0,
+    "from": 1268,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/5b365ce7b6aa400ebcf963693a58e329/download/",
+    "mediaId": "5b365ce7b6aa400ebcf963693a58e329",
+    "rotation": 0,
+    "uploader": "Samantha Francisco",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 1169395170462981,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/e2fc3626b19f4c588e3be52d56aef75e/download/",
+    "top": 0,
+    "from": 1508,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/e2fc3626b19f4c588e3be52d56aef75e/download/",
+    "mediaId": "e2fc3626b19f4c588e3be52d56aef75e",
+    "rotation": 0,
+    "uploader": "Samantha Francisco",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 2311963004350542,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/278099ec8a4745238fe6073e861abeb8/download/",
+    "top": 0,
+    "from": 1028,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/278099ec8a4745238fe6073e861abeb8/download/",
+    "mediaId": "278099ec8a4745238fe6073e861abeb8",
+    "rotation": 0,
+    "uploader": "Samantha Francisco",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 1134664522232164,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/photos/bbfb5dfcc7b54f47a1e9b8d8007ae149/download/",
+    "top": 0,
+    "from": 1148,
+    "left": 0,
+    "type": "image",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://www.tribute.co/valery-bessmertnyy/photos/bbfb5dfcc7b54f47a1e9b8d8007ae149/download/",
+    "mediaId": "bbfb5dfcc7b54f47a1e9b8d8007ae149",
+    "rotation": 0,
+    "uploader": "Samantha Francisco",
+    "isDragging": false,
+    "durationInFrames": 120
+   },
+   {
+    "id": 3920019046584312,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/04211dc991834e9d83a6afbde4fb0d46/download/",
+    "top": 0,
+    "from": 7460,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/ab/4d74911f174e08a405f6efdb5a6cdb/IMG_4439_0.jpg",
+    "mediaId": "04211dc991834e9d83a6afbde4fb0d46",
+    "rotation": 0,
+    "uploader": "Chawy",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/04211dc991834e9d83a6afbde4fb0d46/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 712,
+    "mediaSrcDuration": 23.72
+   },
+   {
+    "id": 2202982427528207,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/41a7bb2447e04b1697a69eb4b9079aef/download/",
+    "top": 0,
+    "from": 32026,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/76/fc0989e0564b519f6efe3136774933/1000751206_0.jpg",
+    "mediaId": "41a7bb2447e04b1697a69eb4b9079aef",
+    "rotation": 0,
+    "uploader": "Christian Longue",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/41a7bb2447e04b1697a69eb4b9079aef/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 1664,
+    "mediaSrcDuration": 55.47
+   },
+   {
+    "id": 4132717129441205,
+    "row": 0,
+    "src": "https://www.tribute.co/valery-bessmertnyy/videos/7a7f69b731c9452c89a33cde66e0d029/download/",
+    "top": 0,
+    "from": 4469,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/84/71aaff63c542bbb65a59313d1f6428/copy_4E8BBC48-221B-4116-8761-791F7B32CBCA_0.jpg",
+    "mediaId": "7a7f69b731c9452c89a33cde66e0d029",
+    "rotation": 0,
+    "uploader": "Adriana y Yolanda",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/valery-bessmertnyy/videos/7a7f69b731c9452c89a33cde66e0d029/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 419,
+    "mediaSrcDuration": 13.96
+   },
+   {
+    "id": 4485025763663936,
+    "row": 1,
+    "src": "https://tribute-prod-editor-music.tribute.co/Golden_Days_128k.mp3",
+    "top": 0,
+    "from": 0,
+    "left": 0,
+    "type": "sound",
+    "width": 1280,
+    "height": 100,
+    "styles": {
+     "volume": 1,
+     "opacity": 1
+    },
+    "content": "Golden Days",
+    "rotation": 0,
+    "isDragging": false,
+    "startFromSound": 0,
+    "durationInFrames": 5637,
+    "mediaSrcDuration": 187.898775
+   },
+   {
+    "id": 4485025763663937,
+    "row": 1,
+    "src": "https://tribute-prod-editor-music.tribute.co/Runaways_128k.mp3",
+    "top": 0,
+    "from": 5637,
+    "left": 0,
+    "type": "sound",
+    "width": 1280,
+    "height": 100,
+    "styles": {
+     "volume": 1,
+     "opacity": 1
+    },
+    "content": "Runaways",
+    "rotation": 0,
+    "isDragging": false,
+    "startFromSound": 0,
+    "durationInFrames": 5551,
+    "mediaSrcDuration": 185.0253
+   },
+   {
+    "id": 4485025763663938,
+    "row": 1,
+    "src": "https://tribute-prod-editor-music.tribute.co/Standing_Here_128k.mp3",
+    "top": 0,
+    "from": 11188,
+    "left": 0,
+    "type": "sound",
+    "width": 1280,
+    "height": 100,
+    "styles": {
+     "volume": 1,
+     "opacity": 1
+    },
+    "content": "Standing Here",
+    "rotation": 0,
+    "isDragging": false,
+    "startFromSound": 0,
+    "durationInFrames": 5141,
+    "mediaSrcDuration": 171.36325
+   },
+   {
+    "id": 4485025763663939,
+    "row": 1,
+    "src": "https://tribute-prod-editor-music.tribute.co/Desert_Sky_128k.mp3",
+    "top": 0,
+    "from": 16329,
+    "left": 0,
+    "type": "sound",
+    "width": 1280,
+    "height": 100,
+    "styles": {
+     "volume": 1,
+     "opacity": 1
+    },
+    "content": "Desert Sky",
+    "rotation": 0,
+    "isDragging": false,
+    "startFromSound": 0,
+    "durationInFrames": 4895,
+    "mediaSrcDuration": 163.1608
+   },
+   {
+    "id": 4485025763663940,
+    "row": 1,
+    "src": "https://tribute-prod-editor-music.tribute.co/As_We_Go_128k.mp3",
+    "top": 0,
+    "from": 21224,
+    "left": 0,
+    "type": "sound",
+    "width": 1280,
+    "height": 100,
+    "styles": {
+     "volume": 1,
+     "opacity": 1
+    },
+    "content": "As We Go",
+    "rotation": 0,
+    "isDragging": false,
+    "startFromSound": 0,
+    "durationInFrames": 4248,
+    "mediaSrcDuration": 141.583675
+   },
+   {
+    "id": 4485025763663941,
+    "row": 1,
+    "src": "https://tribute-prod-editor-music.tribute.co/Golden_Days_128k.mp3",
+    "top": 0,
+    "from": 25472,
+    "left": 0,
+    "type": "sound",
+    "width": 1280,
+    "height": 100,
+    "styles": {
+     "volume": 1,
+     "opacity": 1
+    },
+    "content": "Golden Days",
+    "rotation": 0,
+    "isDragging": false,
+    "startFromSound": 0,
+    "durationInFrames": 5637,
+    "mediaSrcDuration": 187.898775
+   },
+   {
+    "id": 4485025763663942,
+    "row": 1,
+    "src": "https://tribute-prod-editor-music.tribute.co/Runaways_128k.mp3",
+    "top": 0,
+    "from": 31109,
+    "left": 0,
+    "type": "sound",
+    "width": 1280,
+    "height": 100,
+    "styles": {
+     "volume": 1,
+     "opacity": 1
+    },
+    "content": "Runaways",
+    "rotation": 0,
+    "isDragging": false,
+    "startFromSound": 0,
+    "durationInFrames": 4955,
+    "mediaSrcDuration": 185.0253
+   }
+  ],
+  "aspectRatio": "16:9",
+  "musicDucking": {
+   "photo": 0.5,
+   "video": 0.25
+  },
+  "mediaStatusById": {
+   "18678ecc39004049b0dca95d416574d7": "trashed",
+   "2951242be6e04eecb70bf5c631e3fbdd": "trashed",
+   "2ce988a089944017bffe5448d1ab61bf": "trashed",
+   "3170e05f8db64573bcd730ca8da3b356": "trashed",
+   "5f29533fd5fe48459ee13f4891c51bdb": "trashed",
+   "88a2e2e481624191b797d5adafe9507d": "trashed",
+   "8a5a17fc548141c9b7e8e6194577faee": "trashed",
+   "ab956a5d94884b70b0758191899f3310": "trashed",
+   "d3faefb0f2744b00a86324947cc93341": "trashed",
+   "e0f3c155f22b4c429697669bcb2cadb3": "trashed"
+  },
+  "clipTextImported": true,
+  "legacyRestorePoint": {
+   "rveHash": "de8b016e52a6d793e3ee3e29fd5d4f8183fbb6224e6b8d1536cd2092a87206c2",
+   "legacyHash": "d96f95a74cd8dacc65af9596803d72f70a23f0aabfacb16ddb1a760a865d0b21",
+   "legacyVersion": 0
+  },
+  "timelineAuthorityVersion": 1
+ },
+ "legacy_schema": {
+  "id": "ccfae57afad847de847440a73af632f6",
+  "media": {},
+  "config": {
+   "applyKenburns": false,
+   "pauseMusicOnVideo": false,
+   "viginetteByDefault": false,
+   "backgroundMusicVolume": 0.0075,
+   "staticBackgroundMusicVolume": 0.05
+  },
+  "tracks": [],
+  "pending": [],
+  "restore": [],
+  "version": 0,
+  "playlist": []
+ },
+ "hlr_job": {
+  "status": "Assigned",
+  "needed_by": "",
+  "project_notes": "",
+  "internal_notes": "",
+  "review_url": "",
+  "final_video_url": ""
+ },
+ "photo_files": [
+  "p01.jpg",
+  "p02.jpg",
+  "p03.jpg",
+  "p04.jpg",
+  "p05.jpg",
+  "p06.jpg",
+  "p07.jpg",
+  "p08.jpg",
+  "p09.jpg",
+  "p10.jpg",
+  "p11.jpg",
+  "p12.jpg",
+  "p13.jpg",
+  "p14.jpg",
+  "p15.jpg",
+  "p16.jpg",
+  "p17.jpg",
+  "p18.jpg",
+  "p19.jpg",
+  "p20.jpg",
+  "p21.jpg",
+  "p22.jpg",
+  "p23.jpg",
+  "p24.jpg",
+  "p25.jpg",
+  "p26.jpg",
+  "p27.jpg",
+  "p28.jpg",
+  "p29.jpg",
+  "p30.jpg",
+  "p31.jpg",
+  "p32.jpg",
+  "p33.jpg",
+  "p34.jpg",
+  "p35.jpg",
+  "p36.jpg",
+  "p37.jpg",
+  "p38.jpg",
+  "p39.jpg",
+  "p40.jpg",
+  "p41.jpg",
+  "p42.jpg",
+  "p43.jpg",
+  "p44.jpg",
+  "p45.jpg",
+  "p46.jpg",
+  "p47.jpg",
+  "p48.jpg",
+  "p49.jpg",
+  "p50.jpg",
+  "p51.jpg",
+  "p52.jpg",
+  "p53.jpg",
+  "p54.jpg",
+  "p55.jpg",
+  "p56.jpg",
+  "p57.jpg",
+  "p58.jpg",
+  "p59.jpg",
+  "p60.jpg",
+  "p61.jpg",
+  "p62.jpg",
+  "p63.jpg",
+  "p64.jpg",
+  "p65.jpg",
+  "p66.jpg",
+  "p67.jpg",
+  "p68.jpg",
+  "p69.jpg",
+  "p70.jpg",
+  "p71.jpg",
+  "p72.jpg",
+  "p73.jpg",
+  "p74.jpg",
+  "p75.jpg",
+  "p76.jpg",
+  "p77.jpg",
+  "p78.jpg",
+  "p79.jpg",
+  "p80.jpg",
+  "p81.jpg",
+  "p82.jpg",
+  "p83.jpg",
+  "p84.jpg",
+  "p85.jpg",
+  "p86.jpg",
+  "p87.jpg",
+  "p88.jpg",
+  "p89.jpg",
+  "p90.jpg",
+  "p91.jpg",
+  "p92.jpg",
+  "p93.jpg",
+  "p94.jpg"
+ ],
+ "music_files": [
+  {
+   "id": "clap-tap",
+   "title": "Clap Tap",
+   "url": "https://tribute-prod-editor-music.tribute.co/205_full_clap-tap_0102.mp3",
+   "gainDb": -4.7,
+   "file": "205_full_clap-tap_0102.mp3"
+  },
+  {
+   "id": "open-highway",
+   "title": "Open Highway",
+   "url": "https://tribute-prod-editor-music.tribute.co/Open_Highway_128k.mp3",
+   "gainDb": -6.1,
+   "file": "Open_Highway_128k.mp3"
+  },
+  {
+   "id": "golden-days",
+   "title": "Golden Days",
+   "url": "https://tribute-prod-editor-music.tribute.co/Golden_Days_128k.mp3",
+   "gainDb": -3.8,
+   "file": "Golden_Days_128k.mp3"
+  }
+ ]
+}

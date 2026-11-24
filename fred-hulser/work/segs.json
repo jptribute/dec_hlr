@@ -1,0 +1,422 @@
+[
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/00_sting_intro.mkv",
+  "type": "sting",
+  "id": "sting_intro",
+  "section": "open",
+  "dur": 7.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/01_title.mkv",
+  "type": "slide",
+  "id": "title",
+  "section": "open",
+  "dur": 5.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/02_c02.mkv",
+  "type": "speech",
+  "id": "c02",
+  "section": "intro",
+  "dur": 6.32
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/03_c03.mkv",
+  "type": "speech",
+  "id": "c03",
+  "section": "intro",
+  "dur": 2.88
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/04_c04.mkv",
+  "type": "speech",
+  "id": "c04",
+  "section": "intro",
+  "dur": 6.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/05_c05.mkv",
+  "type": "speech",
+  "id": "c05",
+  "section": "intro",
+  "dur": 2.24
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/06_c06.mkv",
+  "type": "speech",
+  "id": "c06",
+  "section": "intro",
+  "dur": 2.08
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/07_c07.mkv",
+  "type": "speech",
+  "id": "c07",
+  "section": "intro",
+  "dur": 4.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/08_c08.mkv",
+  "type": "speech",
+  "id": "c08",
+  "section": "intro",
+  "dur": 4.88
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/09_c09.mkv",
+  "type": "speech",
+  "id": "c09",
+  "section": "intro",
+  "dur": 2.16
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/10_c10.mkv",
+  "type": "speech",
+  "id": "c10",
+  "section": "intro",
+  "dur": 1.92
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/11_c11.mkv",
+  "type": "speech",
+  "id": "c11",
+  "section": "intro",
+  "dur": 9.6
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/12_c12.mkv",
+  "type": "speech",
+  "id": "c12",
+  "section": "intro",
+  "dur": 3.44
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/13_s1.mkv",
+  "type": "slide",
+  "id": "s1",
+  "section": "s1",
+  "dur": 4.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/14_c14.mkv",
+  "type": "speech",
+  "id": "c14",
+  "section": "s1",
+  "dur": 11.16
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/15_c15.mkv",
+  "type": "speech",
+  "id": "c15",
+  "section": "s1",
+  "dur": 10.28
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/16_c16.mkv",
+  "type": "speech",
+  "id": "c16",
+  "section": "s1",
+  "dur": 14.4
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/17_c17.mkv",
+  "type": "speech",
+  "id": "c17",
+  "section": "s1",
+  "dur": 9.92
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/18_c18.mkv",
+  "type": "speech",
+  "id": "c18",
+  "section": "s1",
+  "dur": 12.56
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/19_c19.mkv",
+  "type": "speech",
+  "id": "c19",
+  "section": "s1",
+  "dur": 6.24
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/20_c20.mkv",
+  "type": "speech",
+  "id": "c20",
+  "section": "s1",
+  "dur": 7.48
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/21_c21.mkv",
+  "type": "speech",
+  "id": "c21",
+  "section": "s1",
+  "dur": 6.76
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/22_c22.mkv",
+  "type": "speech",
+  "id": "c22",
+  "section": "s1",
+  "dur": 9.64
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/23_c23.mkv",
+  "type": "speech",
+  "id": "c23",
+  "section": "s1",
+  "dur": 7.04
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/24_c24.mkv",
+  "type": "speech",
+  "id": "c24",
+  "section": "s1",
+  "dur": 7.12
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/25_s2.mkv",
+  "type": "slide",
+  "id": "s2",
+  "section": "s2",
+  "dur": 4.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/26_c26.mkv",
+  "type": "speech",
+  "id": "c26",
+  "section": "s2",
+  "dur": 9.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/27_c27.mkv",
+  "type": "speech",
+  "id": "c27",
+  "section": "s2",
+  "dur": 10.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/28_c28.mkv",
+  "type": "speech",
+  "id": "c28",
+  "section": "s2",
+  "dur": 9.6
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/29_c29.mkv",
+  "type": "speech",
+  "id": "c29",
+  "section": "s2",
+  "dur": 6.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/30_c30.mkv",
+  "type": "speech",
+  "id": "c30",
+  "section": "s2",
+  "dur": 6.8
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/31_c31.mkv",
+  "type": "speech",
+  "id": "c31",
+  "section": "s2",
+  "dur": 8.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/32_c32.mkv",
+  "type": "speech",
+  "id": "c32",
+  "section": "s2",
+  "dur": 9.28
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/33_c33.mkv",
+  "type": "speech",
+  "id": "c33",
+  "section": "s2",
+  "dur": 13.56
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/34_c34.mkv",
+  "type": "speech",
+  "id": "c34",
+  "section": "s2",
+  "dur": 6.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/35_c35.mkv",
+  "type": "speech",
+  "id": "c35",
+  "section": "s2",
+  "dur": 5.56
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/36_c36.mkv",
+  "type": "speech",
+  "id": "c36",
+  "section": "s2",
+  "dur": 7.96
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/37_c37.mkv",
+  "type": "speech",
+  "id": "c37",
+  "section": "s2",
+  "dur": 10.12
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/38_c38.mkv",
+  "type": "speech",
+  "id": "c38",
+  "section": "s2",
+  "dur": 10.56
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/39_c39.mkv",
+  "type": "speech",
+  "id": "c39",
+  "section": "s2",
+  "dur": 9.64
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/40_c40.mkv",
+  "type": "speech",
+  "id": "c40",
+  "section": "s2",
+  "dur": 7.76
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/41_c41.mkv",
+  "type": "speech",
+  "id": "c41",
+  "section": "s2",
+  "dur": 10.96
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/42_c42.mkv",
+  "type": "speech",
+  "id": "c42",
+  "section": "s2",
+  "dur": 5.88
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/43_message.mkv",
+  "type": "slide",
+  "id": "message",
+  "section": "s2",
+  "dur": 7.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/44_c44.mkv",
+  "type": "speech",
+  "id": "c44",
+  "section": "s2",
+  "dur": 6.32
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/45_montage.mkv",
+  "type": "slide",
+  "id": "montage",
+  "section": "s2",
+  "dur": 12.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/46_s3.mkv",
+  "type": "slide",
+  "id": "s3",
+  "section": "closing",
+  "dur": 5.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/47_c47.mkv",
+  "type": "speech",
+  "id": "c47",
+  "section": "closing",
+  "dur": 8.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/48_c48.mkv",
+  "type": "speech",
+  "id": "c48",
+  "section": "closing",
+  "dur": 5.4
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/49_c49.mkv",
+  "type": "speech",
+  "id": "c49",
+  "section": "closing",
+  "dur": 5.12
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/50_c50.mkv",
+  "type": "speech",
+  "id": "c50",
+  "section": "closing",
+  "dur": 17.8
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/51_c51.mkv",
+  "type": "speech",
+  "id": "c51",
+  "section": "closing",
+  "dur": 5.44
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/52_c52.mkv",
+  "type": "speech",
+  "id": "c52",
+  "section": "closing",
+  "dur": 2.96
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/53_c53.mkv",
+  "type": "speech",
+  "id": "c53",
+  "section": "closing",
+  "dur": 4.56
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/54_c54.mkv",
+  "type": "speech",
+  "id": "c54",
+  "section": "closing",
+  "dur": 7.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/55_c55.mkv",
+  "type": "speech",
+  "id": "c55",
+  "section": "closing",
+  "dur": 10.64
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/56_c56.mkv",
+  "type": "speech",
+  "id": "c56",
+  "section": "closing",
+  "dur": 2.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/57_c57.mkv",
+  "type": "speech",
+  "id": "c57",
+  "section": "closing",
+  "dur": 4.84
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/58_end.mkv",
+  "type": "slide",
+  "id": "end",
+  "section": "closing",
+  "dur": 3.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/fred-hulser/work/59_sting_outro.mkv",
+  "type": "sting",
+  "id": "sting_outro",
+  "section": "closing",
+  "dur": 10.0
+ }
+]

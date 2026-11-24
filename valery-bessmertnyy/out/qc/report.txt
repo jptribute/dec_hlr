@@ -1,0 +1,11 @@
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 4:41.48 (target 4:10.00 to 5:00.00)
+FAIL  everyone appears: 23 of 25, missing ['Saloni', 'Saloni']
+NOTE  not used: v09 (8175130) Duplicate upload of Mark Mansbridge's video (v08)
+NOTE  not used: v28 (8160008) Saloni's test clip ('This is a test two')
+NOTE  not used: v29 (8160002) Saloni's test clip (blank wall, 3 s)
+PASS  no black frames over 0.6 s
+PASS  no unexpected silences over 0.7 s
+PASS  loudness -16.2 LUFS integrated (target -16)
+PASS  true peak -0.6 dBFS (at most -0.3, so the AAC encode doesn't clip)
+PASS  every speaker audible: clip medians -19.7 to -14.1 LUFS

@@ -1,0 +1,303 @@
+[
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/00_sting_intro.mkv",
+  "type": "sting",
+  "id": "sting_intro",
+  "section": "open",
+  "dur": 7.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/01_title.mkv",
+  "type": "slide",
+  "id": "title",
+  "section": "open",
+  "dur": 5.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/02_c02.mkv",
+  "type": "speech",
+  "id": "c02",
+  "section": "intro",
+  "dur": 4.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/03_c03.mkv",
+  "type": "speech",
+  "id": "c03",
+  "section": "intro",
+  "dur": 3.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/04_c04.mkv",
+  "type": "speech",
+  "id": "c04",
+  "section": "intro",
+  "dur": 5.08
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/05_c05.mkv",
+  "type": "speech",
+  "id": "c05",
+  "section": "intro",
+  "dur": 2.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/06_c06.mkv",
+  "type": "speech",
+  "id": "c06",
+  "section": "intro",
+  "dur": 3.28
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/07_c07.mkv",
+  "type": "speech",
+  "id": "c07",
+  "section": "intro",
+  "dur": 4.16
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/08_c08.mkv",
+  "type": "speech",
+  "id": "c08",
+  "section": "intro",
+  "dur": 5.92
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/09_s1.mkv",
+  "type": "slide",
+  "id": "s1",
+  "section": "s1",
+  "dur": 4.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/10_c10.mkv",
+  "type": "speech",
+  "id": "c10",
+  "section": "s1",
+  "dur": 7.32
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/11_c11.mkv",
+  "type": "speech",
+  "id": "c11",
+  "section": "s1",
+  "dur": 11.4
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/12_c12.mkv",
+  "type": "speech",
+  "id": "c12",
+  "section": "s1",
+  "dur": 11.56
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/13_c13.mkv",
+  "type": "speech",
+  "id": "c13",
+  "section": "s1",
+  "dur": 7.84
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/14_c14.mkv",
+  "type": "speech",
+  "id": "c14",
+  "section": "s1",
+  "dur": 7.48
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/15_c15.mkv",
+  "type": "speech",
+  "id": "c15",
+  "section": "s1",
+  "dur": 7.64
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/16_c16.mkv",
+  "type": "speech",
+  "id": "c16",
+  "section": "s1",
+  "dur": 6.64
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/17_c17.mkv",
+  "type": "speech",
+  "id": "c17",
+  "section": "s1",
+  "dur": 6.56
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/18_c18.mkv",
+  "type": "speech",
+  "id": "c18",
+  "section": "s1",
+  "dur": 10.76
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/19_c19.mkv",
+  "type": "speech",
+  "id": "c19",
+  "section": "s1",
+  "dur": 9.56
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/20_c20.mkv",
+  "type": "speech",
+  "id": "c20",
+  "section": "s1",
+  "dur": 18.12
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/21_s2.mkv",
+  "type": "slide",
+  "id": "s2",
+  "section": "s2",
+  "dur": 4.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/22_c22.mkv",
+  "type": "speech",
+  "id": "c22",
+  "section": "s2",
+  "dur": 10.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/23_c23.mkv",
+  "type": "speech",
+  "id": "c23",
+  "section": "s2",
+  "dur": 4.88
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/24_c24.mkv",
+  "type": "speech",
+  "id": "c24",
+  "section": "s2",
+  "dur": 5.12
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/25_c25.mkv",
+  "type": "speech",
+  "id": "c25",
+  "section": "s2",
+  "dur": 9.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/26_c26.mkv",
+  "type": "speech",
+  "id": "c26",
+  "section": "s2",
+  "dur": 26.64
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/27_c27.mkv",
+  "type": "speech",
+  "id": "c27",
+  "section": "s2",
+  "dur": 6.84
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/28_c28.mkv",
+  "type": "speech",
+  "id": "c28",
+  "section": "s2",
+  "dur": 11.12
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/29_c29.mkv",
+  "type": "speech",
+  "id": "c29",
+  "section": "s2",
+  "dur": 13.48
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/30_c30.mkv",
+  "type": "speech",
+  "id": "c30",
+  "section": "s2",
+  "dur": 4.28
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/31_c31.mkv",
+  "type": "speech",
+  "id": "c31",
+  "section": "s2",
+  "dur": 18.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/32_c32.mkv",
+  "type": "speech",
+  "id": "c32",
+  "section": "s2",
+  "dur": 6.92
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/33_c33.mkv",
+  "type": "speech",
+  "id": "c33",
+  "section": "s2",
+  "dur": 11.44
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/34_s3.mkv",
+  "type": "slide",
+  "id": "s3",
+  "section": "closing",
+  "dur": 5.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/35_c35.mkv",
+  "type": "speech",
+  "id": "c35",
+  "section": "closing",
+  "dur": 3.92
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/36_c36.mkv",
+  "type": "speech",
+  "id": "c36",
+  "section": "closing",
+  "dur": 6.68
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/37_c37.mkv",
+  "type": "speech",
+  "id": "c37",
+  "section": "closing",
+  "dur": 6.6
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/38_c38.mkv",
+  "type": "speech",
+  "id": "c38",
+  "section": "closing",
+  "dur": 8.28
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/39_c39.mkv",
+  "type": "speech",
+  "id": "c39",
+  "section": "closing",
+  "dur": 7.64
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/40_c40.mkv",
+  "type": "speech",
+  "id": "c40",
+  "section": "closing",
+  "dur": 11.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/41_end.mkv",
+  "type": "slide",
+  "id": "end",
+  "section": "closing",
+  "dur": 3.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/mark-levitsky/work/42_sting_outro.mkv",
+  "type": "sting",
+  "id": "sting_outro",
+  "section": "closing",
+  "dur": 10.0
+ }
+]

@@ -1,0 +1,547 @@
+{
+ "targetSec": 480,
+ "toleranceSec": 60,
+ "names": {
+  "v01": "Kim",
+  "v02": "Kim, Ivy & Julie",
+  "v03": "Dad",
+  "v11": "Tamar Agulian",
+  "v23": "Joyce Clinton-Scott Griffin",
+  "v29": "Aunt Michele"
+ },
+ "noLabel": [
+  "v08",
+  "v19",
+  "v30",
+  "v26",
+  "v27",
+  "v28",
+  "v33"
+ ],
+ "sections": {
+  "intro": "Intro hellos",
+  "s1": "Part I: What you mean to us",
+  "s2": "Part II: Fifty years of stories",
+  "closing": "Part III: Here's to the next fifty"
+ },
+ "edl": [
+  [
+   "sting",
+   "intro"
+  ],
+  [
+   "slide",
+   "title",
+   5.0
+  ],
+  [
+   "section",
+   "intro"
+  ],
+  [
+   "clip",
+   "v41",
+   3.2,
+   16.32
+  ],
+  [
+   "clip",
+   "v07",
+   2.0,
+   6.42
+  ],
+  [
+   "clip",
+   "v47",
+   3.44,
+   6.02
+  ],
+  [
+   "clip",
+   "v14",
+   1.92,
+   4.98
+  ],
+  [
+   "clip",
+   "v25",
+   0.24,
+   3.86
+  ],
+  [
+   "clip",
+   "v15",
+   2.0,
+   8.42
+  ],
+  [
+   "clip",
+   "v46",
+   1.52,
+   3.7
+  ],
+  [
+   "clip",
+   "v13",
+   9.52,
+   11.94
+  ],
+  [
+   "clip",
+   "v11",
+   6.32,
+   15.79
+  ],
+  [
+   "clip",
+   "v05",
+   32.36,
+   34.62
+  ],
+  [
+   "section",
+   "s1"
+  ],
+  [
+   "slide",
+   "s1",
+   4.0
+  ],
+  [
+   "clip",
+   "v03",
+   21.88,
+   30.17
+  ],
+  [
+   "clip",
+   "v03",
+   37.35,
+   42.62
+  ],
+  [
+   "clip",
+   "v22",
+   102.64,
+   108.83
+  ],
+  [
+   "clip",
+   "v29",
+   11.28,
+   21.23
+  ],
+  [
+   "visual",
+   "v42",
+   1.0,
+   5.0
+  ],
+  [
+   "clip",
+   "v21",
+   33.82,
+   40.8
+  ],
+  [
+   "clip",
+   "v50",
+   53.94,
+   65.68
+  ],
+  [
+   "clip",
+   "v43",
+   2.8,
+   8.24
+  ],
+  [
+   "clip",
+   "v35",
+   15.19,
+   22.8
+  ],
+  [
+   "clip",
+   "v08",
+   3.28,
+   10.42
+  ],
+  [
+   "clip",
+   "v12",
+   7.04,
+   11.14
+  ],
+  [
+   "section",
+   "s2"
+  ],
+  [
+   "slide",
+   "s2",
+   4.0
+  ],
+  [
+   "slide",
+   "m_young",
+   10.0
+  ],
+  [
+   "clip",
+   "v22",
+   37.53,
+   46.27
+  ],
+  [
+   "clip",
+   "v22",
+   59.48,
+   68.86
+  ],
+  [
+   "clip",
+   "v19",
+   7.68,
+   16.5
+  ],
+  [
+   "clip",
+   "v39",
+   21.07,
+   39.42
+  ],
+  [
+   "clip",
+   "v11",
+   19.48,
+   35.16
+  ],
+  [
+   "clip",
+   "v11",
+   63.27,
+   70.33
+  ],
+  [
+   "clip",
+   "v37",
+   2.56,
+   16.75
+  ],
+  [
+   "clip",
+   "v37",
+   33.39,
+   39.57
+  ],
+  [
+   "clip",
+   "v40",
+   11.68,
+   18.11
+  ],
+  [
+   "slide",
+   "m_college",
+   10.0
+  ],
+  [
+   "clip",
+   "v38",
+   4.16,
+   14.58
+  ],
+  [
+   "clip",
+   "v44",
+   13.93,
+   32.17
+  ],
+  [
+   "clip",
+   "v30",
+   20.32,
+   27.98
+  ],
+  [
+   "clip",
+   "v46",
+   31.92,
+   44.12
+  ],
+  [
+   "clip",
+   "v48",
+   39.05,
+   48.6
+  ],
+  [
+   "clip",
+   "v10",
+   3.68,
+   10.5
+  ],
+  [
+   "clip",
+   "v31",
+   66.3,
+   77.5
+  ],
+  [
+   "clip",
+   "v51",
+   34.81,
+   39.39
+  ],
+  [
+   "clip",
+   "v16",
+   31.23,
+   37.97
+  ],
+  [
+   "manual",
+   "v26",
+   0.6,
+   7.0
+  ],
+  [
+   "visual",
+   "v27",
+   0.4,
+   4.4
+  ],
+  [
+   "visual",
+   "v28",
+   0.5,
+   4.0
+  ],
+  [
+   "clip",
+   "v32",
+   36.56,
+   41.83
+  ],
+  [
+   "visual",
+   "v33",
+   0.5,
+   4.0
+  ],
+  [
+   "section",
+   "closing"
+  ],
+  [
+   "slide",
+   "s3",
+   5.0
+  ],
+  [
+   "clip",
+   "v36",
+   13.28,
+   25.18
+  ],
+  [
+   "clip",
+   "v52",
+   23.95,
+   33.52
+  ],
+  [
+   "clip",
+   "v18",
+   7.04,
+   14.73
+  ],
+  [
+   "clip",
+   "v24",
+   4.16,
+   11.68
+  ],
+  [
+   "clip",
+   "v20",
+   44.88,
+   55.41
+  ],
+  [
+   "clip",
+   "v17",
+   11.2,
+   20.88
+  ],
+  [
+   "clip",
+   "v09",
+   3.84,
+   10.02
+  ],
+  [
+   "clip",
+   "v23",
+   52.34,
+   57.8
+  ],
+  [
+   "clip",
+   "v23",
+   62.18,
+   76.42
+  ],
+  [
+   "clip",
+   "v03",
+   73.75,
+   79.53
+  ],
+  [
+   "slide",
+   "m_family",
+   10.0
+  ],
+  [
+   "clip",
+   "v01",
+   1.28,
+   11.46
+  ],
+  [
+   "clip",
+   "v01",
+   49.69,
+   56.75
+  ],
+  [
+   "clip",
+   "v02",
+   8.0,
+   11.54
+  ],
+  [
+   "slide",
+   "end",
+   3.5
+  ],
+  [
+   "sting",
+   "outro"
+  ]
+ ],
+ "slides": {
+  "title": {
+   "kind": "title",
+   "kicker": "Happy 50th Birthday",
+   "name_lines": [
+    "Dale",
+    "Bertrand"
+   ],
+   "subline": "With love from family and friends",
+   "photo": "cover.png"
+  },
+  "s1": {
+   "kind": "section",
+   "numeral": "I",
+   "kicker": "Part one",
+   "title": "What you|mean to us"
+  },
+  "s2": {
+   "kind": "section",
+   "numeral": "II",
+   "kicker": "Part two",
+   "title": "Fifty years|of stories"
+  },
+  "s3": {
+   "kind": "section",
+   "numeral": "III",
+   "kicker": "Part three",
+   "title": "Here's to|the next fifty"
+  },
+  "m_young": {
+   "kind": "montage",
+   "photos": [
+    "p39.jpg",
+    "p42.jpg",
+    "p38.jpg",
+    "p34.jpg"
+   ]
+  },
+  "m_college": {
+   "kind": "montage",
+   "photos": [
+    "p29.jpg",
+    "p36.jpg",
+    "p23.jpg",
+    "p20.jpg"
+   ]
+  },
+  "m_family": {
+   "kind": "montage",
+   "photos": [
+    "p18.jpg",
+    "p08.jpg",
+    "p05.jpg",
+    "p09.jpg"
+   ]
+  },
+  "end": {
+   "kind": "end",
+   "line1": "Happy 50th,|Dale",
+   "line2": "We love you"
+  }
+ },
+ "music": [
+  {
+   "file": "Spring_In_My_Step_128k.mp3",
+   "title": "Spring In My Step"
+  },
+  {
+   "file": "Silver_Lakes_128k.mp3",
+   "title": "Silver Lakes",
+   "from": "s1"
+  },
+  {
+   "file": "Water_Lily_128k.mp3",
+   "title": "Water Lily",
+   "from": "s2"
+  },
+  {
+   "file": "Golden_Days_128k.mp3",
+   "title": "Golden Days",
+   "from": "s3"
+  }
+ ],
+ "musicOff": [],
+ "design": {
+  "mode": "light",
+  "direction": "Classy fifty (Canva D, DAHat_QXB7I): warm ivory field, towering burnt-orange Bodoni Moda '50' (and roman numerals on the section cards), ink-navy serif type, one thin orange rule, Dale's portrait as a clean rectangle on the right; numeral rises from a mask, letter-rise name, rule draws on",
+  "palette": {
+   "bg": "#f8f2e7",
+   "bgDeep": "#eee4d2",
+   "text": "#1d2a44",
+   "accent": "#c8602a",
+   "highlight": "#b4531f",
+   "muted": "#5b6680"
+  },
+  "fonts": {
+   "display": "Bodoni Moda",
+   "body": "Jost"
+  }
+ },
+ "gainTrim": {
+  "v15": 11.5,
+  "v16": 1.5,
+  "v18": 2.5
+ },
+ "unused": {
+  "v04": "Duplicate upload of v03 (Dad)",
+  "v34": "Duplicate upload of v32 (Julie Westman)",
+  "v45": "Duplicate upload of v42 (Patricia Bottoms)",
+  "v06": "Silent designed card ('Hey Dale / You are loved / Happy 50th'); no submitter name, no audio",
+  "v49": "Elbert Ventura outtake with a crude joke; skipped by request (Elbert appears via v50)"
+ }
+}

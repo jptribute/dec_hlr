@@ -1,0 +1,406 @@
+{
+ "targetSec": 330,
+ "toleranceSec": 30,
+ "names": {
+  "v02": "Chris",
+  "v03": "Nichole",
+  "v04": "Stephen",
+  "v05": "Janet",
+  "v06": "Anne & Eileen",
+  "v07": "Barbara",
+  "v08": "Michelle DeLiberty",
+  "v09": "Denise DiPaola",
+  "v10": "Bella",
+  "v11": "Lori",
+  "v12": "Steve",
+  "v17": "Linn",
+  "v19": "Alan",
+  "v20": "Elizabeth",
+  "v22": "Louis",
+  "v24": "Mike",
+  "v25": "Joseph",
+  "v26": "Carol",
+  "v27": "John Jaraczeski"
+ },
+ "noLabel": [
+  "v01",
+  "v13",
+  "v21",
+  "v23"
+ ],
+ "sections": {
+  "intro": "Happy 100th, Grace",
+  "s1": "Part I: A woman of grace",
+  "s2": "Part II: A century of stories",
+  "closing": "Part III: Here's to you, Grace"
+ },
+ "edl": [
+  [
+   "sting",
+   "intro"
+  ],
+  [
+   "slide",
+   "title",
+   5.0
+  ],
+  [
+   "section",
+   "intro"
+  ],
+  [
+   "clip",
+   "v02",
+   1.2,
+   3.3
+  ],
+  [
+   "clip",
+   "v02",
+   43.72,
+   51.17
+  ],
+  [
+   "clip",
+   "v10",
+   0.56,
+   2.82
+  ],
+  [
+   "clip",
+   "v19",
+   0.96,
+   3.94
+  ],
+  [
+   "clip",
+   "v01",
+   4.32,
+   8.34
+  ],
+  [
+   "clip",
+   "v07",
+   52.95,
+   59.38
+  ],
+  [
+   "clip",
+   "v24",
+   17.38,
+   22.75
+  ],
+  [
+   "clip",
+   "v03",
+   1.68,
+   8.02
+  ],
+  [
+   "clip",
+   "v06",
+   0.4,
+   6.9
+  ],
+  [
+   "section",
+   "s1"
+  ],
+  [
+   "slide",
+   "s1",
+   4.0
+  ],
+  [
+   "clip",
+   "v26",
+   2.64,
+   7.94
+  ],
+  [
+   "clip",
+   "v11",
+   32.73,
+   39.31
+  ],
+  [
+   "clip",
+   "v11",
+   52.31,
+   57.05
+  ],
+  [
+   "clip",
+   "v07",
+   60.43,
+   79.97
+  ],
+  [
+   "clip",
+   "v08",
+   4.72,
+   11.06
+  ],
+  [
+   "clip",
+   "v13",
+   10.4,
+   16.77
+  ],
+  [
+   "clip",
+   "v20",
+   35.02,
+   40.32
+  ],
+  [
+   "clip",
+   "v04",
+   97.08,
+   101.25
+  ],
+  [
+   "clip",
+   "v02",
+   79.44,
+   88.09
+  ],
+  [
+   "clip",
+   "v21",
+   3.76,
+   7.52
+  ],
+  [
+   "clip",
+   "v21",
+   10.72,
+   17.22
+  ],
+  [
+   "section",
+   "s2"
+  ],
+  [
+   "slide",
+   "s2",
+   4.0
+  ],
+  [
+   "clip",
+   "v04",
+   25.57,
+   34.02
+  ],
+  [
+   "clip",
+   "v24",
+   39.02,
+   62.61
+  ],
+  [
+   "clip",
+   "v05",
+   27.41,
+   34.63
+  ],
+  [
+   "clip",
+   "v02",
+   110.69,
+   117.29
+  ],
+  [
+   "clip",
+   "v11",
+   99.61,
+   103.56
+  ],
+  [
+   "clip",
+   "v27",
+   46.58,
+   58.52
+  ],
+  [
+   "clip",
+   "v22",
+   21.66,
+   33.19
+  ],
+  [
+   "clip",
+   "v23",
+   0.32,
+   5.84
+  ],
+  [
+   "slide",
+   "montage",
+   15.0
+  ],
+  [
+   "section",
+   "closing"
+  ],
+  [
+   "slide",
+   "s3",
+   5.0
+  ],
+  [
+   "clip",
+   "v12",
+   9.68,
+   13.78
+  ],
+  [
+   "clip",
+   "v17",
+   7.92,
+   16.58
+  ],
+  [
+   "clip",
+   "v09",
+   4.56,
+   13.22
+  ],
+  [
+   "clip",
+   "v25",
+   9.12,
+   16.43
+  ],
+  [
+   "clip",
+   "v01",
+   48.12,
+   53.58
+  ],
+  [
+   "clip",
+   "v27",
+   22.3,
+   27.43
+  ],
+  [
+   "clip",
+   "v27",
+   34.16,
+   36.82
+  ],
+  [
+   "clip",
+   "v02",
+   185.66,
+   202.27
+  ],
+  [
+   "slide",
+   "end",
+   3.5
+  ],
+  [
+   "sting",
+   "outro"
+  ]
+ ],
+ "slides": {
+  "title": {
+   "kind": "title",
+   "kicker": "Celebrating 100 years of",
+   "name_lines": [
+    "Grace",
+    "Mansi"
+   ],
+   "subline": "With love from family and friends",
+   "photo": "p42.jpg"
+  },
+  "s1": {
+   "kind": "section",
+   "numeral": "I",
+   "kicker": "Part one",
+   "title": "A woman of grace"
+  },
+  "s2": {
+   "kind": "section",
+   "numeral": "II",
+   "kicker": "Part two",
+   "title": "A century of stories"
+  },
+  "montage": {
+   "kind": "montage",
+   "photos": [
+    "p42.jpg",
+    "p41.jpg",
+    "p35.jpg",
+    "p05.jpg",
+    "p15.jpg",
+    "p36.jpg",
+    "p30.jpg"
+   ]
+  },
+  "s3": {
+   "kind": "section",
+   "numeral": "III",
+   "kicker": "Part three",
+   "title": "Here's to you, Grace",
+   "photos": [
+    "p02.jpg",
+    "p07.jpg"
+   ]
+  },
+  "end": {
+   "kind": "end",
+   "line1": "Happy 100th birthday",
+   "line2": "We love you, Grace"
+  }
+ },
+ "music": [
+  {
+   "file": "Spring_In_My_Step_128k.mp3",
+   "title": "Spring In My Step"
+  },
+  {
+   "file": "212_full_hello-sunshine_0191.mp3",
+   "title": "Hello Sunshine",
+   "from": "s2"
+  },
+  {
+   "file": "Golden_Days_128k.mp3",
+   "title": "Golden Days",
+   "from": "montage"
+  }
+ ],
+ "musicOff": [
+  "v23"
+ ],
+ "design": {
+  "mode": "light",
+  "direction": "Old Hollywood blush: soft blush-champagne field, deep raspberry-plum display type, gold foil hairlines and slow drifting sparkles (her feather-boa glamour); Bodoni Moda + Jost; gentle push-ins, letter-staggered reveals",
+  "palette": {
+   "bg": "#f6e6e2",
+   "bgDeep": "#ecd3cd",
+   "text": "#4a1f33",
+   "accent": "#a3365e",
+   "highlight": "#c59a4a",
+   "muted": "#8a6a72"
+  },
+  "fonts": {
+   "display": "Bodoni Moda",
+   "body": "Jost"
+  }
+ },
+ "gainTrim": {
+  "v02": 4.0,
+  "v22": 4.0
+ },
+ "unused": {
+  "v14": "Steve: picture with no audio (silent); Steve appears through v12",
+  "v15": "Steve: picture with no audio (silent); Steve appears through v12",
+  "v16": "Steve: picture with no audio (silent); Steve appears through v12",
+  "v18": "Linn: 3 s with no audio; Linn appears through v17"
+ },
+ "_sourceBoost": "v05 +14, v01 +8, v21 +6, v02 +6, v22 +4, v12 +3 dB pre-boosted with a limiter; originals in src/videos_orig"
+}

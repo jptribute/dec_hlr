@@ -1,0 +1,13 @@
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 8:51.96 (target 7:00.00 to 9:00.00)
+FAIL  everyone appears: 37 of 40, missing ['Julie Westman', 'Patricia Bottoms', 'Elbert Ventura']
+NOTE  not used: v04 (8171668) Duplicate upload of v03 (Dad)
+NOTE  not used: v34 (8166783) Duplicate upload of v32 (Julie Westman)
+NOTE  not used: v45 (8162981) Duplicate upload of v42 (Patricia Bottoms)
+NOTE  not used: v06 (8168858) Silent designed card ('Hey Dale / You are loved / Happy 50th'); no submitter name, no audio
+NOTE  not used: v49 (8160727) Elbert Ventura outtake with a crude joke; skipped by request (Elbert appears via v50)
+PASS  no black frames over 0.6 s
+PASS  no unexpected silences over 0.7 s
+PASS  loudness -16.3 LUFS integrated (target -16)
+PASS  true peak -0.8 dBFS (at most -0.3, so the AAC encode doesn't clip)
+PASS  every speaker audible: clip medians -20.0 to -15.4 LUFS

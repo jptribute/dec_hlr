@@ -1,0 +1,12 @@
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 3:57.64 (target 3:45.00 to 4:15.00)
+FAIL  everyone appears: 17 of 20, missing ['Rosa', 'Rosa', 'Melbourne Bettes']
+NOTE  not used: v01 (8182433) Generic animated card ('Catherine / You are appreciated / All the best') with no submitter name and no audio
+NOTE  not used: v12 (8173790) Rosa's pool-party footage: fun, but no room in 4 minutes (Rosa appears three times)
+NOTE  not used: v13 (8173789) Rosa's pub celebration footage: no room in 4 minutes
+NOTE  not used: v21 (8128743) Second take by the same Melbourne Bettes group as v06 (same words); v06 is used in the intro
+PASS  no black frames over 0.6 s
+PASS  no unexpected silences over 0.7 s
+PASS  loudness -16.1 LUFS integrated (target -16)
+PASS  true peak -0.5 dBFS (at most -0.3, so the AAC encode doesn't clip)
+PASS  every speaker audible: clip medians -18.9 to -15.5 LUFS

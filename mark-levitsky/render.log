@@ -1,0 +1,33 @@
+rendered title 125 10.0s
+rendered s1 100 8.3s
+rendered s2 100 8.1s
+rendered s3 125 9.8s
+rendered end 88 7.3s
+rendered label_v15 96 8.4s
+rendered label_v18 76 7.1s
+rendered label_v23 100 8.6s
+rendered label_v22 64 5.9s
+rendered label_v13 100 8.3s
+rendered label_v04 100 8.7s
+rendered label_v07 100 9.1s
+rendered label_v16 100 8.6s
+rendered label_v02 100 8.0s
+rendered label_v05 100 8.7s
+rendered label_v06 100 8.9s
+rendered label_v08 100 8.7s
+rendered label_v09 100 9.1s
+rendered label_v03 100 9.0s
+rendered label_v11 100 8.7s
+rendered label_v10 100 8.9s
+rendered label_v20 100 9.0s
+rendered label_v12 100 9.1s
+rendered label_v17 100 8.7s
+rendered label_v14 94 8.1s
+rendered label_v21 100 8.9s
+rendered label_v19 100 8.6s
+segments 43 sum 345.56
+Traceback (most recent call last):
+  File "/home/jonnatan/Documents/code/tribute/.agents/skills/tribute-highlight-reel/scripts/mix.py", line 79, in <module>
+    starts = [mstart] + [by_id[tr['from']]['a'] for tr in tracks[1:]]
+                         ~~~~~^^^^^^^^^^^^
+KeyError: 'closing'

@@ -1,0 +1,5531 @@
+{
+ "8192731": {
+  "video_url": "https://tribute-production-encode.b-cdn.net/6e/e7708ffe664c2d90b13f375bb6f87f/IMG_1058.mp4",
+  "captions": [
+   {
+    "text": "Valeria,",
+    "startMs": 1920,
+    "endMs": 2420,
+    "timestampMs": null,
+    "confidence": 0.78759766,
+    "words": [
+     {
+      "word": "Valeria,",
+      "startMs": 1920,
+      "endMs": 2420,
+      "confidence": 0.78759766
+     }
+    ]
+   },
+   {
+    "text": "happy birthday, baby.",
+    "startMs": 3760,
+    "endMs": 5540,
+    "timestampMs": null,
+    "confidence": 0.9675292966666666,
+    "words": [
+     {
+      "word": "happy",
+      "startMs": 3760,
+      "endMs": 4160,
+      "confidence": 0.99121094
+     },
+     {
+      "word": "birthday,",
+      "startMs": 4160,
+      "endMs": 4660,
+      "confidence": 0.9387207
+     },
+     {
+      "word": "baby.",
+      "startMs": 5040,
+      "endMs": 5540,
+      "confidence": 0.97265625
+     }
+    ]
+   },
+   {
+    "text": "Entering 4th Floor with so much grace.",
+    "startMs": 6960,
+    "endMs": 10500,
+    "timestampMs": null,
+    "confidence": 0.9919433571428572,
+    "words": [
+     {
+      "word": "Entering",
+      "startMs": 6960,
+      "endMs": 7460,
+      "confidence": 0.9995117
+     },
+     {
+      "word": "4th",
+      "startMs": 8080,
+      "endMs": 8400,
+      "confidence": 0.9941406
+     },
+     {
+      "word": "Floor",
+      "startMs": 8400,
+      "endMs": 8900,
+      "confidence": 1.0
+     },
+     {
+      "word": "with",
+      "startMs": 8960,
+      "endMs": 9440,
+      "confidence": 0.9951172
+     },
+     {
+      "word": "so",
+      "startMs": 9440,
+      "endMs": 9680,
+      "confidence": 1.0
+     },
+     {
+      "word": "much",
+      "startMs": 9680,
+      "endMs": 10000,
+      "confidence": 1.0
+     },
+     {
+      "word": "grace.",
+      "startMs": 10000,
+      "endMs": 10500,
+      "confidence": 0.954834
+     }
+    ]
+   },
+   {
+    "text": "You are such a woman.",
+    "startMs": 11040,
+    "endMs": 13780,
+    "timestampMs": null,
+    "confidence": 0.9612304679999999,
+    "words": [
+     {
+      "word": "You",
+      "startMs": 11040,
+      "endMs": 11280,
+      "confidence": 1.0
+     },
+     {
+      "word": "are",
+      "startMs": 11280,
+      "endMs": 11780,
+      "confidence": 1.0
+     },
+     {
+      "word": "such",
+      "startMs": 12000,
+      "endMs": 12500,
+      "confidence": 1.0
+     },
+     {
+      "word": "a",
+      "startMs": 13040,
+      "endMs": 13280,
+      "confidence": 1.0
+     },
+     {
+      "word": "woman.",
+      "startMs": 13280,
+      "endMs": 13780,
+      "confidence": 0.80615234
+     }
+    ]
+   },
+   {
+    "text": "I admire.",
+    "startMs": 13920,
+    "endMs": 14660,
+    "timestampMs": null,
+    "confidence": 0.9300537,
+    "words": [
+     {
+      "word": "I",
+      "startMs": 13920,
+      "endMs": 14160,
+      "confidence": 1.0
+     },
+     {
+      "word": "admire.",
+      "startMs": 14160,
+      "endMs": 14660,
+      "confidence": 0.8601074
+     }
+    ]
+   },
+   {
+    "text": "I love you.",
+    "startMs": 15040,
+    "endMs": 15975,
+    "timestampMs": null,
+    "confidence": 0.9670410166666666,
+    "words": [
+     {
+      "word": "I",
+      "startMs": 15040,
+      "endMs": 15200,
+      "confidence": 1.0
+     },
+     {
+      "word": "love",
+      "startMs": 15200,
+      "endMs": 15520,
+      "confidence": 1.0
+     },
+     {
+      "word": "you.",
+      "startMs": 15520,
+      "endMs": 15975,
+      "confidence": 0.90112305
+     }
+    ]
+   },
+   {
+    "text": "And I cherish the day that you",
+    "startMs": 17175,
+    "endMs": 18775,
+    "timestampMs": null,
+    "confidence": 0.9959542457142857,
+    "words": [
+     {
+      "word": "And",
+      "startMs": 17175,
+      "endMs": 17415,
+      "confidence": 0.99121094
+     },
+     {
+      "word": "I",
+      "startMs": 17415,
+      "endMs": 17655,
+      "confidence": 0.984375
+     },
+     {
+      "word": "cherish",
+      "startMs": 17655,
+      "endMs": 18055,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "the",
+      "startMs": 18055,
+      "endMs": 18215,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "day",
+      "startMs": 18215,
+      "endMs": 18375,
+      "confidence": 1.0
+     },
+     {
+      "word": "that",
+      "startMs": 18375,
+      "endMs": 18615,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "you",
+      "startMs": 18615,
+      "endMs": 18775,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "were born, and I thank the universe",
+    "startMs": 18775,
+    "endMs": 21355,
+    "timestampMs": null,
+    "confidence": 0.9555315342857142,
+    "words": [
+     {
+      "word": "were",
+      "startMs": 18775,
+      "endMs": 19015,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "born,",
+      "startMs": 19015,
+      "endMs": 19495,
+      "confidence": 0.7429199
+     },
+     {
+      "word": "and",
+      "startMs": 19495,
+      "endMs": 19815,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "I",
+      "startMs": 19815,
+      "endMs": 20215,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "thank",
+      "startMs": 20215,
+      "endMs": 20535,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "the",
+      "startMs": 20535,
+      "endMs": 20855,
+      "confidence": 1.0
+     },
+     {
+      "word": "universe",
+      "startMs": 20855,
+      "endMs": 21355,
+      "confidence": 0.9536133
+     }
+    ]
+   },
+   {
+    "text": "that you're in my life.",
+    "startMs": 21415,
+    "endMs": 22875,
+    "timestampMs": null,
+    "confidence": 0.978955078,
+    "words": [
+     {
+      "word": "that",
+      "startMs": 21415,
+      "endMs": 21575,
+      "confidence": 0.9921875
+     },
+     {
+      "word": "you're",
+      "startMs": 21575,
+      "endMs": 21975,
+      "confidence": 0.93237305
+     },
+     {
+      "word": "in",
+      "startMs": 21975,
+      "endMs": 22135,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "my",
+      "startMs": 22135,
+      "endMs": 22375,
+      "confidence": 0.9760742
+     },
+     {
+      "word": "life.",
+      "startMs": 22375,
+      "endMs": 22875,
+      "confidence": 0.9951172
+     }
+    ]
+   },
+   {
+    "text": "You are such an inspiration.",
+    "startMs": 23335,
+    "endMs": 24715,
+    "timestampMs": null,
+    "confidence": 0.927246096,
+    "words": [
+     {
+      "word": "You",
+      "startMs": 23335,
+      "endMs": 23495,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "are",
+      "startMs": 23495,
+      "endMs": 23735,
+      "confidence": 0.66308594
+     },
+     {
+      "word": "such",
+      "startMs": 23735,
+      "endMs": 23895,
+      "confidence": 1.0
+     },
+     {
+      "word": "an",
+      "startMs": 23895,
+      "endMs": 24215,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "inspiration.",
+      "startMs": 24215,
+      "endMs": 24715,
+      "confidence": 0.9770508
+     }
+    ]
+   },
+   {
+    "text": "I feel so happy to know you.",
+    "startMs": 25255,
+    "endMs": 27995,
+    "timestampMs": null,
+    "confidence": 0.9948381742857143,
+    "words": [
+     {
+      "word": "I",
+      "startMs": 25255,
+      "endMs": 25415,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "feel",
+      "startMs": 25415,
+      "endMs": 25915,
+      "confidence": 1.0
+     },
+     {
+      "word": "so",
+      "startMs": 26375,
+      "endMs": 26775,
+      "confidence": 0.99121094
+     },
+     {
+      "word": "happy",
+      "startMs": 26775,
+      "endMs": 27175,
+      "confidence": 1.0
+     },
+     {
+      "word": "to",
+      "startMs": 27175,
+      "endMs": 27255,
+      "confidence": 1.0
+     },
+     {
+      "word": "know",
+      "startMs": 27255,
+      "endMs": 27495,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "you.",
+      "startMs": 27495,
+      "endMs": 27995,
+      "confidence": 0.9746094
+     }
+    ]
+   },
+   {
+    "text": "Gracias, Puerto Escondido.",
+    "startMs": 28122,
+    "endMs": 29582,
+    "timestampMs": null,
+    "confidence": 0.59195964,
+    "words": [
+     {
+      "word": "Gracias,",
+      "startMs": 28122,
+      "endMs": 28622,
+      "confidence": 0.57788086
+     },
+     {
+      "word": "Puerto",
+      "startMs": 28762,
+      "endMs": 29082,
+      "confidence": 0.24194336
+     },
+     {
+      "word": "Escondido.",
+      "startMs": 29082,
+      "endMs": 29582,
+      "confidence": 0.9560547
+     }
+    ]
+   },
+   {
+    "text": "Gracias a Las Solas.",
+    "startMs": 30202,
+    "endMs": 31662,
+    "timestampMs": null,
+    "confidence": 0.8119506999999999,
+    "words": [
+     {
+      "word": "Gracias",
+      "startMs": 30202,
+      "endMs": 30702,
+      "confidence": 0.9880371
+     },
+     {
+      "word": "a",
+      "startMs": 30762,
+      "endMs": 30922,
+      "confidence": 0.8027344
+     },
+     {
+      "word": "Las",
+      "startMs": 30922,
+      "endMs": 31162,
+      "confidence": 0.6152344
+     },
+     {
+      "word": "Solas.",
+      "startMs": 31162,
+      "endMs": 31662,
+      "confidence": 0.8417969
+     }
+    ]
+   },
+   {
+    "text": "I hope you're having the best birthday,",
+    "startMs": 32362,
+    "endMs": 34282,
+    "timestampMs": null,
+    "confidence": 0.9735979371428571,
+    "words": [
+     {
+      "word": "I",
+      "startMs": 32362,
+      "endMs": 32602,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "hope",
+      "startMs": 32602,
+      "endMs": 32842,
+      "confidence": 1.0
+     },
+     {
+      "word": "you're",
+      "startMs": 32842,
+      "endMs": 33002,
+      "confidence": 0.99072266
+     },
+     {
+      "word": "having",
+      "startMs": 33002,
+      "endMs": 33322,
+      "confidence": 1.0
+     },
+     {
+      "word": "the",
+      "startMs": 33322,
+      "endMs": 33482,
+      "confidence": 1.0
+     },
+     {
+      "word": "best",
+      "startMs": 33482,
+      "endMs": 33882,
+      "confidence": 1.0
+     },
+     {
+      "word": "birthday,",
+      "startMs": 33882,
+      "endMs": 34282,
+      "confidence": 0.8273926
+     }
+    ]
+   },
+   {
+    "text": "darling.",
+    "startMs": 34282,
+    "endMs": 34782,
+    "timestampMs": null,
+    "confidence": 0.98217773,
+    "words": [
+     {
+      "word": "darling.",
+      "startMs": 34282,
+      "endMs": 34782,
+      "confidence": 0.98217773
+     }
+    ]
+   },
+   {
+    "text": "A lot of love and kisses to",
+    "startMs": 35562,
+    "endMs": 37482,
+    "timestampMs": null,
+    "confidence": 0.9904436414285714,
+    "words": [
+     {
+      "word": "A",
+      "startMs": 35562,
+      "endMs": 35722,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "lot",
+      "startMs": 35722,
+      "endMs": 35962,
+      "confidence": 1.0
+     },
+     {
+      "word": "of",
+      "startMs": 35962,
+      "endMs": 36362,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "love",
+      "startMs": 36362,
+      "endMs": 36682,
+      "confidence": 0.9873047
+     },
+     {
+      "word": "and",
+      "startMs": 36682,
+      "endMs": 36922,
+      "confidence": 0.9506836
+     },
+     {
+      "word": "kisses",
+      "startMs": 36922,
+      "endMs": 37322,
+      "confidence": 1.0
+     },
+     {
+      "word": "to",
+      "startMs": 37322,
+      "endMs": 37482,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "you.",
+    "startMs": 37482,
+    "endMs": 37982,
+    "timestampMs": null,
+    "confidence": 0.98657227,
+    "words": [
+     {
+      "word": "you.",
+      "startMs": 37482,
+      "endMs": 37982,
+      "confidence": 0.98657227
+     }
+    ]
+   }
+  ]
+ },
+ "8192682": {
+  "video_url": "https://tribute-production-encode.b-cdn.net/44/d44454dbb0485fad9c0396c518cd35/93065.mp4",
+  "captions": [
+   {
+    "text": "Лерунька, с днем рождения тебя от всей",
+    "startMs": 1680,
+    "endMs": 5360,
+    "timestampMs": null,
+    "confidence": 0.88432965,
+    "words": [
+     {
+      "word": "Лерунька,",
+      "startMs": 1680,
+      "endMs": 2180,
+      "confidence": 0.93029785
+     },
+     {
+      "word": "с",
+      "startMs": 2960,
+      "endMs": 3120,
+      "confidence": 0.9863281
+     },
+     {
+      "word": "днем",
+      "startMs": 3120,
+      "endMs": 3440,
+      "confidence": 0.8635254
+     },
+     {
+      "word": "рождения",
+      "startMs": 3440,
+      "endMs": 3940,
+      "confidence": 0.9580078
+     },
+     {
+      "word": "тебя",
+      "startMs": 4640,
+      "endMs": 4880,
+      "confidence": 0.8540039
+     },
+     {
+      "word": "от",
+      "startMs": 4880,
+      "endMs": 4960,
+      "confidence": 0.6010742
+     },
+     {
+      "word": "всей",
+      "startMs": 4960,
+      "endMs": 5360,
+      "confidence": 0.9970703
+     }
+    ]
+   },
+   {
+    "text": "нашей семьи!",
+    "startMs": 5360,
+    "endMs": 6020,
+    "timestampMs": null,
+    "confidence": 0.9150390500000001,
+    "words": [
+     {
+      "word": "нашей",
+      "startMs": 5360,
+      "endMs": 5520,
+      "confidence": 0.9941406
+     },
+     {
+      "word": "семьи!",
+      "startMs": 5520,
+      "endMs": 6020,
+      "confidence": 0.8359375
+     }
+    ]
+   },
+   {
+    "text": "Ура!",
+    "startMs": 6160,
+    "endMs": 6660,
+    "timestampMs": null,
+    "confidence": 0.62475586,
+    "words": [
+     {
+      "word": "Ура!",
+      "startMs": 6160,
+      "endMs": 6660,
+      "confidence": 0.62475586
+     }
+    ]
+   },
+   {
+    "text": "С сорокет это на самом деле круто.",
+    "startMs": 8080,
+    "endMs": 10640,
+    "timestampMs": null,
+    "confidence": 0.8652460014285713,
+    "words": [
+     {
+      "word": "С",
+      "startMs": 8080,
+      "endMs": 8320,
+      "confidence": 0.74316406
+     },
+     {
+      "word": "сорокет",
+      "startMs": 8320,
+      "endMs": 8820,
+      "confidence": 0.9305013
+     },
+     {
+      "word": "это",
+      "startMs": 8960,
+      "endMs": 9080,
+      "confidence": 0.8911133
+     },
+     {
+      "word": "на",
+      "startMs": 9080,
+      "endMs": 9200,
+      "confidence": 0.69921875
+     },
+     {
+      "word": "самом",
+      "startMs": 9200,
+      "endMs": 9440,
+      "confidence": 1.0
+     },
+     {
+      "word": "деле",
+      "startMs": 9440,
+      "endMs": 9940,
+      "confidence": 0.9941406
+     },
+     {
+      "word": "круто.",
+      "startMs": 10160,
+      "endMs": 10640,
+      "confidence": 0.798584
+     }
+    ]
+   },
+   {
+    "text": "Это почти как 20 лет, только с",
+    "startMs": 10640,
+    "endMs": 12680,
+    "timestampMs": null,
+    "confidence": 0.91434152,
+    "words": [
+     {
+      "word": "Это",
+      "startMs": 10640,
+      "endMs": 11140,
+      "confidence": 0.9819336
+     },
+     {
+      "word": "почти",
+      "startMs": 11360,
+      "endMs": 11520,
+      "confidence": 0.98828125
+     },
+     {
+      "word": "как",
+      "startMs": 11520,
+      "endMs": 11840,
+      "confidence": 0.9243164
+     },
+     {
+      "word": "20",
+      "startMs": 11840,
+      "endMs": 12000,
+      "confidence": 0.75390625
+     },
+     {
+      "word": "лет,",
+      "startMs": 12000,
+      "endMs": 12160,
+      "confidence": 0.75683594
+     },
+     {
+      "word": "только",
+      "startMs": 12160,
+      "endMs": 12320,
+      "confidence": 0.9951172
+     },
+     {
+      "word": "с",
+      "startMs": 12320,
+      "endMs": 12680,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "деньгами и без прыщей.",
+    "startMs": 12680,
+    "endMs": 13860,
+    "timestampMs": null,
+    "confidence": 0.977722175,
+    "words": [
+     {
+      "word": "деньгами",
+      "startMs": 12680,
+      "endMs": 13040,
+      "confidence": 1.0
+     },
+     {
+      "word": "и",
+      "startMs": 13040,
+      "endMs": 13200,
+      "confidence": 0.9926758
+     },
+     {
+      "word": "без",
+      "startMs": 13200,
+      "endMs": 13360,
+      "confidence": 1.0
+     },
+     {
+      "word": "прыщей.",
+      "startMs": 13360,
+      "endMs": 13860,
+      "confidence": 0.9182129
+     }
+    ]
+   },
+   {
+    "text": "Пусть 1-го будет побольше, а о 2-ом",
+    "startMs": 16125,
+    "endMs": 19149,
+    "timestampMs": null,
+    "confidence": 0.9520786814285714,
+    "words": [
+     {
+      "word": "Пусть",
+      "startMs": 16125,
+      "endMs": 16557,
+      "confidence": 0.9941406
+     },
+     {
+      "word": "1-го",
+      "startMs": 16557,
+      "endMs": 16989,
+      "confidence": 0.78466797
+     },
+     {
+      "word": "будет",
+      "startMs": 16989,
+      "endMs": 17421,
+      "confidence": 0.99121094
+     },
+     {
+      "word": "побольше,",
+      "startMs": 17421,
+      "endMs": 17853,
+      "confidence": 0.982666
+     },
+     {
+      "word": "а",
+      "startMs": 17853,
+      "endMs": 18285,
+      "confidence": 0.986084
+     },
+     {
+      "word": "о",
+      "startMs": 18285,
+      "endMs": 18717,
+      "confidence": 0.9404297
+     },
+     {
+      "word": "2-ом",
+      "startMs": 18717,
+      "endMs": 19149,
+      "confidence": 0.98535156
+     }
+    ]
+   },
+   {
+    "text": "вообще не вспоминать.",
+    "startMs": 19149,
+    "endMs": 20445,
+    "timestampMs": null,
+    "confidence": 0.9886610233333334,
+    "words": [
+     {
+      "word": "вообще",
+      "startMs": 19149,
+      "endMs": 19581,
+      "confidence": 0.97998047
+     },
+     {
+      "word": "не",
+      "startMs": 19581,
+      "endMs": 20013,
+      "confidence": 1.0
+     },
+     {
+      "word": "вспоминать.",
+      "startMs": 20013,
+      "endMs": 20445,
+      "confidence": 0.9860026
+     }
+    ]
+   },
+   {
+    "text": "Вань, ты перепутал Лене всего лишь 20,",
+    "startMs": 20445,
+    "endMs": 22865,
+    "timestampMs": null,
+    "confidence": 0.8887416257142858,
+    "words": [
+     {
+      "word": "Вань,",
+      "startMs": 20445,
+      "endMs": 20845,
+      "confidence": 0.86376953
+     },
+     {
+      "word": "ты",
+      "startMs": 20845,
+      "endMs": 20925,
+      "confidence": 0.9453125
+     },
+     {
+      "word": "перепутал",
+      "startMs": 20925,
+      "endMs": 21425,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "Лене",
+      "startMs": 21485,
+      "endMs": 21765,
+      "confidence": 0.7680664
+     },
+     {
+      "word": "всего",
+      "startMs": 21765,
+      "endMs": 22045,
+      "confidence": 0.99121094
+     },
+     {
+      "word": "лишь",
+      "startMs": 22045,
+      "endMs": 22365,
+      "confidence": 0.9863281
+     },
+     {
+      "word": "20,",
+      "startMs": 22365,
+      "endMs": 22865,
+      "confidence": 0.67041016
+     }
+    ]
+   },
+   {
+    "text": "остальное это небольшой опыт.",
+    "startMs": 23405,
+    "endMs": 25005,
+    "timestampMs": null,
+    "confidence": 0.918334965,
+    "words": [
+     {
+      "word": "остальное",
+      "startMs": 23405,
+      "endMs": 23905,
+      "confidence": 0.9003906
+     },
+     {
+      "word": "это",
+      "startMs": 24045,
+      "endMs": 24125,
+      "confidence": 0.8911133
+     },
+     {
+      "word": "небольшой",
+      "startMs": 24125,
+      "endMs": 24625,
+      "confidence": 0.8989258
+     },
+     {
+      "word": "опыт.",
+      "startMs": 24765,
+      "endMs": 25005,
+      "confidence": 0.98291016
+     }
+    ]
+   },
+   {
+    "text": "Но самое главное, чтобы муж и ребенок",
+    "startMs": 25005,
+    "endMs": 28310,
+    "timestampMs": null,
+    "confidence": 0.9005301242857142,
+    "words": [
+     {
+      "word": "Но",
+      "startMs": 25005,
+      "endMs": 25085,
+      "confidence": 0.6123047
+     },
+     {
+      "word": "самое",
+      "startMs": 25085,
+      "endMs": 25405,
+      "confidence": 0.96435547
+     },
+     {
+      "word": "главное,",
+      "startMs": 25405,
+      "endMs": 25725,
+      "confidence": 0.7705078
+     },
+     {
+      "word": "чтобы",
+      "startMs": 25725,
+      "endMs": 26225,
+      "confidence": 0.9892578
+     },
+     {
+      "word": "муж",
+      "startMs": 27005,
+      "endMs": 27505,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "и",
+      "startMs": 28150,
+      "endMs": 28230,
+      "confidence": 0.9863281
+     },
+     {
+      "word": "ребенок",
+      "startMs": 28230,
+      "endMs": 28310,
+      "confidence": 0.9838867
+     }
+    ]
+   },
+   {
+    "text": "не доводили тебя до белого каления.",
+    "startMs": 28310,
+    "endMs": 30810,
+    "timestampMs": null,
+    "confidence": 0.9731241833333333,
+    "words": [
+     {
+      "word": "не",
+      "startMs": 28310,
+      "endMs": 28390,
+      "confidence": 0.9394531
+     },
+     {
+      "word": "доводили",
+      "startMs": 28390,
+      "endMs": 28890,
+      "confidence": 0.99194336
+     },
+     {
+      "word": "тебя",
+      "startMs": 29590,
+      "endMs": 29830,
+      "confidence": 0.9819336
+     },
+     {
+      "word": "до",
+      "startMs": 29830,
+      "endMs": 29990,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "белого",
+      "startMs": 29990,
+      "endMs": 30310,
+      "confidence": 0.9921875
+     },
+     {
+      "word": "каления.",
+      "startMs": 30310,
+      "endMs": 30810,
+      "confidence": 0.9342041
+     }
+    ]
+   },
+   {
+    "text": "Чтобы муж так носил, цветы дарил",
+    "startMs": 31270,
+    "endMs": 34490,
+    "timestampMs": null,
+    "confidence": 0.81046549,
+    "words": [
+     {
+      "word": "Чтобы",
+      "startMs": 31270,
+      "endMs": 31510,
+      "confidence": 0.6496582
+     },
+     {
+      "word": "муж",
+      "startMs": 31510,
+      "endMs": 32010,
+      "confidence": 0.9941406
+     },
+     {
+      "word": "так",
+      "startMs": 32390,
+      "endMs": 32550,
+      "confidence": 0.5991211
+     },
+     {
+      "word": "носил,",
+      "startMs": 32550,
+      "endMs": 32630,
+      "confidence": 0.6501465
+     },
+     {
+      "word": "цветы",
+      "startMs": 32630,
+      "endMs": 33130,
+      "confidence": 0.9707031
+     },
+     {
+      "word": "дарил",
+      "startMs": 33990,
+      "endMs": 34490,
+      "confidence": 0.99902344
+     }
+    ]
+   },
+   {
+    "text": "и всю так сильно любил,",
+    "startMs": 38070,
+    "endMs": 39850,
+    "timestampMs": null,
+    "confidence": 0.892041016,
+    "words": [
+     {
+      "word": "и",
+      "startMs": 38070,
+      "endMs": 38230,
+      "confidence": 0.732666
+     },
+     {
+      "word": "всю",
+      "startMs": 38230,
+      "endMs": 38730,
+      "confidence": 0.88671875
+     },
+     {
+      "word": "так",
+      "startMs": 38790,
+      "endMs": 38950,
+      "confidence": 0.9770508
+     },
+     {
+      "word": "сильно",
+      "startMs": 38950,
+      "endMs": 39350,
+      "confidence": 0.9921875
+     },
+     {
+      "word": "любил,",
+      "startMs": 39350,
+      "endMs": 39850,
+      "confidence": 0.87158203
+     }
+    ]
+   },
+   {
+    "text": "как мы тебя.",
+    "startMs": 42925,
+    "endMs": 43138,
+    "timestampMs": null,
+    "confidence": 0.9221191366666667,
+    "words": [
+     {
+      "word": "как",
+      "startMs": 42925,
+      "endMs": 43085,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "мы",
+      "startMs": 43085,
+      "endMs": 43112,
+      "confidence": 0.98291016
+     },
+     {
+      "word": "тебя.",
+      "startMs": 43112,
+      "endMs": 43138,
+      "confidence": 0.7873535
+     }
+    ]
+   },
+   {
+    "text": "С днем",
+    "startMs": 43138,
+    "endMs": 43665,
+    "timestampMs": null,
+    "confidence": 0.42364501,
+    "words": [
+     {
+      "word": "С",
+      "startMs": 43138,
+      "endMs": 43165,
+      "confidence": 0.13562012
+     },
+     {
+      "word": "днем",
+      "startMs": 43165,
+      "endMs": 43665,
+      "confidence": 0.7116699
+     }
+    ]
+   },
+   {
+    "text": "рождения,",
+    "startMs": 45525,
+    "endMs": 46025,
+    "timestampMs": null,
+    "confidence": 0.91748047,
+    "words": [
+     {
+      "word": "рождения,",
+      "startMs": 45525,
+      "endMs": 46025,
+      "confidence": 0.91748047
+     }
+    ]
+   },
+   {
+    "text": "дорогая наша умница, красавица!",
+    "startMs": 47885,
+    "endMs": 49665,
+    "timestampMs": null,
+    "confidence": 0.8891296375,
+    "words": [
+     {
+      "word": "дорогая",
+      "startMs": 47885,
+      "endMs": 48365,
+      "confidence": 0.9890137
+     },
+     {
+      "word": "наша",
+      "startMs": 48365,
+      "endMs": 48605,
+      "confidence": 0.9863281
+     },
+     {
+      "word": "умница,",
+      "startMs": 48605,
+      "endMs": 49105,
+      "confidence": 0.8564453
+     },
+     {
+      "word": "красавица!",
+      "startMs": 49165,
+      "endMs": 49665,
+      "confidence": 0.72473145
+     }
+    ]
+   },
+   {
+    "text": "Желаю тебе продолжать в том же духе,",
+    "startMs": 50365,
+    "endMs": 54330,
+    "timestampMs": null,
+    "confidence": 0.9591471328571428,
+    "words": [
+     {
+      "word": "Желаю",
+      "startMs": 50365,
+      "endMs": 50765,
+      "confidence": 0.9555664
+     },
+     {
+      "word": "тебе",
+      "startMs": 50765,
+      "endMs": 51265,
+      "confidence": 0.8588867
+     },
+     {
+      "word": "продолжать",
+      "startMs": 51485,
+      "endMs": 51985,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "в",
+      "startMs": 52830,
+      "endMs": 52990,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "том",
+      "startMs": 52990,
+      "endMs": 53230,
+      "confidence": 0.9941406
+     },
+     {
+      "word": "же",
+      "startMs": 53230,
+      "endMs": 53730,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "духе,",
+      "startMs": 53830,
+      "endMs": 54330,
+      "confidence": 0.9112956
+     }
+    ]
+   },
+   {
+    "text": "чтобы у тебя всегда была такая",
+    "startMs": 54430,
+    "endMs": 55890,
+    "timestampMs": null,
+    "confidence": 0.934651695,
+    "words": [
+     {
+      "word": "чтобы",
+      "startMs": 54430,
+      "endMs": 54550,
+      "confidence": 0.9003906
+     },
+     {
+      "word": "у",
+      "startMs": 54550,
+      "endMs": 54670,
+      "confidence": 0.9448242
+     },
+     {
+      "word": "тебя",
+      "startMs": 54670,
+      "endMs": 54910,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "всегда",
+      "startMs": 54910,
+      "endMs": 55150,
+      "confidence": 0.9506836
+     },
+     {
+      "word": "была",
+      "startMs": 55150,
+      "endMs": 55390,
+      "confidence": 0.9902344
+     },
+     {
+      "word": "такая",
+      "startMs": 55390,
+      "endMs": 55890,
+      "confidence": 0.82373047
+     }
+    ]
+   },
+   {
+    "text": "неиссякаемая энергия, много тебе",
+    "startMs": 56350,
+    "endMs": 58250,
+    "timestampMs": null,
+    "confidence": 0.94262695,
+    "words": [
+     {
+      "word": "неиссякаемая",
+      "startMs": 56350,
+      "endMs": 56510,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "энергия,",
+      "startMs": 56510,
+      "endMs": 57010,
+      "confidence": 0.8569336
+     },
+     {
+      "word": "много",
+      "startMs": 57130,
+      "endMs": 57630,
+      "confidence": 0.94384766
+     },
+     {
+      "word": "тебе",
+      "startMs": 57750,
+      "endMs": 58250,
+      "confidence": 0.9707031
+     }
+    ]
+   },
+   {
+    "text": "творчества, здоровья, любви, счастья,",
+    "startMs": 58370,
+    "endMs": 61410,
+    "timestampMs": null,
+    "confidence": 0.9283854375,
+    "words": [
+     {
+      "word": "творчества,",
+      "startMs": 58370,
+      "endMs": 58870,
+      "confidence": 0.98795575
+     },
+     {
+      "word": "здоровья,",
+      "startMs": 58990,
+      "endMs": 59490,
+      "confidence": 0.9812012
+     },
+     {
+      "word": "любви,",
+      "startMs": 60270,
+      "endMs": 60770,
+      "confidence": 0.9013672
+     },
+     {
+      "word": "счастья,",
+      "startMs": 60910,
+      "endMs": 61410,
+      "confidence": 0.8430176
+     }
+    ]
+   },
+   {
+    "text": "чтобы тебе",
+    "startMs": 62030,
+    "endMs": 63650,
+    "timestampMs": null,
+    "confidence": 0.986084,
+    "words": [
+     {
+      "word": "чтобы",
+      "startMs": 62030,
+      "endMs": 62530,
+      "confidence": 0.9819336
+     },
+     {
+      "word": "тебе",
+      "startMs": 63150,
+      "endMs": 63650,
+      "confidence": 0.9902344
+     }
+    ]
+   },
+   {
+    "text": "хватало сил на все, чтобы ты высыпалась,",
+    "startMs": 64590,
+    "endMs": 66850,
+    "timestampMs": null,
+    "confidence": 0.9531686085714286,
+    "words": [
+     {
+      "word": "хватало",
+      "startMs": 64590,
+      "endMs": 64910,
+      "confidence": 0.99072266
+     },
+     {
+      "word": "сил",
+      "startMs": 64910,
+      "endMs": 65150,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "на",
+      "startMs": 65150,
+      "endMs": 65310,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "все,",
+      "startMs": 65310,
+      "endMs": 65810,
+      "confidence": 0.8598633
+     },
+     {
+      "word": "чтобы",
+      "startMs": 65950,
+      "endMs": 66190,
+      "confidence": 0.9941406
+     },
+     {
+      "word": "ты",
+      "startMs": 66190,
+      "endMs": 66350,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "высыпалась,",
+      "startMs": 66350,
+      "endMs": 66850,
+      "confidence": 0.833313
+     }
+    ]
+   },
+   {
+    "text": "Да?",
+    "startMs": 72255,
+    "endMs": 72426,
+    "timestampMs": null,
+    "confidence": 0.8745117,
+    "words": [
+     {
+      "word": "Да?",
+      "startMs": 72255,
+      "endMs": 72426,
+      "confidence": 0.8745117
+     }
+    ]
+   },
+   {
+    "text": "Да!",
+    "startMs": 72426,
+    "endMs": 72598,
+    "timestampMs": null,
+    "confidence": 0.48254395,
+    "words": [
+     {
+      "word": "Да!",
+      "startMs": 72426,
+      "endMs": 72598,
+      "confidence": 0.48254395
+     }
+    ]
+   },
+   {
+    "text": "Чтобы Лерочка тебе спать давала,",
+    "startMs": 72598,
+    "endMs": 73455,
+    "timestampMs": null,
+    "confidence": 0.8726155600000001,
+    "words": [
+     {
+      "word": "Чтобы",
+      "startMs": 72598,
+      "endMs": 72769,
+      "confidence": 0.8811035
+     },
+     {
+      "word": "Лерочка",
+      "startMs": 72769,
+      "endMs": 72941,
+      "confidence": 0.711792
+     },
+     {
+      "word": "тебе",
+      "startMs": 72941,
+      "endMs": 73112,
+      "confidence": 0.80908203
+     },
+     {
+      "word": "спать",
+      "startMs": 73112,
+      "endMs": 73284,
+      "confidence": 0.97998047
+     },
+     {
+      "word": "давала,",
+      "startMs": 73284,
+      "endMs": 73455,
+      "confidence": 0.9811198
+     }
+    ]
+   },
+   {
+    "text": "вдохновляла на новые свершения, и чтобы у",
+    "startMs": 73455,
+    "endMs": 77455,
+    "timestampMs": null,
+    "confidence": 0.9690917985714285,
+    "words": [
+     {
+      "word": "вдохновляла",
+      "startMs": 73455,
+      "endMs": 73955,
+      "confidence": 0.9916992
+     },
+     {
+      "word": "на",
+      "startMs": 74015,
+      "endMs": 74495,
+      "confidence": 0.9741211
+     },
+     {
+      "word": "новые",
+      "startMs": 74495,
+      "endMs": 74995,
+      "confidence": 0.98999023
+     },
+     {
+      "word": "свершения,",
+      "startMs": 75455,
+      "endMs": 75955,
+      "confidence": 0.90351564
+     },
+     {
+      "word": "и",
+      "startMs": 76735,
+      "endMs": 77135,
+      "confidence": 0.96972656
+     },
+     {
+      "word": "чтобы",
+      "startMs": 77135,
+      "endMs": 77295,
+      "confidence": 0.9614258
+     },
+     {
+      "word": "у",
+      "startMs": 77295,
+      "endMs": 77455,
+      "confidence": 0.99316406
+     }
+    ]
+   },
+   {
+    "text": "тебя всегда хватало сил и времени на",
+    "startMs": 77455,
+    "endMs": 79375,
+    "timestampMs": null,
+    "confidence": 0.9900599842857142,
+    "words": [
+     {
+      "word": "тебя",
+      "startMs": 77455,
+      "endMs": 77695,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "всегда",
+      "startMs": 77695,
+      "endMs": 77855,
+      "confidence": 0.98828125
+     },
+     {
+      "word": "хватало",
+      "startMs": 77855,
+      "endMs": 78335,
+      "confidence": 0.9892578
+     },
+     {
+      "word": "сил",
+      "startMs": 78335,
+      "endMs": 78495,
+      "confidence": 0.9819336
+     },
+     {
+      "word": "и",
+      "startMs": 78495,
+      "endMs": 78735,
+      "confidence": 0.9797363
+     },
+     {
+      "word": "времени",
+      "startMs": 78735,
+      "endMs": 79215,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "на",
+      "startMs": 79215,
+      "endMs": 79375,
+      "confidence": 0.9951172
+     }
+    ]
+   },
+   {
+    "text": "себя любимую, нашу любимую девочку.",
+    "startMs": 79375,
+    "endMs": 81819,
+    "timestampMs": null,
+    "confidence": 0.8321940059999999,
+    "words": [
+     {
+      "word": "себя",
+      "startMs": 79375,
+      "endMs": 79875,
+      "confidence": 0.5
+     },
+     {
+      "word": "любимую,",
+      "startMs": 80015,
+      "endMs": 80515,
+      "confidence": 0.83968097
+     },
+     {
+      "word": "нашу",
+      "startMs": 80575,
+      "endMs": 80815,
+      "confidence": 0.97509766
+     },
+     {
+      "word": "любимую",
+      "startMs": 80815,
+      "endMs": 81315,
+      "confidence": 1.0
+     },
+     {
+      "word": "девочку.",
+      "startMs": 81455,
+      "endMs": 81819,
+      "confidence": 0.8461914
+     }
+    ]
+   },
+   {
+    "text": "Целуем обнимаем Миша мы обнимаем иди сюда",
+    "startMs": 81979,
+    "endMs": 85019,
+    "timestampMs": null,
+    "confidence": 0.8032400985714286,
+    "words": [
+     {
+      "word": "Целуем",
+      "startMs": 81979,
+      "endMs": 82459,
+      "confidence": 0.8355713
+     },
+     {
+      "word": "обнимаем",
+      "startMs": 82459,
+      "endMs": 82959,
+      "confidence": 0.8984375
+     },
+     {
+      "word": "Миша",
+      "startMs": 83819,
+      "endMs": 83899,
+      "confidence": 0.4350586
+     },
+     {
+      "word": "мы",
+      "startMs": 83899,
+      "endMs": 84059,
+      "confidence": 0.57714844
+     },
+     {
+      "word": "обнимаем",
+      "startMs": 84059,
+      "endMs": 84539,
+      "confidence": 0.9746094
+     },
+     {
+      "word": "иди",
+      "startMs": 84539,
+      "endMs": 84699,
+      "confidence": 0.9135742
+     },
+     {
+      "word": "сюда",
+      "startMs": 84699,
+      "endMs": 85019,
+      "confidence": 0.98828125
+     }
+    ]
+   },
+   {
+    "text": "скорей целуем и обнимаем",
+    "startMs": 85019,
+    "endMs": 86159,
+    "timestampMs": null,
+    "confidence": 0.7446899425,
+    "words": [
+     {
+      "word": "скорей",
+      "startMs": 85019,
+      "endMs": 85259,
+      "confidence": 0.57470703
+     },
+     {
+      "word": "целуем",
+      "startMs": 85259,
+      "endMs": 85579,
+      "confidence": 0.7961426
+     },
+     {
+      "word": "и",
+      "startMs": 85579,
+      "endMs": 85659,
+      "confidence": 0.6557617
+     },
+     {
+      "word": "обнимаем",
+      "startMs": 85659,
+      "endMs": 86159,
+      "confidence": 0.95214844
+     }
+    ]
+   }
+  ]
+ },
+ "8192681": {
+  "video_url": "https://tribute-production-encode.b-cdn.net/7b/ed0b128d34460587e3bec54930defb/93064.mp4",
+  "captions": [
+   {
+    "text": "Привет, Лена!",
+    "startMs": 480,
+    "endMs": 2020,
+    "timestampMs": null,
+    "confidence": 0.8063964800000001,
+    "words": [
+     {
+      "word": "Привет,",
+      "startMs": 480,
+      "endMs": 980,
+      "confidence": 0.7836914
+     },
+     {
+      "word": "Лена!",
+      "startMs": 1520,
+      "endMs": 2020,
+      "confidence": 0.82910156
+     }
+    ]
+   },
+   {
+    "text": "С днем рождения!",
+    "startMs": 3040,
+    "endMs": 4020,
+    "timestampMs": null,
+    "confidence": 0.8571777266666668,
+    "words": [
+     {
+      "word": "С",
+      "startMs": 3040,
+      "endMs": 3120,
+      "confidence": 0.9863281
+     },
+     {
+      "word": "днем",
+      "startMs": 3120,
+      "endMs": 3520,
+      "confidence": 0.65283203
+     },
+     {
+      "word": "рождения!",
+      "startMs": 3520,
+      "endMs": 4020,
+      "confidence": 0.93237305
+     }
+    ]
+   },
+   {
+    "text": "Я Босс!",
+    "startMs": 5520,
+    "endMs": 6500,
+    "timestampMs": null,
+    "confidence": 0.742614745,
+    "words": [
+     {
+      "word": "Я",
+      "startMs": 5520,
+      "endMs": 6000,
+      "confidence": 0.99121094
+     },
+     {
+      "word": "Босс!",
+      "startMs": 6000,
+      "endMs": 6500,
+      "confidence": 0.49401855
+     }
+    ]
+   },
+   {
+    "text": "Молокосос!",
+    "startMs": 7600,
+    "endMs": 8100,
+    "timestampMs": null,
+    "confidence": 0.9388672,
+    "words": [
+     {
+      "word": "Молокосос!",
+      "startMs": 7600,
+      "endMs": 8100,
+      "confidence": 0.9388672
+     }
+    ]
+   }
+  ]
+ },
+ "8192663": {
+  "video_url": "https://tribute-production-encode.b-cdn.net/00/d3601244a14db9bca378ce473820bb/115093.mp4",
+  "captions": [
+   {
+    "text": "Ну что, старушка моя, собелеем!",
+    "startMs": 0,
+    "endMs": 3380,
+    "timestampMs": null,
+    "confidence": 0.8053711,
+    "words": [
+     {
+      "word": "Ну",
+      "startMs": 0,
+      "endMs": 400,
+      "confidence": 0.75439453
+     },
+     {
+      "word": "что,",
+      "startMs": 400,
+      "endMs": 900,
+      "confidence": 0.7849121
+     },
+     {
+      "word": "старушка",
+      "startMs": 1600,
+      "endMs": 1920,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "моя,",
+      "startMs": 1920,
+      "endMs": 2420,
+      "confidence": 0.9157715
+     },
+     {
+      "word": "собелеем!",
+      "startMs": 2880,
+      "endMs": 3380,
+      "confidence": 0.57373047
+     }
+    ]
+   },
+   {
+    "text": "Зашили, да?",
+    "startMs": 4560,
+    "endMs": 5660,
+    "timestampMs": null,
+    "confidence": 0.71402995,
+    "words": [
+     {
+      "word": "Зашили,",
+      "startMs": 4560,
+      "endMs": 5060,
+      "confidence": 0.570638
+     },
+     {
+      "word": "да?",
+      "startMs": 5160,
+      "endMs": 5660,
+      "confidence": 0.8574219
+     }
+    ]
+   },
+   {
+    "text": "Ну для меня всегда",
+    "startMs": 5760,
+    "endMs": 7700,
+    "timestampMs": null,
+    "confidence": 0.7982177725,
+    "words": [
+     {
+      "word": "Ну",
+      "startMs": 5760,
+      "endMs": 6260,
+      "confidence": 0.46289062
+     },
+     {
+      "word": "для",
+      "startMs": 6640,
+      "endMs": 6880,
+      "confidence": 0.97998047
+     },
+     {
+      "word": "меня",
+      "startMs": 6880,
+      "endMs": 7200,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "всегда",
+      "startMs": 7200,
+      "endMs": 7700,
+      "confidence": 0.75097656
+     }
+    ]
+   },
+   {
+    "text": "будет 20, просто с хорошим опытом.",
+    "startMs": 8880,
+    "endMs": 11380,
+    "timestampMs": null,
+    "confidence": 0.9037272133333333,
+    "words": [
+     {
+      "word": "будет",
+      "startMs": 8880,
+      "endMs": 9280,
+      "confidence": 0.79052734
+     },
+     {
+      "word": "20,",
+      "startMs": 9280,
+      "endMs": 9680,
+      "confidence": 0.7451172
+     },
+     {
+      "word": "просто",
+      "startMs": 9680,
+      "endMs": 10180,
+      "confidence": 0.9863281
+     },
+     {
+      "word": "с",
+      "startMs": 10400,
+      "endMs": 10560,
+      "confidence": 0.9819336
+     },
+     {
+      "word": "хорошим",
+      "startMs": 10560,
+      "endMs": 10880,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "опытом.",
+      "startMs": 10880,
+      "endMs": 11380,
+      "confidence": 0.9194336
+     }
+    ]
+   },
+   {
+    "text": "Желаю чтобы года исчислялись только",
+    "startMs": 12965,
+    "endMs": 15605,
+    "timestampMs": null,
+    "confidence": 0.8226318420000001,
+    "words": [
+     {
+      "word": "Желаю",
+      "startMs": 12965,
+      "endMs": 13465,
+      "confidence": 0.6390381
+     },
+     {
+      "word": "чтобы",
+      "startMs": 14245,
+      "endMs": 14325,
+      "confidence": 0.76464844
+     },
+     {
+      "word": "года",
+      "startMs": 14325,
+      "endMs": 14805,
+      "confidence": 0.73779297
+     },
+     {
+      "word": "исчислялись",
+      "startMs": 14805,
+      "endMs": 15305,
+      "confidence": 0.9946289
+     },
+     {
+      "word": "только",
+      "startMs": 15365,
+      "endMs": 15605,
+      "confidence": 0.9770508
+     }
+    ]
+   },
+   {
+    "text": "скушанными тортиками и нелепыми селфи,",
+    "startMs": 15605,
+    "endMs": 18505,
+    "timestampMs": null,
+    "confidence": 0.8181518560000001,
+    "words": [
+     {
+      "word": "скушанными",
+      "startMs": 15605,
+      "endMs": 16105,
+      "confidence": 0.7800293
+     },
+     {
+      "word": "тортиками",
+      "startMs": 16405,
+      "endMs": 16905,
+      "confidence": 0.9897461
+     },
+     {
+      "word": "и",
+      "startMs": 17285,
+      "endMs": 17445,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "нелепыми",
+      "startMs": 17445,
+      "endMs": 17945,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "селфи,",
+      "startMs": 18005,
+      "endMs": 18505,
+      "confidence": 0.322937
+     }
+    ]
+   },
+   {
+    "text": "люблю целую тебя скучаю!",
+    "startMs": 19925,
+    "endMs": 22425,
+    "timestampMs": null,
+    "confidence": 0.743499755,
+    "words": [
+     {
+      "word": "люблю",
+      "startMs": 19925,
+      "endMs": 20405,
+      "confidence": 0.97265625
+     },
+     {
+      "word": "целую",
+      "startMs": 20405,
+      "endMs": 20805,
+      "confidence": 0.5834961
+     },
+     {
+      "word": "тебя",
+      "startMs": 20805,
+      "endMs": 21305,
+      "confidence": 0.9633789
+     },
+     {
+      "word": "скучаю!",
+      "startMs": 21925,
+      "endMs": 22425,
+      "confidence": 0.45446777
+     }
+    ]
+   }
+  ]
+ },
+ "8192593": {
+  "video_url": "https://tribute-production-encode.b-cdn.net/4f/b44c36ae9a4a23b5d5a165f34e8c5d/IMG_9127.mp4",
+  "captions": [
+   {
+    "text": "Happy birthday, my dear Valeria.",
+    "startMs": 1040,
+    "endMs": 3060,
+    "timestampMs": null,
+    "confidence": 0.9829264280000001,
+    "words": [
+     {
+      "word": "Happy",
+      "startMs": 1040,
+      "endMs": 1440,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "birthday,",
+      "startMs": 1440,
+      "endMs": 1920,
+      "confidence": 0.939209
+     },
+     {
+      "word": "my",
+      "startMs": 1920,
+      "endMs": 2160,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "dear",
+      "startMs": 2160,
+      "endMs": 2560,
+      "confidence": 1.0
+     },
+     {
+      "word": "Valeria.",
+      "startMs": 2560,
+      "endMs": 3060,
+      "confidence": 0.9793294
+     }
+    ]
+   },
+   {
+    "text": "I'm so lucky to be your friend,",
+    "startMs": 3440,
+    "endMs": 5220,
+    "timestampMs": null,
+    "confidence": 0.9780622214285714,
+    "words": [
+     {
+      "word": "I'm",
+      "startMs": 3440,
+      "endMs": 3680,
+      "confidence": 0.9655762
+     },
+     {
+      "word": "so",
+      "startMs": 3680,
+      "endMs": 3920,
+      "confidence": 1.0
+     },
+     {
+      "word": "lucky",
+      "startMs": 3920,
+      "endMs": 4240,
+      "confidence": 1.0
+     },
+     {
+      "word": "to",
+      "startMs": 4240,
+      "endMs": 4400,
+      "confidence": 1.0
+     },
+     {
+      "word": "be",
+      "startMs": 4400,
+      "endMs": 4480,
+      "confidence": 1.0
+     },
+     {
+      "word": "your",
+      "startMs": 4480,
+      "endMs": 4720,
+      "confidence": 0.9863281
+     },
+     {
+      "word": "friend,",
+      "startMs": 4720,
+      "endMs": 5220,
+      "confidence": 0.89453125
+     }
+    ]
+   },
+   {
+    "text": "and I am so excited for you",
+    "startMs": 5760,
+    "endMs": 8240,
+    "timestampMs": null,
+    "confidence": 0.9926757814285715,
+    "words": [
+     {
+      "word": "and",
+      "startMs": 5760,
+      "endMs": 6260,
+      "confidence": 1.0
+     },
+     {
+      "word": "I",
+      "startMs": 6400,
+      "endMs": 6720,
+      "confidence": 1.0
+     },
+     {
+      "word": "am",
+      "startMs": 6720,
+      "endMs": 7040,
+      "confidence": 0.94970703
+     },
+     {
+      "word": "so",
+      "startMs": 7040,
+      "endMs": 7280,
+      "confidence": 1.0
+     },
+     {
+      "word": "excited",
+      "startMs": 7280,
+      "endMs": 7760,
+      "confidence": 1.0
+     },
+     {
+      "word": "for",
+      "startMs": 7760,
+      "endMs": 8000,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "you",
+      "startMs": 8000,
+      "endMs": 8240,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "and your little family.",
+    "startMs": 8240,
+    "endMs": 9440,
+    "timestampMs": null,
+    "confidence": 0.996582035,
+    "words": [
+     {
+      "word": "and",
+      "startMs": 8240,
+      "endMs": 8400,
+      "confidence": 0.9873047
+     },
+     {
+      "word": "your",
+      "startMs": 8400,
+      "endMs": 8640,
+      "confidence": 1.0
+     },
+     {
+      "word": "little",
+      "startMs": 8640,
+      "endMs": 8960,
+      "confidence": 1.0
+     },
+     {
+      "word": "family.",
+      "startMs": 8960,
+      "endMs": 9440,
+      "confidence": 0.99902344
+     }
+    ]
+   },
+   {
+    "text": "I go...",
+    "startMs": 9440,
+    "endMs": 9760,
+    "timestampMs": null,
+    "confidence": 0.72949219,
+    "words": [
+     {
+      "word": "I",
+      "startMs": 9440,
+      "endMs": 9520,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "go...",
+      "startMs": 9520,
+      "endMs": 9760,
+      "confidence": 0.45996094
+     }
+    ]
+   },
+   {
+    "text": "I can't wait to meet Leor.",
+    "startMs": 9760,
+    "endMs": 11140,
+    "timestampMs": null,
+    "confidence": 0.9457872233333333,
+    "words": [
+     {
+      "word": "I",
+      "startMs": 9760,
+      "endMs": 9840,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "can't",
+      "startMs": 9840,
+      "endMs": 10160,
+      "confidence": 0.9824219
+     },
+     {
+      "word": "wait",
+      "startMs": 10160,
+      "endMs": 10320,
+      "confidence": 1.0
+     },
+     {
+      "word": "to",
+      "startMs": 10320,
+      "endMs": 10400,
+      "confidence": 1.0
+     },
+     {
+      "word": "meet",
+      "startMs": 10400,
+      "endMs": 10640,
+      "confidence": 1.0
+     },
+     {
+      "word": "Leor.",
+      "startMs": 10640,
+      "endMs": 11140,
+      "confidence": 0.693278
+     }
+    ]
+   },
+   {
+    "text": "Have an amazing day, and hopefully get",
+    "startMs": 13365,
+    "endMs": 16325,
+    "timestampMs": null,
+    "confidence": 0.8655831528571428,
+    "words": [
+     {
+      "word": "Have",
+      "startMs": 13365,
+      "endMs": 13605,
+      "confidence": 0.9819336
+     },
+     {
+      "word": "an",
+      "startMs": 13605,
+      "endMs": 13845,
+      "confidence": 1.0
+     },
+     {
+      "word": "amazing",
+      "startMs": 13845,
+      "endMs": 14325,
+      "confidence": 1.0
+     },
+     {
+      "word": "day,",
+      "startMs": 14325,
+      "endMs": 14805,
+      "confidence": 0.80126953
+     },
+     {
+      "word": "and",
+      "startMs": 14805,
+      "endMs": 15305,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "hopefully",
+      "startMs": 15605,
+      "endMs": 16105,
+      "confidence": 0.75927734
+     },
+     {
+      "word": "get",
+      "startMs": 16165,
+      "endMs": 16325,
+      "confidence": 0.5185547
+     }
+    ]
+   },
+   {
+    "text": "to see you soon.",
+    "startMs": 16325,
+    "endMs": 17385,
+    "timestampMs": null,
+    "confidence": 0.999511725,
+    "words": [
+     {
+      "word": "to",
+      "startMs": 16325,
+      "endMs": 16405,
+      "confidence": 1.0
+     },
+     {
+      "word": "see",
+      "startMs": 16405,
+      "endMs": 16645,
+      "confidence": 1.0
+     },
+     {
+      "word": "you",
+      "startMs": 16645,
+      "endMs": 16885,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "soon.",
+      "startMs": 16885,
+      "endMs": 17385,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "You are really special and have an",
+    "startMs": 18688,
+    "endMs": 21408,
+    "timestampMs": null,
+    "confidence": 0.9517996628571428,
+    "words": [
+     {
+      "word": "You",
+      "startMs": 18688,
+      "endMs": 18848,
+      "confidence": 0.6904297
+     },
+     {
+      "word": "are",
+      "startMs": 18848,
+      "endMs": 19168,
+      "confidence": 1.0
+     },
+     {
+      "word": "really",
+      "startMs": 19168,
+      "endMs": 19668,
+      "confidence": 1.0
+     },
+     {
+      "word": "special",
+      "startMs": 19808,
+      "endMs": 20308,
+      "confidence": 1.0
+     },
+     {
+      "word": "and",
+      "startMs": 20608,
+      "endMs": 21008,
+      "confidence": 0.9760742
+     },
+     {
+      "word": "have",
+      "startMs": 21008,
+      "endMs": 21248,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "an",
+      "startMs": 21248,
+      "endMs": 21408,
+      "confidence": 0.99902344
+     }
+    ]
+   },
+   {
+    "text": "amazing presence.",
+    "startMs": 21408,
+    "endMs": 22308,
+    "timestampMs": null,
+    "confidence": 0.89123535,
+    "words": [
+     {
+      "word": "amazing",
+      "startMs": 21408,
+      "endMs": 21808,
+      "confidence": 1.0
+     },
+     {
+      "word": "presence.",
+      "startMs": 21808,
+      "endMs": 22308,
+      "confidence": 0.7824707
+     }
+    ]
+   },
+   {
+    "text": "So much energy, life force, and, yeah,",
+    "startMs": 23008,
+    "endMs": 26528,
+    "timestampMs": null,
+    "confidence": 0.9371163514285714,
+    "words": [
+     {
+      "word": "So",
+      "startMs": 23008,
+      "endMs": 23508,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "much",
+      "startMs": 23568,
+      "endMs": 23888,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "energy,",
+      "startMs": 23888,
+      "endMs": 24388,
+      "confidence": 0.9785156
+     },
+     {
+      "word": "life",
+      "startMs": 24688,
+      "endMs": 25008,
+      "confidence": 0.9819336
+     },
+     {
+      "word": "force,",
+      "startMs": 25008,
+      "endMs": 25408,
+      "confidence": 0.9128418
+     },
+     {
+      "word": "and,",
+      "startMs": 25408,
+      "endMs": 25648,
+      "confidence": 0.97509766
+     },
+     {
+      "word": "yeah,",
+      "startMs": 26368,
+      "endMs": 26528,
+      "confidence": 0.7163086
+     }
+    ]
+   },
+   {
+    "text": "I'm lucky to be your friend.",
+    "startMs": 26528,
+    "endMs": 27908,
+    "timestampMs": null,
+    "confidence": 0.9978027316666666,
+    "words": [
+     {
+      "word": "I'm",
+      "startMs": 26528,
+      "endMs": 26688,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "lucky",
+      "startMs": 26688,
+      "endMs": 27008,
+      "confidence": 1.0
+     },
+     {
+      "word": "to",
+      "startMs": 27008,
+      "endMs": 27168,
+      "confidence": 1.0
+     },
+     {
+      "word": "be",
+      "startMs": 27168,
+      "endMs": 27248,
+      "confidence": 1.0
+     },
+     {
+      "word": "your",
+      "startMs": 27248,
+      "endMs": 27408,
+      "confidence": 0.98828125
+     },
+     {
+      "word": "friend.",
+      "startMs": 27408,
+      "endMs": 27908,
+      "confidence": 0.9995117
+     }
+    ]
+   },
+   {
+    "text": "Big kiss.",
+    "startMs": 28528,
+    "endMs": 29188,
+    "timestampMs": null,
+    "confidence": 0.63537597,
+    "words": [
+     {
+      "word": "Big",
+      "startMs": 28528,
+      "endMs": 28688,
+      "confidence": 0.28808594
+     },
+     {
+      "word": "kiss.",
+      "startMs": 28688,
+      "endMs": 29188,
+      "confidence": 0.982666
+     }
+    ]
+   }
+  ]
+ },
+ "8192139": {
+  "video_url": "https://tribute-production-encode.b-cdn.net/68/7e971296f9489caa04870899eef296/81692619411__0C518CDA-E31E-4DB8-BCC9-60E52EF4C6EC.mp4",
+  "captions": [
+   {
+    "text": "Valeria, happy birthday.",
+    "startMs": 560,
+    "endMs": 2580,
+    "timestampMs": null,
+    "confidence": 0.9801703533333334,
+    "words": [
+     {
+      "word": "Valeria,",
+      "startMs": 560,
+      "endMs": 1060,
+      "confidence": 0.9583333
+     },
+     {
+      "word": "happy",
+      "startMs": 1760,
+      "endMs": 2080,
+      "confidence": 0.99316406
+     },
+     {
+      "word": "birthday.",
+      "startMs": 2080,
+      "endMs": 2580,
+      "confidence": 0.9890137
+     }
+    ]
+   },
+   {
+    "text": "Happy fortieth birthday.",
+    "startMs": 3360,
+    "endMs": 4740,
+    "timestampMs": null,
+    "confidence": 0.9972330733333333,
+    "words": [
+     {
+      "word": "Happy",
+      "startMs": 3360,
+      "endMs": 3760,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "fortieth",
+      "startMs": 3760,
+      "endMs": 4240,
+      "confidence": 0.99365234
+     },
+     {
+      "word": "birthday.",
+      "startMs": 4240,
+      "endMs": 4740,
+      "confidence": 0.99902344
+     }
+    ]
+   },
+   {
+    "text": "Welcome to the 4th Floor.",
+    "startMs": 5520,
+    "endMs": 7220,
+    "timestampMs": null,
+    "confidence": 0.998730468,
+    "words": [
+     {
+      "word": "Welcome",
+      "startMs": 5520,
+      "endMs": 5920,
+      "confidence": 1.0
+     },
+     {
+      "word": "to",
+      "startMs": 5920,
+      "endMs": 6080,
+      "confidence": 1.0
+     },
+     {
+      "word": "the",
+      "startMs": 6080,
+      "endMs": 6240,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "4th",
+      "startMs": 6240,
+      "endMs": 6720,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "Floor.",
+      "startMs": 6720,
+      "endMs": 7220,
+      "confidence": 0.9975586
+     }
+    ]
+   },
+   {
+    "text": "On behalf of my family, kids, wife,",
+    "startMs": 8560,
+    "endMs": 11894,
+    "timestampMs": null,
+    "confidence": 0.9833286771428572,
+    "words": [
+     {
+      "word": "On",
+      "startMs": 8560,
+      "endMs": 8720,
+      "confidence": 0.9091797
+     },
+     {
+      "word": "behalf",
+      "startMs": 8720,
+      "endMs": 9040,
+      "confidence": 1.0
+     },
+     {
+      "word": "of",
+      "startMs": 9040,
+      "endMs": 9200,
+      "confidence": 0.984375
+     },
+     {
+      "word": "my",
+      "startMs": 9200,
+      "endMs": 9360,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "family,",
+      "startMs": 9360,
+      "endMs": 9860,
+      "confidence": 0.9995117
+     },
+     {
+      "word": "kids,",
+      "startMs": 10160,
+      "endMs": 10660,
+      "confidence": 0.9995117
+     },
+     {
+      "word": "wife,",
+      "startMs": 11394,
+      "endMs": 11894,
+      "confidence": 0.9916992
+     }
+    ]
+   },
+   {
+    "text": "myself, hope you have a great time.",
+    "startMs": 12354,
+    "endMs": 14214,
+    "timestampMs": null,
+    "confidence": 0.98018973,
+    "words": [
+     {
+      "word": "myself,",
+      "startMs": 12354,
+      "endMs": 12674,
+      "confidence": 0.98339844
+     },
+     {
+      "word": "hope",
+      "startMs": 12674,
+      "endMs": 12914,
+      "confidence": 0.9003906
+     },
+     {
+      "word": "you",
+      "startMs": 12914,
+      "endMs": 13074,
+      "confidence": 1.0
+     },
+     {
+      "word": "have",
+      "startMs": 13074,
+      "endMs": 13314,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "a",
+      "startMs": 13314,
+      "endMs": 13394,
+      "confidence": 0.97998047
+     },
+     {
+      "word": "great",
+      "startMs": 13394,
+      "endMs": 13714,
+      "confidence": 1.0
+     },
+     {
+      "word": "time.",
+      "startMs": 13714,
+      "endMs": 14214,
+      "confidence": 0.99853516
+     }
+    ]
+   },
+   {
+    "text": "Enjoy.",
+    "startMs": 14674,
+    "endMs": 15174,
+    "timestampMs": null,
+    "confidence": 0.99609375,
+    "words": [
+     {
+      "word": "Enjoy.",
+      "startMs": 14674,
+      "endMs": 15174,
+      "confidence": 0.99609375
+     }
+    ]
+   }
+  ]
+ },
+ "8192051": {
+  "video_url": "https://tribute-production-encode.b-cdn.net/ff/f3d446ff69412ba075df2d37811bff/IMG_0147.mp4",
+  "captions": [
+   {
+    "text": "Valeria, mi preciosa, mi deliciosa, mi",
+    "startMs": 1840,
+    "endMs": 4160,
+    "timestampMs": null,
+    "confidence": 0.9656982366666668,
+    "words": [
+     {
+      "word": "Valeria,",
+      "startMs": 1840,
+      "endMs": 1920,
+      "confidence": 0.9394531
+     },
+     {
+      "word": "mi",
+      "startMs": 1920,
+      "endMs": 2400,
+      "confidence": 0.99121094
+     },
+     {
+      "word": "preciosa,",
+      "startMs": 2400,
+      "endMs": 2900,
+      "confidence": 0.9921875
+     },
+     {
+      "word": "mi",
+      "startMs": 3040,
+      "endMs": 3540,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "deliciosa,",
+      "startMs": 3840,
+      "endMs": 3920,
+      "confidence": 0.88305664
+     },
+     {
+      "word": "mi",
+      "startMs": 3920,
+      "endMs": 4160,
+      "confidence": 0.99121094
+     }
+    ]
+   },
+   {
+    "text": "reina.",
+    "startMs": 4160,
+    "endMs": 4660,
+    "timestampMs": null,
+    "confidence": 0.9147949,
+    "words": [
+     {
+      "word": "reina.",
+      "startMs": 4160,
+      "endMs": 4660,
+      "confidence": 0.9147949
+     }
+    ]
+   },
+   {
+    "text": "Feliz cumpleaños, mi amor.",
+    "startMs": 5120,
+    "endMs": 6980,
+    "timestampMs": null,
+    "confidence": 0.9677124,
+    "words": [
+     {
+      "word": "Feliz",
+      "startMs": 5120,
+      "endMs": 5620,
+      "confidence": 1.0
+     },
+     {
+      "word": "cumpleaños,",
+      "startMs": 6000,
+      "endMs": 6240,
+      "confidence": 0.9555664
+     },
+     {
+      "word": "mi",
+      "startMs": 6240,
+      "endMs": 6480,
+      "confidence": 1.0
+     },
+     {
+      "word": "amor.",
+      "startMs": 6480,
+      "endMs": 6980,
+      "confidence": 0.9152832
+     }
+    ]
+   },
+   {
+    "text": "Mucho dinero, mucho amor, mucho tranquilo.",
+    "startMs": 7120,
+    "endMs": 9940,
+    "timestampMs": null,
+    "confidence": 0.9175211633333333,
+    "words": [
+     {
+      "word": "Mucho",
+      "startMs": 7120,
+      "endMs": 7440,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "dinero,",
+      "startMs": 7440,
+      "endMs": 7940,
+      "confidence": 0.99365234
+     },
+     {
+      "word": "mucho",
+      "startMs": 8240,
+      "endMs": 8640,
+      "confidence": 1.0
+     },
+     {
+      "word": "amor,",
+      "startMs": 8640,
+      "endMs": 9140,
+      "confidence": 1.0
+     },
+     {
+      "word": "mucho",
+      "startMs": 9200,
+      "endMs": 9440,
+      "confidence": 1.0
+     },
+     {
+      "word": "tranquilo.",
+      "startMs": 9440,
+      "endMs": 9940,
+      "confidence": 0.5124512
+     }
+    ]
+   },
+   {
+    "text": "Porque, Puerto Rico, cuidado, la reina",
+    "startMs": 10480,
+    "endMs": 14311,
+    "timestampMs": null,
+    "confidence": 0.841512045,
+    "words": [
+     {
+      "word": "Porque,",
+      "startMs": 10480,
+      "endMs": 10980,
+      "confidence": 0.45898438
+     },
+     {
+      "word": "Puerto",
+      "startMs": 11200,
+      "endMs": 11520,
+      "confidence": 0.90771484
+     },
+     {
+      "word": "Rico,",
+      "startMs": 11520,
+      "endMs": 12020,
+      "confidence": 0.8876953
+     },
+     {
+      "word": "cuidado,",
+      "startMs": 12631,
+      "endMs": 13131,
+      "confidence": 0.8190918
+     },
+     {
+      "word": "la",
+      "startMs": 13671,
+      "endMs": 13991,
+      "confidence": 0.9873047
+     },
+     {
+      "word": "reina",
+      "startMs": 13991,
+      "endMs": 14311,
+      "confidence": 0.98828125
+     }
+    ]
+   },
+   {
+    "text": "está aquí.",
+    "startMs": 14311,
+    "endMs": 15211,
+    "timestampMs": null,
+    "confidence": 0.9400634800000001,
+    "words": [
+     {
+      "word": "está",
+      "startMs": 14311,
+      "endMs": 14711,
+      "confidence": 0.93603516
+     },
+     {
+      "word": "aquí.",
+      "startMs": 14711,
+      "endMs": 15211,
+      "confidence": 0.9440918
+     }
+    ]
+   },
+   {
+    "text": "Besos besos, dios mío.",
+    "startMs": 15351,
+    "endMs": 17211,
+    "timestampMs": null,
+    "confidence": 0.8644409375,
+    "words": [
+     {
+      "word": "Besos",
+      "startMs": 15351,
+      "endMs": 15831,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "besos,",
+      "startMs": 15831,
+      "endMs": 16311,
+      "confidence": 0.6608887
+     },
+     {
+      "word": "dios",
+      "startMs": 16311,
+      "endMs": 16711,
+      "confidence": 0.8574219
+     },
+     {
+      "word": "mío.",
+      "startMs": 16711,
+      "endMs": 17211,
+      "confidence": 0.94140625
+     }
+    ]
+   }
+  ]
+ },
+ "8193396": {
+  "video_url": "https://tribute-production-encode.b-cdn.net/59/e57fc2f2144472872f29642630308d/IMG_9351.mp4",
+  "captions": [
+   {
+    "text": "Hi, Feliria.",
+    "startMs": 1280,
+    "endMs": 2180,
+    "timestampMs": null,
+    "confidence": 0.8372802699999999,
+    "words": [
+     {
+      "word": "Hi,",
+      "startMs": 1280,
+      "endMs": 1680,
+      "confidence": 0.98461914
+     },
+     {
+      "word": "Feliria.",
+      "startMs": 1680,
+      "endMs": 2180,
+      "confidence": 0.6899414
+     }
+    ]
+   },
+   {
+    "text": "You need to say hi.",
+    "startMs": 2480,
+    "endMs": 3760,
+    "timestampMs": null,
+    "confidence": 0.9336914159999999,
+    "words": [
+     {
+      "word": "You",
+      "startMs": 2480,
+      "endMs": 2720,
+      "confidence": 0.86035156
+     },
+     {
+      "word": "need",
+      "startMs": 2720,
+      "endMs": 2960,
+      "confidence": 0.88671875
+     },
+     {
+      "word": "to",
+      "startMs": 2960,
+      "endMs": 3120,
+      "confidence": 0.9902344
+     },
+     {
+      "word": "say",
+      "startMs": 3120,
+      "endMs": 3360,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "hi.",
+      "startMs": 3360,
+      "endMs": 3760,
+      "confidence": 0.93310547
+     }
+    ]
+   },
+   {
+    "text": "Bruno.",
+    "startMs": 3760,
+    "endMs": 4260,
+    "timestampMs": null,
+    "confidence": 0.2703247,
+    "words": [
+     {
+      "word": "Bruno.",
+      "startMs": 3760,
+      "endMs": 4260,
+      "confidence": 0.2703247
+     }
+    ]
+   },
+   {
+    "text": "Hello.",
+    "startMs": 5360,
+    "endMs": 5860,
+    "timestampMs": null,
+    "confidence": 0.7988281,
+    "words": [
+     {
+      "word": "Hello.",
+      "startMs": 5360,
+      "endMs": 5860,
+      "confidence": 0.7988281
+     }
+    ]
+   },
+   {
+    "text": "Happy happy birthday.",
+    "startMs": 6880,
+    "endMs": 8020,
+    "timestampMs": null,
+    "confidence": 0.90120442,
+    "words": [
+     {
+      "word": "Happy",
+      "startMs": 6880,
+      "endMs": 7200,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "happy",
+      "startMs": 7200,
+      "endMs": 7520,
+      "confidence": 0.7080078
+     },
+     {
+      "word": "birthday.",
+      "startMs": 7520,
+      "endMs": 8020,
+      "confidence": 0.99853516
+     }
+    ]
+   },
+   {
+    "text": "We love you, and we hope you",
+    "startMs": 9280,
+    "endMs": 11600,
+    "timestampMs": null,
+    "confidence": 0.9948730485714286,
+    "words": [
+     {
+      "word": "We",
+      "startMs": 9280,
+      "endMs": 9520,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "love",
+      "startMs": 9520,
+      "endMs": 9840,
+      "confidence": 1.0
+     },
+     {
+      "word": "you,",
+      "startMs": 9840,
+      "endMs": 10340,
+      "confidence": 0.967041
+     },
+     {
+      "word": "and",
+      "startMs": 10560,
+      "endMs": 10960,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "we",
+      "startMs": 10960,
+      "endMs": 11200,
+      "confidence": 1.0
+     },
+     {
+      "word": "hope",
+      "startMs": 11200,
+      "endMs": 11440,
+      "confidence": 1.0
+     },
+     {
+      "word": "you",
+      "startMs": 11440,
+      "endMs": 11600,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "have a great fortieth.",
+    "startMs": 11600,
+    "endMs": 13060,
+    "timestampMs": null,
+    "confidence": 0.975463875,
+    "words": [
+     {
+      "word": "have",
+      "startMs": 11600,
+      "endMs": 11920,
+      "confidence": 1.0
+     },
+     {
+      "word": "a",
+      "startMs": 11920,
+      "endMs": 12080,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "great",
+      "startMs": 12080,
+      "endMs": 12560,
+      "confidence": 1.0
+     },
+     {
+      "word": "fortieth.",
+      "startMs": 12560,
+      "endMs": 13060,
+      "confidence": 0.9038086
+     }
+    ]
+   },
+   {
+    "text": "No.",
+    "startMs": 15295,
+    "endMs": 15695,
+    "timestampMs": null,
+    "confidence": 0.64868164,
+    "words": [
+     {
+      "word": "No.",
+      "startMs": 15295,
+      "endMs": 15695,
+      "confidence": 0.64868164
+     }
+    ]
+   },
+   {
+    "text": "No.",
+    "startMs": 15695,
+    "endMs": 16095,
+    "timestampMs": null,
+    "confidence": 0.96484375,
+    "words": [
+     {
+      "word": "No.",
+      "startMs": 15695,
+      "endMs": 16095,
+      "confidence": 0.96484375
+     }
+    ]
+   },
+   {
+    "text": "Bruno wants to watch his movie, but",
+    "startMs": 16095,
+    "endMs": 19055,
+    "timestampMs": null,
+    "confidence": 0.9817243285714286,
+    "words": [
+     {
+      "word": "Bruno",
+      "startMs": 16095,
+      "endMs": 16495,
+      "confidence": 0.9658203
+     },
+     {
+      "word": "wants",
+      "startMs": 16495,
+      "endMs": 16815,
+      "confidence": 0.96240234
+     },
+     {
+      "word": "to",
+      "startMs": 16815,
+      "endMs": 16975,
+      "confidence": 0.98828125
+     },
+     {
+      "word": "watch",
+      "startMs": 16975,
+      "endMs": 17295,
+      "confidence": 1.0
+     },
+     {
+      "word": "his",
+      "startMs": 17295,
+      "endMs": 17615,
+      "confidence": 0.99316406
+     },
+     {
+      "word": "movie,",
+      "startMs": 17615,
+      "endMs": 18115,
+      "confidence": 0.9663086
+     },
+     {
+      "word": "but",
+      "startMs": 18815,
+      "endMs": 19055,
+      "confidence": 0.99609375
+     }
+    ]
+   },
+   {
+    "text": "we're gonna make a movie.",
+    "startMs": 19055,
+    "endMs": 20675,
+    "timestampMs": null,
+    "confidence": 0.9967773400000001,
+    "words": [
+     {
+      "word": "we're",
+      "startMs": 19055,
+      "endMs": 19215,
+      "confidence": 0.99853516
+     },
+     {
+      "word": "gonna",
+      "startMs": 19215,
+      "endMs": 19715,
+      "confidence": 0.9892578
+     },
+     {
+      "word": "make",
+      "startMs": 19775,
+      "endMs": 20015,
+      "confidence": 1.0
+     },
+     {
+      "word": "a",
+      "startMs": 20015,
+      "endMs": 20175,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "movie.",
+      "startMs": 20175,
+      "endMs": 20675,
+      "confidence": 0.9970703
+     }
+    ]
+   },
+   {
+    "text": "We're making a movie now.",
+    "startMs": 20735,
+    "endMs": 22355,
+    "timestampMs": null,
+    "confidence": 0.996289068,
+    "words": [
+     {
+      "word": "We're",
+      "startMs": 20735,
+      "endMs": 21055,
+      "confidence": 0.9951172
+     },
+     {
+      "word": "making",
+      "startMs": 21055,
+      "endMs": 21375,
+      "confidence": 1.0
+     },
+     {
+      "word": "a",
+      "startMs": 21375,
+      "endMs": 21535,
+      "confidence": 0.9873047
+     },
+     {
+      "word": "movie",
+      "startMs": 21535,
+      "endMs": 21855,
+      "confidence": 1.0
+     },
+     {
+      "word": "now.",
+      "startMs": 21855,
+      "endMs": 22355,
+      "confidence": 0.99902344
+     }
+    ]
+   },
+   {
+    "text": "Yeah.",
+    "startMs": 23135,
+    "endMs": 23635,
+    "timestampMs": null,
+    "confidence": 0.9921875,
+    "words": [
+     {
+      "word": "Yeah.",
+      "startMs": 23135,
+      "endMs": 23635,
+      "confidence": 0.9921875
+     }
+    ]
+   },
+   {
+    "text": "Happy birthday.",
+    "startMs": 25855,
+    "endMs": 26675,
+    "timestampMs": null,
+    "confidence": 0.96484375,
+    "words": [
+     {
+      "word": "Happy",
+      "startMs": 25855,
+      "endMs": 26175,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "birthday.",
+      "startMs": 26175,
+      "endMs": 26675,
+      "confidence": 0.93066406
+     }
+    ]
+   },
+   {
+    "text": "I hope to see you one day",
+    "startMs": 30160,
+    "endMs": 32640,
+    "timestampMs": null,
+    "confidence": 0.9027274042857142,
+    "words": [
+     {
+      "word": "I",
+      "startMs": 30160,
+      "endMs": 30320,
+      "confidence": 0.41479492
+     },
+     {
+      "word": "hope",
+      "startMs": 30320,
+      "endMs": 30560,
+      "confidence": 1.0
+     },
+     {
+      "word": "to",
+      "startMs": 30560,
+      "endMs": 30960,
+      "confidence": 0.9951172
+     },
+     {
+      "word": "see",
+      "startMs": 30960,
+      "endMs": 31460,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "you",
+      "startMs": 31920,
+      "endMs": 32080,
+      "confidence": 0.98535156
+     },
+     {
+      "word": "one",
+      "startMs": 32080,
+      "endMs": 32320,
+      "confidence": 0.92578125
+     },
+     {
+      "word": "day",
+      "startMs": 32320,
+      "endMs": 32640,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "again, and our babies are gonna meet",
+    "startMs": 32640,
+    "endMs": 34400,
+    "timestampMs": null,
+    "confidence": 0.9560198114285715,
+    "words": [
+     {
+      "word": "again,",
+      "startMs": 32640,
+      "endMs": 33040,
+      "confidence": 0.86743164
+     },
+     {
+      "word": "and",
+      "startMs": 33040,
+      "endMs": 33280,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "our",
+      "startMs": 33280,
+      "endMs": 33520,
+      "confidence": 0.97802734
+     },
+     {
+      "word": "babies",
+      "startMs": 33520,
+      "endMs": 33920,
+      "confidence": 0.9165039
+     },
+     {
+      "word": "are",
+      "startMs": 33920,
+      "endMs": 34000,
+      "confidence": 0.9902344
+     },
+     {
+      "word": "gonna",
+      "startMs": 34000,
+      "endMs": 34240,
+      "confidence": 0.9838867
+     },
+     {
+      "word": "meet",
+      "startMs": 34240,
+      "endMs": 34400,
+      "confidence": 0.9580078
+     }
+    ]
+   },
+   {
+    "text": "each other.",
+    "startMs": 34400,
+    "endMs": 35060,
+    "timestampMs": null,
+    "confidence": 0.65393065,
+    "words": [
+     {
+      "word": "each",
+      "startMs": 34400,
+      "endMs": 34560,
+      "confidence": 0.40625
+     },
+     {
+      "word": "other.",
+      "startMs": 34560,
+      "endMs": 35060,
+      "confidence": 0.9016113
+     }
+    ]
+   },
+   {
+    "text": "Love you.",
+    "startMs": 35200,
+    "endMs": 35760,
+    "timestampMs": null,
+    "confidence": 0.41973877,
+    "words": [
+     {
+      "word": "Love",
+      "startMs": 35200,
+      "endMs": 35600,
+      "confidence": 0.2277832
+     },
+     {
+      "word": "you.",
+      "startMs": 35600,
+      "endMs": 35760,
+      "confidence": 0.61169434
+     }
+    ]
+   },
+   {
+    "text": "And have a amazing new year.",
+    "startMs": 35760,
+    "endMs": 37940,
+    "timestampMs": null,
+    "confidence": 0.7707519533333334,
+    "words": [
+     {
+      "word": "And",
+      "startMs": 35760,
+      "endMs": 36240,
+      "confidence": 0.74560547
+     },
+     {
+      "word": "have",
+      "startMs": 36240,
+      "endMs": 36560,
+      "confidence": 0.984375
+     },
+     {
+      "word": "a",
+      "startMs": 36560,
+      "endMs": 36800,
+      "confidence": 0.42919922
+     },
+     {
+      "word": "amazing",
+      "startMs": 36800,
+      "endMs": 37280,
+      "confidence": 0.9223633
+     },
+     {
+      "word": "new",
+      "startMs": 37280,
+      "endMs": 37440,
+      "confidence": 0.6245117
+     },
+     {
+      "word": "year.",
+      "startMs": 37440,
+      "endMs": 37940,
+      "confidence": 0.91845703
+     }
+    ]
+   }
+  ]
+ },
+ "8193252": {
+  "video_url": "https://tribute-production-encode.b-cdn.net/66/1f53a51ec04c2785a03d634cfcd87e/IMG_1610.mp4",
+  "captions": [
+   {
+    "text": "Приветики,",
+    "startMs": 1840,
+    "endMs": 2340,
+    "timestampMs": null,
+    "confidence": 0.9680176,
+    "words": [
+     {
+      "word": "Приветики,",
+      "startMs": 1840,
+      "endMs": 2340,
+      "confidence": 0.9680176
+     }
+    ]
+   },
+   {
+    "text": "дорогая!",
+    "startMs": 6000,
+    "endMs": 6500,
+    "timestampMs": null,
+    "confidence": 0.96988934,
+    "words": [
+     {
+      "word": "дорогая!",
+      "startMs": 6000,
+      "endMs": 6500,
+      "confidence": 0.96988934
+     }
+    ]
+   },
+   {
+    "text": "Happy Birthday to you!",
+    "startMs": 7040,
+    "endMs": 7860,
+    "timestampMs": null,
+    "confidence": 0.7090148900000001,
+    "words": [
+     {
+      "word": "Happy",
+      "startMs": 7040,
+      "endMs": 7280,
+      "confidence": 0.79956055
+     },
+     {
+      "word": "Birthday",
+      "startMs": 7280,
+      "endMs": 7320,
+      "confidence": 0.88549805
+     },
+     {
+      "word": "to",
+      "startMs": 7320,
+      "endMs": 7360,
+      "confidence": 0.4580078
+     },
+     {
+      "word": "you!",
+      "startMs": 7360,
+      "endMs": 7860,
+      "confidence": 0.69299316
+     }
+    ]
+   },
+   {
+    "text": "Happy Birthday Delera!",
+    "startMs": 10320,
+    "endMs": 10555,
+    "timestampMs": null,
+    "confidence": 0.86794028,
+    "words": [
+     {
+      "word": "Happy",
+      "startMs": 10320,
+      "endMs": 10398,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "Birthday",
+      "startMs": 10398,
+      "endMs": 10476,
+      "confidence": 0.9873047
+     },
+     {
+      "word": "Delera!",
+      "startMs": 10476,
+      "endMs": 10555,
+      "confidence": 0.61846924
+     }
+    ]
+   },
+   {
+    "text": "Happy Birthday to you!",
+    "startMs": 10555,
+    "endMs": 10867,
+    "timestampMs": null,
+    "confidence": 0.82019044,
+    "words": [
+     {
+      "word": "Happy",
+      "startMs": 10555,
+      "endMs": 10633,
+      "confidence": 0.91503906
+     },
+     {
+      "word": "Birthday",
+      "startMs": 10633,
+      "endMs": 10711,
+      "confidence": 0.9638672
+     },
+     {
+      "word": "to",
+      "startMs": 10711,
+      "endMs": 10789,
+      "confidence": 0.4428711
+     },
+     {
+      "word": "you!",
+      "startMs": 10789,
+      "endMs": 10867,
+      "confidence": 0.9589844
+     }
+    ]
+   },
+   {
+    "text": "Happy Birthday Delera!",
+    "startMs": 10867,
+    "endMs": 11102,
+    "timestampMs": null,
+    "confidence": 0.9207492466666668,
+    "words": [
+     {
+      "word": "Happy",
+      "startMs": 10867,
+      "endMs": 10945,
+      "confidence": 0.88639325
+     },
+     {
+      "word": "Birthday",
+      "startMs": 10945,
+      "endMs": 11024,
+      "confidence": 0.99328613
+     },
+     {
+      "word": "Delera!",
+      "startMs": 11024,
+      "endMs": 11102,
+      "confidence": 0.88256836
+     }
+    ]
+   },
+   {
+    "text": "Happy Birthday to you!",
+    "startMs": 11102,
+    "endMs": 12980,
+    "timestampMs": null,
+    "confidence": 0.8571167,
+    "words": [
+     {
+      "word": "Happy",
+      "startMs": 11102,
+      "endMs": 11180,
+      "confidence": 0.8852539
+     },
+     {
+      "word": "Birthday",
+      "startMs": 11180,
+      "endMs": 11440,
+      "confidence": 0.8937988
+     },
+     {
+      "word": "to",
+      "startMs": 11440,
+      "endMs": 11940,
+      "confidence": 0.7324219
+     },
+     {
+      "word": "you!",
+      "startMs": 12480,
+      "endMs": 12980,
+      "confidence": 0.9169922
+     }
+    ]
+   },
+   {
+    "text": "Happy Birthday to",
+    "startMs": 13315,
+    "endMs": 15495,
+    "timestampMs": null,
+    "confidence": 0.81530762,
+    "words": [
+     {
+      "word": "Happy",
+      "startMs": 13315,
+      "endMs": 13815,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "Birthday",
+      "startMs": 14155,
+      "endMs": 14655,
+      "confidence": 0.9954834
+     },
+     {
+      "word": "to",
+      "startMs": 14995,
+      "endMs": 15495,
+      "confidence": 0.45141602
+     }
+    ]
+   },
+   {
+    "text": "you!",
+    "startMs": 17475,
+    "endMs": 17775,
+    "timestampMs": null,
+    "confidence": 0.8828125,
+    "words": [
+     {
+      "word": "you!",
+      "startMs": 17475,
+      "endMs": 17775,
+      "confidence": 0.8828125
+     }
+    ]
+   },
+   {
+    "text": "Ну вот и наступил твой прекрасный день",
+    "startMs": 17775,
+    "endMs": 20835,
+    "timestampMs": null,
+    "confidence": 0.9387555799999999,
+    "words": [
+     {
+      "word": "Ну",
+      "startMs": 17775,
+      "endMs": 18075,
+      "confidence": 0.7285156
+     },
+     {
+      "word": "вот",
+      "startMs": 18075,
+      "endMs": 18375,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "и",
+      "startMs": 18375,
+      "endMs": 18675,
+      "confidence": 0.95410156
+     },
+     {
+      "word": "наступил",
+      "startMs": 18675,
+      "endMs": 19175,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "твой",
+      "startMs": 19315,
+      "endMs": 19815,
+      "confidence": 0.99853516
+     },
+     {
+      "word": "прекрасный",
+      "startMs": 20275,
+      "endMs": 20435,
+      "confidence": 0.9995117
+     },
+     {
+      "word": "день",
+      "startMs": 20435,
+      "endMs": 20835,
+      "confidence": 0.8935547
+     }
+    ]
+   },
+   {
+    "text": "рождения.",
+    "startMs": 20835,
+    "endMs": 21335,
+    "timestampMs": null,
+    "confidence": 0.6201172,
+    "words": [
+     {
+      "word": "рождения.",
+      "startMs": 20835,
+      "endMs": 21335,
+      "confidence": 0.6201172
+     }
+    ]
+   },
+   {
+    "text": "И мы не с тобой!",
+    "startMs": 21795,
+    "endMs": 23655,
+    "timestampMs": null,
+    "confidence": 0.932324228,
+    "words": [
+     {
+      "word": "И",
+      "startMs": 21795,
+      "endMs": 22035,
+      "confidence": 0.93115234
+     },
+     {
+      "word": "мы",
+      "startMs": 22035,
+      "endMs": 22535,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "не",
+      "startMs": 22835,
+      "endMs": 22995,
+      "confidence": 0.98291016
+     },
+     {
+      "word": "с",
+      "startMs": 22995,
+      "endMs": 23155,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "тобой!",
+      "startMs": 23155,
+      "endMs": 23655,
+      "confidence": 0.7504883
+     }
+    ]
+   },
+   {
+    "text": "Мы не там, на теплых берегах, где-то",
+    "startMs": 24355,
+    "endMs": 26675,
+    "timestampMs": null,
+    "confidence": 0.8619210414285714,
+    "words": [
+     {
+      "word": "Мы",
+      "startMs": 24355,
+      "endMs": 24595,
+      "confidence": 0.9667969
+     },
+     {
+      "word": "не",
+      "startMs": 24595,
+      "endMs": 24835,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "там,",
+      "startMs": 24835,
+      "endMs": 25115,
+      "confidence": 0.5136719
+     },
+     {
+      "word": "на",
+      "startMs": 25115,
+      "endMs": 25395,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "теплых",
+      "startMs": 25395,
+      "endMs": 25895,
+      "confidence": 0.8503418
+     },
+     {
+      "word": "берегах,",
+      "startMs": 26515,
+      "endMs": 26595,
+      "confidence": 0.86865234
+     },
+     {
+      "word": "где-то",
+      "startMs": 26595,
+      "endMs": 26675,
+      "confidence": 0.83984375
+     }
+    ]
+   },
+   {
+    "text": "там отмечаем.",
+    "startMs": 26675,
+    "endMs": 27235,
+    "timestampMs": null,
+    "confidence": 0.92504882,
+    "words": [
+     {
+      "word": "там",
+      "startMs": 26675,
+      "endMs": 26995,
+      "confidence": 0.96240234
+     },
+     {
+      "word": "отмечаем.",
+      "startMs": 26995,
+      "endMs": 27235,
+      "confidence": 0.8876953
+     }
+    ]
+   },
+   {
+    "text": "На теплых берегах.",
+    "startMs": 27235,
+    "endMs": 28675,
+    "timestampMs": null,
+    "confidence": 0.7230360166666667,
+    "words": [
+     {
+      "word": "На",
+      "startMs": 27235,
+      "endMs": 27735,
+      "confidence": 0.37890625
+     },
+     {
+      "word": "теплых",
+      "startMs": 28275,
+      "endMs": 28595,
+      "confidence": 0.9682617
+     },
+     {
+      "word": "берегах.",
+      "startMs": 28595,
+      "endMs": 28675,
+      "confidence": 0.8219401
+     }
+    ]
+   },
+   {
+    "text": "Да, но",
+    "startMs": 28675,
+    "endMs": 29130,
+    "timestampMs": null,
+    "confidence": 0.622436525,
+    "words": [
+     {
+      "word": "Да,",
+      "startMs": 28675,
+      "endMs": 28835,
+      "confidence": 0.77001953
+     },
+     {
+      "word": "но",
+      "startMs": 28835,
+      "endMs": 29130,
+      "confidence": 0.47485352
+     }
+    ]
+   },
+   {
+    "text": "в Коста-Рике мысленно с вами",
+    "startMs": 30490,
+    "endMs": 33150,
+    "timestampMs": null,
+    "confidence": 0.799169926,
+    "words": [
+     {
+      "word": "в",
+      "startMs": 30490,
+      "endMs": 30990,
+      "confidence": 0.76123047
+     },
+     {
+      "word": "Коста-Рике",
+      "startMs": 31450,
+      "endMs": 31950,
+      "confidence": 0.8347168
+     },
+     {
+      "word": "мысленно",
+      "startMs": 32410,
+      "endMs": 32570,
+      "confidence": 0.6904297
+     },
+     {
+      "word": "с",
+      "startMs": 32570,
+      "endMs": 32650,
+      "confidence": 0.71728516
+     },
+     {
+      "word": "вами",
+      "startMs": 32650,
+      "endMs": 33150,
+      "confidence": 0.9921875
+     }
+    ]
+   },
+   {
+    "text": "мысленно мы там же надеюсь ты серфишь",
+    "startMs": 34330,
+    "endMs": 36650,
+    "timestampMs": null,
+    "confidence": 0.9690290228571429,
+    "words": [
+     {
+      "word": "мысленно",
+      "startMs": 34330,
+      "endMs": 34410,
+      "confidence": 0.9482422
+     },
+     {
+      "word": "мы",
+      "startMs": 34410,
+      "endMs": 34490,
+      "confidence": 0.9863281
+     },
+     {
+      "word": "там",
+      "startMs": 34490,
+      "endMs": 34922,
+      "confidence": 0.9951172
+     },
+     {
+      "word": "же",
+      "startMs": 34922,
+      "endMs": 35354,
+      "confidence": 0.99316406
+     },
+     {
+      "word": "надеюсь",
+      "startMs": 35354,
+      "endMs": 35786,
+      "confidence": 0.9536133
+     },
+     {
+      "word": "ты",
+      "startMs": 35786,
+      "endMs": 36218,
+      "confidence": 0.9770508
+     },
+     {
+      "word": "серфишь",
+      "startMs": 36218,
+      "endMs": 36650,
+      "confidence": 0.9296875
+     }
+    ]
+   },
+   {
+    "text": "получаешь удовольствие",
+    "startMs": 36650,
+    "endMs": 37710,
+    "timestampMs": null,
+    "confidence": 0.978759765,
+    "words": [
+     {
+      "word": "получаешь",
+      "startMs": 36650,
+      "endMs": 37150,
+      "confidence": 0.9921875
+     },
+     {
+      "word": "удовольствие",
+      "startMs": 37210,
+      "endMs": 37710,
+      "confidence": 0.96533203
+     }
+    ]
+   },
+   {
+    "text": "кайфуешь ешь фрукты наслаждаешься всем Мы",
+    "startMs": 39210,
+    "endMs": 43815,
+    "timestampMs": null,
+    "confidence": 0.9278293133333334,
+    "words": [
+     {
+      "word": "кайфуешь",
+      "startMs": 39210,
+      "endMs": 39710,
+      "confidence": 0.99348956
+     },
+     {
+      "word": "ешь",
+      "startMs": 39810,
+      "endMs": 40310,
+      "confidence": 0.9946289
+     },
+     {
+      "word": "фрукты",
+      "startMs": 40410,
+      "endMs": 40910,
+      "confidence": 1.0
+     },
+     {
+      "word": "наслаждаешься",
+      "startMs": 41770,
+      "endMs": 42250,
+      "confidence": 0.97680664
+     },
+     {
+      "word": "всем",
+      "startMs": 42250,
+      "endMs": 42750,
+      "confidence": 0.99121094
+     },
+     {
+      "word": "Мы",
+      "startMs": 43575,
+      "endMs": 43815,
+      "confidence": 0.61083984
+     }
+    ]
+   },
+   {
+    "text": "тебя очень любим.",
+    "startMs": 43815,
+    "endMs": 44775,
+    "timestampMs": null,
+    "confidence": 0.8719889266666666,
+    "words": [
+     {
+      "word": "тебя",
+      "startMs": 43815,
+      "endMs": 44315,
+      "confidence": 0.85595703
+     },
+     {
+      "word": "очень",
+      "startMs": 44615,
+      "endMs": 44695,
+      "confidence": 0.9838867
+     },
+     {
+      "word": "любим.",
+      "startMs": 44695,
+      "endMs": 44775,
+      "confidence": 0.77612305
+     }
+    ]
+   },
+   {
+    "text": "И пусть так будет всегда.",
+    "startMs": 44775,
+    "endMs": 46315,
+    "timestampMs": null,
+    "confidence": 0.8372070300000001,
+    "words": [
+     {
+      "word": "И",
+      "startMs": 44775,
+      "endMs": 44935,
+      "confidence": 0.41015625
+     },
+     {
+      "word": "пусть",
+      "startMs": 44935,
+      "endMs": 45255,
+      "confidence": 0.9946289
+     },
+     {
+      "word": "так",
+      "startMs": 45255,
+      "endMs": 45415,
+      "confidence": 0.9921875
+     },
+     {
+      "word": "будет",
+      "startMs": 45415,
+      "endMs": 45815,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "всегда.",
+      "startMs": 45815,
+      "endMs": 46315,
+      "confidence": 0.7910156
+     }
+    ]
+   },
+   {
+    "text": "Жизнь в полную наслаждения, кайф",
+    "startMs": 46695,
+    "endMs": 48635,
+    "timestampMs": null,
+    "confidence": 0.8244628900000001,
+    "words": [
+     {
+      "word": "Жизнь",
+      "startMs": 46695,
+      "endMs": 46855,
+      "confidence": 0.94384766
+     },
+     {
+      "word": "в",
+      "startMs": 46855,
+      "endMs": 47015,
+      "confidence": 0.7651367
+     },
+     {
+      "word": "полную",
+      "startMs": 47015,
+      "endMs": 47515,
+      "confidence": 0.49487305
+     },
+     {
+      "word": "наслаждения,",
+      "startMs": 47575,
+      "endMs": 48075,
+      "confidence": 0.92333984
+     },
+     {
+      "word": "кайф",
+      "startMs": 48135,
+      "endMs": 48635,
+      "confidence": 0.9951172
+     }
+    ]
+   },
+   {
+    "text": "и много ярких моментов жизни.",
+    "startMs": 49815,
+    "endMs": 51995,
+    "timestampMs": null,
+    "confidence": 0.91918945,
+    "words": [
+     {
+      "word": "и",
+      "startMs": 49815,
+      "endMs": 49895,
+      "confidence": 0.8774414
+     },
+     {
+      "word": "много",
+      "startMs": 49895,
+      "endMs": 50375,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "ярких",
+      "startMs": 50375,
+      "endMs": 50855,
+      "confidence": 1.0
+     },
+     {
+      "word": "моментов",
+      "startMs": 50855,
+      "endMs": 51355,
+      "confidence": 1.0
+     },
+     {
+      "word": "жизни.",
+      "startMs": 51495,
+      "endMs": 51995,
+      "confidence": 0.72143555
+     }
+    ]
+   },
+   {
+    "text": "Да, постоянно лови волну.",
+    "startMs": 52535,
+    "endMs": 55035,
+    "timestampMs": null,
+    "confidence": 0.814066575,
+    "words": [
+     {
+      "word": "Да,",
+      "startMs": 52535,
+      "endMs": 52855,
+      "confidence": 0.39868164
+     },
+     {
+      "word": "постоянно",
+      "startMs": 52855,
+      "endMs": 53355,
+      "confidence": 0.98291016
+     },
+     {
+      "word": "лови",
+      "startMs": 53895,
+      "endMs": 54395,
+      "confidence": 0.96988934
+     },
+     {
+      "word": "волну.",
+      "startMs": 54535,
+      "endMs": 55035,
+      "confidence": 0.90478516
+     }
+    ]
+   },
+   {
+    "text": "Да, и чтобы рядом были классные люди,",
+    "startMs": 55335,
+    "endMs": 58375,
+    "timestampMs": null,
+    "confidence": 0.8833007785714286,
+    "words": [
+     {
+      "word": "Да,",
+      "startMs": 55335,
+      "endMs": 55835,
+      "confidence": 0.4946289
+     },
+     {
+      "word": "и",
+      "startMs": 56135,
+      "endMs": 56535,
+      "confidence": 0.9555664
+     },
+     {
+      "word": "чтобы",
+      "startMs": 56535,
+      "endMs": 56695,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "рядом",
+      "startMs": 56695,
+      "endMs": 57095,
+      "confidence": 1.0
+     },
+     {
+      "word": "были",
+      "startMs": 57095,
+      "endMs": 57595,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "классные",
+      "startMs": 57655,
+      "endMs": 58155,
+      "confidence": 0.9975586
+     },
+     {
+      "word": "люди,",
+      "startMs": 58215,
+      "endMs": 58375,
+      "confidence": 0.7421875
+     }
+    ]
+   },
+   {
+    "text": "которые поддерживают, поднимают",
+    "startMs": 58375,
+    "endMs": 60410,
+    "timestampMs": null,
+    "confidence": 0.8773600199999999,
+    "words": [
+     {
+      "word": "которые",
+      "startMs": 58375,
+      "endMs": 58875,
+      "confidence": 0.9707031
+     },
+     {
+      "word": "поддерживают,",
+      "startMs": 59370,
+      "endMs": 59870,
+      "confidence": 0.69628906
+     },
+     {
+      "word": "поднимают",
+      "startMs": 60250,
+      "endMs": 60410,
+      "confidence": 0.9650879
+     }
+    ]
+   },
+   {
+    "text": "настроение.",
+    "startMs": 60410,
+    "endMs": 60910,
+    "timestampMs": null,
+    "confidence": 0.7524414,
+    "words": [
+     {
+      "word": "настроение.",
+      "startMs": 60410,
+      "endMs": 60910,
+      "confidence": 0.7524414
+     }
+    ]
+   },
+   {
+    "text": "Давай уже наконец-то увидимся, а то мы",
+    "startMs": 62570,
+    "endMs": 64490,
+    "timestampMs": null,
+    "confidence": 0.8653390057142857,
+    "words": [
+     {
+      "word": "Давай",
+      "startMs": 62570,
+      "endMs": 62810,
+      "confidence": 0.50878906
+     },
+     {
+      "word": "уже",
+      "startMs": 62810,
+      "endMs": 63050,
+      "confidence": 0.8881836
+     },
+     {
+      "word": "наконец-то",
+      "startMs": 63050,
+      "endMs": 63450,
+      "confidence": 0.9453125
+     },
+     {
+      "word": "увидимся,",
+      "startMs": 63450,
+      "endMs": 63950,
+      "confidence": 0.8078613
+     },
+     {
+      "word": "а",
+      "startMs": 64010,
+      "endMs": 64250,
+      "confidence": 0.97314453
+     },
+     {
+      "word": "то",
+      "startMs": 64250,
+      "endMs": 64410,
+      "confidence": 0.9770508
+     },
+     {
+      "word": "мы",
+      "startMs": 64410,
+      "endMs": 64490,
+      "confidence": 0.95703125
+     }
+    ]
+   },
+   {
+    "text": "очень-очень скучаем.",
+    "startMs": 64490,
+    "endMs": 65710,
+    "timestampMs": null,
+    "confidence": 0.7396240249999999,
+    "words": [
+     {
+      "word": "очень-очень",
+      "startMs": 64490,
+      "endMs": 64990,
+      "confidence": 0.7163086
+     },
+     {
+      "word": "скучаем.",
+      "startMs": 65210,
+      "endMs": 65710,
+      "confidence": 0.76293945
+     }
+    ]
+   },
+   {
+    "text": "Мы зовем вас в гости, как только",
+    "startMs": 66570,
+    "endMs": 68570,
+    "timestampMs": null,
+    "confidence": 0.9151436914285714,
+    "words": [
+     {
+      "word": "Мы",
+      "startMs": 66570,
+      "endMs": 66810,
+      "confidence": 0.7988281
+     },
+     {
+      "word": "зовем",
+      "startMs": 66810,
+      "endMs": 67310,
+      "confidence": 0.7915039
+     },
+     {
+      "word": "вас",
+      "startMs": 67370,
+      "endMs": 67610,
+      "confidence": 0.9892578
+     },
+     {
+      "word": "в",
+      "startMs": 67610,
+      "endMs": 67850,
+      "confidence": 0.9941406
+     },
+     {
+      "word": "гости,",
+      "startMs": 67850,
+      "endMs": 68170,
+      "confidence": 0.8430176
+     },
+     {
+      "word": "как",
+      "startMs": 68170,
+      "endMs": 68410,
+      "confidence": 0.99121094
+     },
+     {
+      "word": "только",
+      "startMs": 68410,
+      "endMs": 68570,
+      "confidence": 0.9980469
+     }
+    ]
+   },
+   {
+    "text": "вернетесь,",
+    "startMs": 68570,
+    "endMs": 69070,
+    "timestampMs": null,
+    "confidence": 0.84065753,
+    "words": [
+     {
+      "word": "вернетесь,",
+      "startMs": 68570,
+      "endMs": 69070,
+      "confidence": 0.84065753
+     }
+    ]
+   },
+   {
+    "text": "мы обустроили",
+    "startMs": 70170,
+    "endMs": 70830,
+    "timestampMs": null,
+    "confidence": 0.98358155,
+    "words": [
+     {
+      "word": "мы",
+      "startMs": 70170,
+      "endMs": 70330,
+      "confidence": 0.9741211
+     },
+     {
+      "word": "обустроили",
+      "startMs": 70330,
+      "endMs": 70830,
+      "confidence": 0.993042
+     }
+    ]
+   },
+   {
+    "text": "пространство, поэтому ждем вас",
+    "startMs": 72362,
+    "endMs": 74042,
+    "timestampMs": null,
+    "confidence": 0.963500975,
+    "words": [
+     {
+      "word": "пространство,",
+      "startMs": 72362,
+      "endMs": 72762,
+      "confidence": 0.9382324
+     },
+     {
+      "word": "поэтому",
+      "startMs": 72762,
+      "endMs": 73262,
+      "confidence": 0.9790039
+     },
+     {
+      "word": "ждем",
+      "startMs": 73322,
+      "endMs": 73802,
+      "confidence": 0.9807129
+     },
+     {
+      "word": "вас",
+      "startMs": 73802,
+      "endMs": 74042,
+      "confidence": 0.9560547
+     }
+    ]
+   },
+   {
+    "text": "обязательно.",
+    "startMs": 74042,
+    "endMs": 74542,
+    "timestampMs": null,
+    "confidence": 0.6489258,
+    "words": [
+     {
+      "word": "обязательно.",
+      "startMs": 74042,
+      "endMs": 74542,
+      "confidence": 0.6489258
+     }
+    ]
+   },
+   {
+    "text": "С Днем рождения!",
+    "startMs": 77242,
+    "endMs": 78842,
+    "timestampMs": null,
+    "confidence": 0.5852864666666667,
+    "words": [
+     {
+      "word": "С",
+      "startMs": 77242,
+      "endMs": 77742,
+      "confidence": 0.2253418
+     },
+     {
+      "word": "Днем",
+      "startMs": 78282,
+      "endMs": 78522,
+      "confidence": 0.8208008
+     },
+     {
+      "word": "рождения!",
+      "startMs": 78522,
+      "endMs": 78842,
+      "confidence": 0.7097168
+     }
+    ]
+   },
+   {
+    "text": "Пока-пока!",
+    "startMs": 78842,
+    "endMs": 79342,
+    "timestampMs": null,
+    "confidence": 0.5300293,
+    "words": [
+     {
+      "word": "Пока-пока!",
+      "startMs": 78842,
+      "endMs": 79342,
+      "confidence": 0.5300293
+     }
+    ]
+   }
+  ]
+ },
+ "8193102": {
+  "video_url": "https://tribute-production-encode.b-cdn.net/5b/85499b38ee439298e0d34d44a61046/20261122_101210.mp4",
+  "captions": []
+ },
+ "8194269": {
+  "video_url": "https://tribute-production-encode.b-cdn.net/29/92a8edc35543feb8f315a9187b1fa7/115538.mp4",
+  "captions": [
+   {
+    "text": "Лерочка, мы поздравляем тебя с днем",
+    "startMs": 320,
+    "endMs": 2320,
+    "timestampMs": null,
+    "confidence": 0.9115397083333333,
+    "words": [
+     {
+      "word": "Лерочка,",
+      "startMs": 320,
+      "endMs": 360,
+      "confidence": 0.9765625
+     },
+     {
+      "word": "мы",
+      "startMs": 360,
+      "endMs": 400,
+      "confidence": 0.7714844
+     },
+     {
+      "word": "поздравляем",
+      "startMs": 400,
+      "endMs": 900,
+      "confidence": 0.9995117
+     },
+     {
+      "word": "тебя",
+      "startMs": 1760,
+      "endMs": 1840,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "с",
+      "startMs": 1840,
+      "endMs": 2080,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "днем",
+      "startMs": 2080,
+      "endMs": 2320,
+      "confidence": 0.7285156
+     }
+    ]
+   },
+   {
+    "text": "рождения!",
+    "startMs": 2320,
+    "endMs": 2820,
+    "timestampMs": null,
+    "confidence": 0.9675293,
+    "words": [
+     {
+      "word": "рождения!",
+      "startMs": 2320,
+      "endMs": 2820,
+      "confidence": 0.9675293
+     }
+    ]
+   },
+   {
+    "text": "Желаем, чтобы у тебя были самые интересные",
+    "startMs": 3680,
+    "endMs": 6660,
+    "timestampMs": null,
+    "confidence": 0.9853515571428572,
+    "words": [
+     {
+      "word": "Желаем,",
+      "startMs": 3680,
+      "endMs": 3920,
+      "confidence": 0.9003906
+     },
+     {
+      "word": "чтобы",
+      "startMs": 3920,
+      "endMs": 4420,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "у",
+      "startMs": 4560,
+      "endMs": 4720,
+      "confidence": 1.0
+     },
+     {
+      "word": "тебя",
+      "startMs": 4720,
+      "endMs": 4960,
+      "confidence": 1.0
+     },
+     {
+      "word": "были",
+      "startMs": 4960,
+      "endMs": 5440,
+      "confidence": 1.0
+     },
+     {
+      "word": "самые",
+      "startMs": 5440,
+      "endMs": 5940,
+      "confidence": 1.0
+     },
+     {
+      "word": "интересные",
+      "startMs": 6160,
+      "endMs": 6660,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "проекты, чтобы Лерочка",
+    "startMs": 6960,
+    "endMs": 7940,
+    "timestampMs": null,
+    "confidence": 0.9689127666666666,
+    "words": [
+     {
+      "word": "проекты,",
+      "startMs": 6960,
+      "endMs": 7200,
+      "confidence": 0.9758301
+     },
+     {
+      "word": "чтобы",
+      "startMs": 7200,
+      "endMs": 7440,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "Лерочка",
+      "startMs": 7440,
+      "endMs": 7940,
+      "confidence": 0.9338379
+     }
+    ]
+   },
+   {
+    "text": "тебя радовала, а это и так происходит",
+    "startMs": 8960,
+    "endMs": 11860,
+    "timestampMs": null,
+    "confidence": 0.9798525885714285,
+    "words": [
+     {
+      "word": "тебя",
+      "startMs": 8960,
+      "endMs": 9460,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "радовала,",
+      "startMs": 9680,
+      "endMs": 10180,
+      "confidence": 0.89192706
+     },
+     {
+      "word": "а",
+      "startMs": 10640,
+      "endMs": 10720,
+      "confidence": 0.9782715
+     },
+     {
+      "word": "это",
+      "startMs": 10720,
+      "endMs": 11040,
+      "confidence": 1.0
+     },
+     {
+      "word": "и",
+      "startMs": 11040,
+      "endMs": 11200,
+      "confidence": 0.99560547
+     },
+     {
+      "word": "так",
+      "startMs": 11200,
+      "endMs": 11360,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "происходит",
+      "startMs": 11360,
+      "endMs": 11860,
+      "confidence": 0.99609375
+     }
+    ]
+   },
+   {
+    "text": "ежедневно, чтобы Скотт о вас заботился,",
+    "startMs": 12640,
+    "endMs": 14340,
+    "timestampMs": null,
+    "confidence": 0.9696994483333333,
+    "words": [
+     {
+      "word": "ежедневно,",
+      "startMs": 12640,
+      "endMs": 12960,
+      "confidence": 0.91430664
+     },
+     {
+      "word": "чтобы",
+      "startMs": 12960,
+      "endMs": 13200,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "Скотт",
+      "startMs": 13200,
+      "endMs": 13520,
+      "confidence": 0.9301758
+     },
+     {
+      "word": "о",
+      "startMs": 13520,
+      "endMs": 13680,
+      "confidence": 0.9890137
+     },
+     {
+      "word": "вас",
+      "startMs": 13680,
+      "endMs": 13840,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "заботился,",
+      "startMs": 13840,
+      "endMs": 14340,
+      "confidence": 0.9905599
+     }
+    ]
+   },
+   {
+    "text": "чтобы твои друзья потрясающие всегда были",
+    "startMs": 15535,
+    "endMs": 18035,
+    "timestampMs": null,
+    "confidence": 0.9914550716666667,
+    "words": [
+     {
+      "word": "чтобы",
+      "startMs": 15535,
+      "endMs": 15615,
+      "confidence": 0.9941406
+     },
+     {
+      "word": "твои",
+      "startMs": 15615,
+      "endMs": 16055,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "друзья",
+      "startMs": 16055,
+      "endMs": 16495,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "потрясающие",
+      "startMs": 16495,
+      "endMs": 16995,
+      "confidence": 0.9633789
+     },
+     {
+      "word": "всегда",
+      "startMs": 17135,
+      "endMs": 17535,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "были",
+      "startMs": 17535,
+      "endMs": 18035,
+      "confidence": 0.99902344
+     }
+    ]
+   },
+   {
+    "text": "рядом, тусовались, обнимались,",
+    "startMs": 18495,
+    "endMs": 19635,
+    "timestampMs": null,
+    "confidence": 0.9651964,
+    "words": [
+     {
+      "word": "рядом,",
+      "startMs": 18495,
+      "endMs": 18815,
+      "confidence": 0.9267578
+     },
+     {
+      "word": "тусовались,",
+      "startMs": 18815,
+      "endMs": 19135,
+      "confidence": 0.9758301
+     },
+     {
+      "word": "обнимались,",
+      "startMs": 19135,
+      "endMs": 19635,
+      "confidence": 0.9930013
+     }
+    ]
+   },
+   {
+    "text": "устраивали всякие классные совместные",
+    "startMs": 21135,
+    "endMs": 23135,
+    "timestampMs": null,
+    "confidence": 0.99877929,
+    "words": [
+     {
+      "word": "устраивали",
+      "startMs": 21135,
+      "endMs": 21635,
+      "confidence": 0.99853516
+     },
+     {
+      "word": "всякие",
+      "startMs": 21855,
+      "endMs": 22255,
+      "confidence": 0.9995117
+     },
+     {
+      "word": "классные",
+      "startMs": 22255,
+      "endMs": 22655,
+      "confidence": 1.0
+     },
+     {
+      "word": "совместные",
+      "startMs": 22655,
+      "endMs": 23135,
+      "confidence": 0.9970703
+     }
+    ]
+   },
+   {
+    "text": "вечеринки, чтобы ты никогда не скучала.",
+    "startMs": 23135,
+    "endMs": 25315,
+    "timestampMs": null,
+    "confidence": 0.9827473983333334,
+    "words": [
+     {
+      "word": "вечеринки,",
+      "startMs": 23135,
+      "endMs": 23615,
+      "confidence": 0.96435547
+     },
+     {
+      "word": "чтобы",
+      "startMs": 23615,
+      "endMs": 24095,
+      "confidence": 0.9560547
+     },
+     {
+      "word": "ты",
+      "startMs": 24095,
+      "endMs": 24175,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "никогда",
+      "startMs": 24175,
+      "endMs": 24655,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "не",
+      "startMs": 24655,
+      "endMs": 24815,
+      "confidence": 1.0
+     },
+     {
+      "word": "скучала.",
+      "startMs": 24815,
+      "endMs": 25315,
+      "confidence": 0.98095703
+     }
+    ]
+   },
+   {
+    "text": "Мы тебя очень любим, желаем тебе хорошего",
+    "startMs": 25375,
+    "endMs": 27615,
+    "timestampMs": null,
+    "confidence": 0.9852469257142857,
+    "words": [
+     {
+      "word": "Мы",
+      "startMs": 25375,
+      "endMs": 25535,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "тебя",
+      "startMs": 25535,
+      "endMs": 25855,
+      "confidence": 0.9941406
+     },
+     {
+      "word": "очень",
+      "startMs": 25855,
+      "endMs": 26135,
+      "confidence": 1.0
+     },
+     {
+      "word": "любим,",
+      "startMs": 26135,
+      "endMs": 26415,
+      "confidence": 0.92211914
+     },
+     {
+      "word": "желаем",
+      "startMs": 26415,
+      "endMs": 26895,
+      "confidence": 0.9863281
+     },
+     {
+      "word": "тебе",
+      "startMs": 26895,
+      "endMs": 27295,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "хорошего",
+      "startMs": 27295,
+      "endMs": 27615,
+      "confidence": 0.99902344
+     }
+    ]
+   },
+   {
+    "text": "дня, и чтобы следующие 40 лет твоей",
+    "startMs": 27615,
+    "endMs": 30840,
+    "timestampMs": null,
+    "confidence": 0.9096679714285714,
+    "words": [
+     {
+      "word": "дня,",
+      "startMs": 27615,
+      "endMs": 28115,
+      "confidence": 0.64746094
+     },
+     {
+      "word": "и",
+      "startMs": 28175,
+      "endMs": 28335,
+      "confidence": 0.9375
+     },
+     {
+      "word": "чтобы",
+      "startMs": 28335,
+      "endMs": 28815,
+      "confidence": 0.9951172
+     },
+     {
+      "word": "следующие",
+      "startMs": 28815,
+      "endMs": 29315,
+      "confidence": 0.97998047
+     },
+     {
+      "word": "40",
+      "startMs": 29375,
+      "endMs": 29875,
+      "confidence": 0.8125
+     },
+     {
+      "word": "лет",
+      "startMs": 29940,
+      "endMs": 30340,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "твоей",
+      "startMs": 30340,
+      "endMs": 30840,
+      "confidence": 0.99609375
+     }
+    ]
+   },
+   {
+    "text": "жизни ну прям зарядили как надо, потому",
+    "startMs": 31140,
+    "endMs": 33060,
+    "timestampMs": null,
+    "confidence": 0.8204520085714285,
+    "words": [
+     {
+      "word": "жизни",
+      "startMs": 31140,
+      "endMs": 31300,
+      "confidence": 0.7080078
+     },
+     {
+      "word": "ну",
+      "startMs": 31300,
+      "endMs": 31380,
+      "confidence": 0.67333984
+     },
+     {
+      "word": "прям",
+      "startMs": 31380,
+      "endMs": 31700,
+      "confidence": 0.7270508
+     },
+     {
+      "word": "зарядили",
+      "startMs": 31700,
+      "endMs": 32200,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "как",
+      "startMs": 32340,
+      "endMs": 32580,
+      "confidence": 0.67089844
+     },
+     {
+      "word": "надо,",
+      "startMs": 32580,
+      "endMs": 32900,
+      "confidence": 0.9658203
+     },
+     {
+      "word": "потому",
+      "startMs": 32900,
+      "endMs": 33060,
+      "confidence": 0.99902344
+     }
+    ]
+   },
+   {
+    "text": "что я знаю, что ты можешь.",
+    "startMs": 33060,
+    "endMs": 35060,
+    "timestampMs": null,
+    "confidence": 0.9784749383333334,
+    "words": [
+     {
+      "word": "что",
+      "startMs": 33060,
+      "endMs": 33380,
+      "confidence": 1.0
+     },
+     {
+      "word": "я",
+      "startMs": 33380,
+      "endMs": 33540,
+      "confidence": 0.9975586
+     },
+     {
+      "word": "знаю,",
+      "startMs": 33540,
+      "endMs": 33860,
+      "confidence": 0.96533203
+     },
+     {
+      "word": "что",
+      "startMs": 33860,
+      "endMs": 34340,
+      "confidence": 1.0
+     },
+     {
+      "word": "ты",
+      "startMs": 34340,
+      "endMs": 34820,
+      "confidence": 1.0
+     },
+     {
+      "word": "можешь.",
+      "startMs": 34820,
+      "endMs": 35060,
+      "confidence": 0.907959
+     }
+    ]
+   },
+   {
+    "text": "Хотя бы, что ты хочешь добавить?",
+    "startMs": 35060,
+    "endMs": 36600,
+    "timestampMs": null,
+    "confidence": 0.8464355533333333,
+    "words": [
+     {
+      "word": "Хотя",
+      "startMs": 35060,
+      "endMs": 35300,
+      "confidence": 0.30541992
+     },
+     {
+      "word": "бы,",
+      "startMs": 35300,
+      "endMs": 35500,
+      "confidence": 0.8171387
+     },
+     {
+      "word": "что",
+      "startMs": 35500,
+      "endMs": 35700,
+      "confidence": 0.9951172
+     },
+     {
+      "word": "ты",
+      "startMs": 35700,
+      "endMs": 35900,
+      "confidence": 1.0
+     },
+     {
+      "word": "хочешь",
+      "startMs": 35900,
+      "endMs": 36100,
+      "confidence": 1.0
+     },
+     {
+      "word": "добавить?",
+      "startMs": 36100,
+      "endMs": 36600,
+      "confidence": 0.9609375
+     }
+    ]
+   },
+   {
+    "text": "Мы тебя любим!",
+    "startMs": 38260,
+    "endMs": 39320,
+    "timestampMs": null,
+    "confidence": 0.7785644333333334,
+    "words": [
+     {
+      "word": "Мы",
+      "startMs": 38260,
+      "endMs": 38420,
+      "confidence": 0.6323242
+     },
+     {
+      "word": "тебя",
+      "startMs": 38420,
+      "endMs": 38820,
+      "confidence": 0.9267578
+     },
+     {
+      "word": "любим!",
+      "startMs": 38820,
+      "endMs": 39320,
+      "confidence": 0.7766113
+     }
+    ]
+   },
+   {
+    "text": "Мы тебя любим!",
+    "startMs": 40730,
+    "endMs": 41640,
+    "timestampMs": null,
+    "confidence": 0.79622395,
+    "words": [
+     {
+      "word": "Мы",
+      "startMs": 40730,
+      "endMs": 40980,
+      "confidence": 0.4621582
+     },
+     {
+      "word": "тебя",
+      "startMs": 40980,
+      "endMs": 41140,
+      "confidence": 0.9863281
+     },
+     {
+      "word": "любим!",
+      "startMs": 41140,
+      "endMs": 41640,
+      "confidence": 0.94018555
+     }
+    ]
+   }
+  ]
+ }
+}

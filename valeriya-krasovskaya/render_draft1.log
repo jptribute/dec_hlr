@@ -1,0 +1,144 @@
+rendered title 125 4.2s
+rendered s1 80 2.7s
+rendered m_norilsk 225 17.1s
+rendered s2 80 2.8s
+rendered m_moscow 200 12.1s
+rendered s3 80 2.7s
+rendered m_paris 200 15.4s
+rendered s4 80 2.7s
+rendered m_hk 138 10.8s
+rendered s5 80 2.7s
+rendered m_ny 200 15.8s
+rendered s6 80 2.7s
+rendered m_travel 200 13.1s
+rendered m_injury 138 9.6s
+rendered m_andrade 138 7.1s
+rendered s7 80 2.9s
+rendered m_liora 200 14.5s
+rendered s8 80 2.9s
+rendered m_valeriya 225 17.3s
+rendered end 100 3.3s
+rendered label_v37 100 3.8s
+rendered label_v01 100 3.8s
+rendered label_v02 100 3.8s
+rendered label_v07 100 3.8s
+rendered label_v41 46 2.0s
+rendered label_v38 47 2.0s
+rendered label_v35 57 2.4s
+rendered label_v06 100 3.8s
+rendered label_v42 100 3.8s
+rendered label_v39 70 2.8s
+rendered label_v03 100 3.8s
+rendered label_v40 100 3.8s
+rendered label_v26 100 3.7s
+rendered label_v25 84 3.2s
+rendered label_v29 100 3.8s
+rendered label_v30 100 3.8s
+rendered label_v16 100 3.8s
+rendered label_v31 100 3.8s
+rendered label_v15 100 3.7s
+rendered label_v21 100 3.8s
+rendered label_v34 100 3.7s
+rendered label_v32 100 3.7s
+rendered label_v20 100 3.7s
+rendered label_v12 100 3.8s
+rendered label_v19 100 3.7s
+rendered label_v05 100 3.8s
+rendered label_v28 100 3.8s
+rendered label_v18 100 3.8s
+rendered label_v23 100 3.8s
+rendered subs_c05 138 5.2s
+rendered subs_c06 134 5.0s
+rendered subs_c08 51 2.3s
+rendered subs_c09 61 2.7s
+rendered subs_c11 142 5.2s
+rendered subs_c13 204 7.2s
+rendered subs_c16 493 16.9s
+rendered subs_c17 296 10.8s
+rendered subs_c18 233 8.5s
+rendered subs_c21 288 10.6s
+rendered subs_c22 88 3.5s
+rendered subs_c23 330 12.0s
+rendered subs_c24 291 10.7s
+rendered subs_c28 277 10.2s
+rendered subs_c31 189 7.0s
+rendered subs_c34 371 13.0s
+rendered subs_c44 124 5.1s
+rendered subs_c49 257 9.2s
+rendered subs_c56 529 18.5s
+rendered subs_c57 155 5.6s
+rendered subs_c61 333 11.4s
+segments 64 sum 479.04
+ok /home/jonnatan/hlr/valeriya-krasovskaya/out/reel.mp4  479.04s  -16.0 LUFS (master +0.5 dB)
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 7:59.04 (target 7:00.00 to 8:00.00)
+FAIL  everyone appears: 26 of 29, missing ['Madina', 'Madina', 'Claudio Marquez']
+NOTE  not used: v09 (8191360) Silent archive clip of Valeriya walking through a house; no message
+NOTE  not used: v10 (8191359) Dark night party footage; no message
+NOTE  not used: v11 (8191358) Almost black night footage from a car
+NOTE  not used: v13 (8191354) Duplicate of v08
+NOTE  not used: v14 (8191353) Shorter version of the v08 archive clip
+NOTE  not used: v22 (8190993) Unnamed generic Portuguese video essay (4000 weeks); not a personal message
+NOTE  not used: v24 (8190652) Madina's same Frunzenskaya memory; v26 and v25 used instead
+NOTE  not used: v27 (8190582) Madina's child asking her age; Madina already appears twice
+NOTE  not used: v33 (8188119) Silent skateboarding clip; dropped for length (Claudio appears in v34)
+PASS  no black frames over 0.6 s
+PASS  no unexpected silences over 0.7 s
+PASS  loudness -16.0 LUFS integrated (target -16)
+PASS  true peak -0.8 dBFS (at most -0.3, so the AAC encode doesn't clip)
+FAIL  every speaker audible: clip medians -20.7 to -11.3 LUFS; quiet: ['Gogui at 0:41.28 (-20.7); add a gainTrim for v38']
+
+QC FAILED (2)
+EXIT 1
+rendered label_v37 100 3.8s
+rendered label_v01 100 3.8s
+rendered label_v02 100 3.8s
+rendered label_v07 100 3.8s
+rendered label_v41 46 2.0s
+rendered label_v38 47 2.0s
+rendered label_v35 57 2.4s
+rendered label_v06 100 3.8s
+rendered label_v42 100 3.7s
+rendered label_v39 70 2.8s
+rendered label_v03 100 3.7s
+rendered label_v40 100 3.8s
+rendered label_v26 100 3.8s
+rendered label_v25 84 3.3s
+rendered label_v29 100 3.8s
+rendered label_v30 100 3.7s
+rendered label_v16 100 3.8s
+rendered label_v31 100 3.8s
+rendered label_v15 100 3.8s
+rendered label_v21 100 3.8s
+rendered label_v34 100 3.7s
+rendered label_v32 100 3.7s
+rendered label_v20 100 3.8s
+rendered label_v19 100 3.8s
+rendered label_v05 100 3.8s
+rendered label_v28 100 3.8s
+rendered label_v18 100 3.8s
+rendered label_v23 100 3.8s
+segments 64 sum 479.04
+ok /home/jonnatan/hlr/valeriya-krasovskaya/out/reel.mp4  479.04s  -16.4 LUFS (master +0.0 dB)
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 7:59.04 (target 7:00.00 to 8:00.00)
+FAIL  everyone appears: 26 of 29, missing ['Madina', 'Madina', 'Claudio Marquez']
+NOTE  not used: v09 (8191360) Silent archive clip of Valeriya walking through a house; no message
+NOTE  not used: v10 (8191359) Dark night party footage; no message
+NOTE  not used: v11 (8191358) Almost black night footage from a car
+NOTE  not used: v13 (8191354) Duplicate of v08
+NOTE  not used: v14 (8191353) Shorter version of the v08 archive clip
+NOTE  not used: v22 (8190993) Unnamed generic Portuguese video essay (4000 weeks); not a personal message
+NOTE  not used: v24 (8190652) Madina's same Frunzenskaya memory; v26 and v25 used instead
+NOTE  not used: v27 (8190582) Madina's child asking her age; Madina already appears twice
+NOTE  not used: v33 (8188119) Silent skateboarding clip; dropped for length (Claudio appears in v34)
+PASS  no black frames over 0.6 s
+PASS  no unexpected silences over 0.7 s
+PASS  loudness -16.4 LUFS integrated (target -16)
+PASS  true peak -0.8 dBFS (at most -0.3, so the AAC encode doesn't clip)
+PASS  every speaker audible: clip medians -19.5 to -11.6 LUFS
+
+QC FAILED (1)
+64 tiles (1950, 5254)
+wrote /home/jonnatan/hlr/valeriya-krasovskaya/out/cutlist.md
+EXIT

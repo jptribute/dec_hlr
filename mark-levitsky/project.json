@@ -1,0 +1,384 @@
+{
+  "targetSec": 330,
+  "toleranceSec": 30,
+  "names": {
+    "v02": "Sophia Davis",
+    "v03": "Jason Mora",
+    "v04": "Bill Tenpenny",
+    "v05": "Jenna Feldman",
+    "v06": "Max Lingamfelter",
+    "v07": "Christopher Cook",
+    "v08": "Dylan Chayes",
+    "v09": "Jed Walsh",
+    "v10": "Andrew Mostello",
+    "v11": "Eric Buxbaum",
+    "v12": "Liz Ford",
+    "v13": "Joseph LaFontaine",
+    "v14": "Laith Abwini",
+    "v15": "Megan",
+    "v16": "Segun Onibonoje",
+    "v17": "Ben Brill",
+    "v18": "Peter Boyle",
+    "v19": "Desiree Ojo",
+    "v20": "Rishika Chauhan",
+    "v21": "Aaron Huser",
+    "v22": "Robleh, Chirag, Matt",
+    "v23": "Tyler Konen"
+  },
+  "sections": {
+    "intro": "Intro hellos",
+    "s1": "Part I: What you've meant to us",
+    "s2": "Part II: Stories from the OR (and the parking lot)",
+    "closing": "Part III: Here's to the next chapter"
+  },
+  "edl": [
+    [
+      "sting",
+      "intro"
+    ],
+    [
+      "slide",
+      "title",
+      5.0
+    ],
+    [
+      "section",
+      "intro"
+    ],
+    [
+      "clip",
+      "v15",
+      1.2,
+      4.66
+    ],
+    [
+      "clip",
+      "v18",
+      0.48,
+      3.14
+    ],
+    [
+      "clip",
+      "v23",
+      1.28,
+      5.94
+    ],
+    [
+      "clip",
+      "v22",
+      0.88,
+      3.06
+    ],
+    [
+      "clip",
+      "v22",
+      9.36,
+      12.1
+    ],
+    [
+      "clip",
+      "v13",
+      1.04,
+      4.66
+    ],
+    [
+      "clip",
+      "v04",
+      1.36,
+      6.74
+    ],
+    [
+      "section",
+      "s1"
+    ],
+    [
+      "slide",
+      "s1",
+      4.0
+    ],
+    [
+      "clip",
+      "v07",
+      24.39,
+      31.12
+    ],
+    [
+      "clip",
+      "v16",
+      29.64,
+      40.46
+    ],
+    [
+      "clip",
+      "v02",
+      2.32,
+      13.3
+    ],
+    [
+      "clip",
+      "v05",
+      7.28,
+      14.58
+    ],
+    [
+      "clip",
+      "v06",
+      63.69,
+      70.99
+    ],
+    [
+      "clip",
+      "v08",
+      14.11,
+      21.32
+    ],
+    [
+      "clip",
+      "v09",
+      4.08,
+      10.18
+    ],
+    [
+      "clip",
+      "v03",
+      7.12,
+      13.14
+    ],
+    [
+      "clip",
+      "v11",
+      12.56,
+      22.79
+    ],
+    [
+      "clip",
+      "v10",
+      66.38,
+      75.38
+    ],
+    [
+      "clip",
+      "v07",
+      299.45,
+      317.04
+    ],
+    [
+      "section",
+      "s2"
+    ],
+    [
+      "slide",
+      "s2",
+      4.0
+    ],
+    [
+      "clip",
+      "v10",
+      22.07,
+      32.04
+    ],
+    [
+      "clip",
+      "v15",
+      6.24,
+      10.58
+    ],
+    [
+      "clip",
+      "v20",
+      30.37,
+      34.95
+    ],
+    [
+      "clip",
+      "v15",
+      26.56,
+      35.54
+    ],
+    [
+      "clip",
+      "v12",
+      27.11,
+      53.31
+    ],
+    [
+      "clip",
+      "v07",
+      161.88,
+      168.6
+    ],
+    [
+      "clip",
+      "v07",
+      170.53,
+      181.1
+    ],
+    [
+      "clip",
+      "v07",
+      184.36,
+      197.25
+    ],
+    [
+      "clip",
+      "v07",
+      202.03,
+      205.74
+    ],
+    [
+      "clip",
+      "v17",
+      3.84,
+      21.98
+    ],
+    [
+      "clip",
+      "v17",
+      32.63,
+      38.97
+    ],
+    [
+      "clip",
+      "v07",
+      340.75,
+      351.61
+    ],
+    [
+      "section",
+      "closing"
+    ],
+    [
+      "slide",
+      "s3",
+      5.0
+    ],
+    [
+      "clip",
+      "v14",
+      13.92,
+      17.8
+    ],
+    [
+      "clip",
+      "v22",
+      23.82,
+      30.4
+    ],
+    [
+      "clip",
+      "v21",
+      34.51,
+      40.61
+    ],
+    [
+      "clip",
+      "v18",
+      33.24,
+      40.94
+    ],
+    [
+      "clip",
+      "v19",
+      12.96,
+      20.09
+    ],
+    [
+      "clip",
+      "v15",
+      64.36,
+      75.21
+    ],
+    [
+      "slide",
+      "end",
+      3.5
+    ],
+    [
+      "sting",
+      "outro"
+    ]
+  ],
+  "slides": {
+    "title": {
+      "kind": "title",
+      "kicker": "Celebrating the retirement of",
+      "name_lines": [
+        "Dr. Mark",
+        "Levitsky"
+      ],
+      "subline": "With gratitude from your residents and colleagues",
+      "photo": "p01.jpg"
+    },
+    "s1": {
+      "kind": "section",
+      "numeral": "I",
+      "kicker": "Part one",
+      "title": "What you've meant to us"
+    },
+    "s2": {
+      "kind": "section",
+      "numeral": "II",
+      "kicker": "Part two",
+      "title": "Stories from the OR|(and the parking lot)"
+    },
+    "s3": {
+      "kind": "section",
+      "numeral": "III",
+      "kicker": "Part three",
+      "title": "Here's to the next chapter",
+      "photos": [
+        "p03.jpg",
+        "p02.jpg",
+        "cover.png"
+      ]
+    },
+    "end": {
+      "kind": "end",
+      "line1": "Congratulations,|Dr. Levitsky",
+      "line2": "Happy retirement"
+    }
+  },
+  "music": [
+    {
+      "file": "184_full_good-people_0151.mp3",
+      "title": "Good People"
+    },
+    {
+      "file": "12_full_working-solutions_0145.mp3",
+      "title": "Working Solutions",
+      "from": "s2"
+    },
+    {
+      "file": "212_full_hello-sunshine_0191.mp3",
+      "title": "Hello Sunshine",
+      "from": "s3"
+    }
+  ],
+  "design": {
+    "mode": "dark",
+    "direction": "Scrubs and confetti (Canva C): surgical teal field, coral display type, white body, falling flat confetti in teal, coral and gold; Fredoka + Nunito; bouncy pop-in portrait, letter-rise name",
+    "palette": {
+      "bg": "#0f5654",
+      "bgDeep": "#0a3b3a",
+      "text": "#ffffff",
+      "accent": "#f47f6f",
+      "highlight": "#f2c14e",
+      "muted": "#bfe3de"
+    },
+    "fonts": {
+      "display": "Fredoka",
+      "body": "Nunito"
+    },
+    "confetti": [
+      "#f47f6f",
+      "#f2c14e",
+      "#3fbfae",
+      "#ffffff",
+      "#f6a493"
+    ]
+  },
+  "gainTrim": {},
+  "unused": {
+    "v01": "Silent designed card ('Best wishes on your Retirement!' with Mark's photo); no submitter name, no audio"
+  }
+}

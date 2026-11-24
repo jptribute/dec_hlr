@@ -1,0 +1,233 @@
+[
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/00_sting_intro.mkv",
+  "type": "sting",
+  "id": "sting_intro",
+  "section": "open",
+  "dur": 7.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/01_title.mkv",
+  "type": "slide",
+  "id": "title",
+  "section": "open",
+  "dur": 5.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/02_c02.mkv",
+  "type": "speech",
+  "id": "c02",
+  "section": "intro",
+  "dur": 2.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/03_c03.mkv",
+  "type": "speech",
+  "id": "c03",
+  "section": "intro",
+  "dur": 3.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/04_c04.mkv",
+  "type": "speech",
+  "id": "c04",
+  "section": "intro",
+  "dur": 3.64
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/05_c05.mkv",
+  "type": "speech",
+  "id": "c05",
+  "section": "intro",
+  "dur": 4.08
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/06_c06.mkv",
+  "type": "speech",
+  "id": "c06",
+  "section": "intro",
+  "dur": 3.36
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/07_c07.mkv",
+  "type": "speech",
+  "id": "c07",
+  "section": "intro",
+  "dur": 10.56
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/08_c08.mkv",
+  "type": "speech",
+  "id": "c08",
+  "section": "intro",
+  "dur": 5.92
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/09_s1.mkv",
+  "type": "slide",
+  "id": "s1",
+  "section": "s1",
+  "dur": 5.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/10_c10.mkv",
+  "type": "speech",
+  "id": "c10",
+  "section": "s1",
+  "dur": 8.56
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/11_c11.mkv",
+  "type": "speech",
+  "id": "c11",
+  "section": "s1",
+  "dur": 8.4
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/12_c12.mkv",
+  "type": "speech",
+  "id": "c12",
+  "section": "s1",
+  "dur": 7.12
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/13_c13.mkv",
+  "type": "speech",
+  "id": "c13",
+  "section": "s1",
+  "dur": 8.32
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/14_c14.mkv",
+  "type": "speech",
+  "id": "c14",
+  "section": "s1",
+  "dur": 5.8
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/15_c15.mkv",
+  "type": "speech",
+  "id": "c15",
+  "section": "s1",
+  "dur": 5.36
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/16_c16.mkv",
+  "type": "speech",
+  "id": "c16",
+  "section": "s1",
+  "dur": 7.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/17_s2.mkv",
+  "type": "slide",
+  "id": "s2",
+  "section": "s2",
+  "dur": 5.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/18_c18.mkv",
+  "type": "speech",
+  "id": "c18",
+  "section": "s2",
+  "dur": 17.24
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/19_c19.mkv",
+  "type": "speech",
+  "id": "c19",
+  "section": "s2",
+  "dur": 6.76
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/20_c20.mkv",
+  "type": "speech",
+  "id": "c20",
+  "section": "s2",
+  "dur": 8.08
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/21_c21.mkv",
+  "type": "speech",
+  "id": "c21",
+  "section": "s2",
+  "dur": 24.48
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/22_c22.mkv",
+  "type": "speech",
+  "id": "c22",
+  "section": "s2",
+  "dur": 5.6
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/23_c23.mkv",
+  "type": "speech",
+  "id": "c23",
+  "section": "s2",
+  "dur": 6.4
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/24_s3.mkv",
+  "type": "slide",
+  "id": "s3",
+  "section": "closing",
+  "dur": 5.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/25_c25.mkv",
+  "type": "speech",
+  "id": "c25",
+  "section": "closing",
+  "dur": 10.44
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/26_c26.mkv",
+  "type": "speech",
+  "id": "c26",
+  "section": "closing",
+  "dur": 4.28
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/27_c27.mkv",
+  "type": "speech",
+  "id": "c27",
+  "section": "closing",
+  "dur": 11.08
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/28_c28.mkv",
+  "type": "speech",
+  "id": "c28",
+  "section": "closing",
+  "dur": 11.4
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/29_c29.mkv",
+  "type": "speech",
+  "id": "c29",
+  "section": "closing",
+  "dur": 1.84
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/30_c30.mkv",
+  "type": "speech",
+  "id": "c30",
+  "section": "closing",
+  "dur": 5.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/31_end.mkv",
+  "type": "slide",
+  "id": "end",
+  "section": "closing",
+  "dur": 4.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/catherine-mac-mclean/work/32_sting_outro.mkv",
+  "type": "sting",
+  "id": "sting_outro",
+  "section": "closing",
+  "dur": 10.0
+ }
+]

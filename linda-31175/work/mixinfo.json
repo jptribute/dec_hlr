@@ -1,0 +1,340 @@
+{
+ "segments": [
+  {
+   "id": "sting_intro",
+   "type": "sting",
+   "section": "open",
+   "a": 0.0,
+   "b": 7.0
+  },
+  {
+   "id": "title",
+   "type": "slide",
+   "section": "open",
+   "a": 7.0,
+   "b": 12.0
+  },
+  {
+   "id": "c02",
+   "type": "speech",
+   "section": "intro",
+   "a": 12.0,
+   "b": 19.759999999999998
+  },
+  {
+   "id": "c03",
+   "type": "speech",
+   "section": "intro",
+   "a": 19.759999999999998,
+   "b": 25.439999999999998
+  },
+  {
+   "id": "c04",
+   "type": "speech",
+   "section": "intro",
+   "a": 25.439999999999998,
+   "b": 32.4
+  },
+  {
+   "id": "c05",
+   "type": "speech",
+   "section": "intro",
+   "a": 32.4,
+   "b": 39.96
+  },
+  {
+   "id": "c06",
+   "type": "speech",
+   "section": "intro",
+   "a": 39.96,
+   "b": 45.480000000000004
+  },
+  {
+   "id": "c07",
+   "type": "visual",
+   "section": "intro",
+   "a": 45.480000000000004,
+   "b": 47.68000000000001
+  },
+  {
+   "id": "c08",
+   "type": "speech",
+   "section": "intro",
+   "a": 47.68000000000001,
+   "b": 55.760000000000005
+  },
+  {
+   "id": "c09",
+   "type": "speech",
+   "section": "intro",
+   "a": 55.760000000000005,
+   "b": 63.88
+  },
+  {
+   "id": "c10",
+   "type": "speech",
+   "section": "intro",
+   "a": 63.88,
+   "b": 76.84
+  },
+  {
+   "id": "s1",
+   "type": "slide",
+   "section": "s1",
+   "a": 76.84,
+   "b": 80.84
+  },
+  {
+   "id": "c12",
+   "type": "speech",
+   "section": "s1",
+   "a": 80.84,
+   "b": 92.76
+  },
+  {
+   "id": "c13",
+   "type": "speech",
+   "section": "s1",
+   "a": 92.76,
+   "b": 98.48
+  },
+  {
+   "id": "c14",
+   "type": "speech",
+   "section": "s1",
+   "a": 98.48,
+   "b": 106.12
+  },
+  {
+   "id": "c15",
+   "type": "speech",
+   "section": "s1",
+   "a": 106.12,
+   "b": 121.4
+  },
+  {
+   "id": "s2",
+   "type": "slide",
+   "section": "s2",
+   "a": 121.4,
+   "b": 125.4
+  },
+  {
+   "id": "c17",
+   "type": "speech",
+   "section": "s2",
+   "a": 125.4,
+   "b": 132.48000000000002
+  },
+  {
+   "id": "c18",
+   "type": "speech",
+   "section": "s2",
+   "a": 132.48000000000002,
+   "b": 149.24
+  },
+  {
+   "id": "c19",
+   "type": "speech",
+   "section": "s2",
+   "a": 149.24,
+   "b": 163.04000000000002
+  },
+  {
+   "id": "c20",
+   "type": "speech",
+   "section": "s2",
+   "a": 163.04000000000002,
+   "b": 176.72000000000003
+  },
+  {
+   "id": "montage_silly",
+   "type": "slide",
+   "section": "s2",
+   "a": 176.72000000000003,
+   "b": 191.72000000000003
+  },
+  {
+   "id": "c22",
+   "type": "speech",
+   "section": "s2",
+   "a": 191.72000000000003,
+   "b": 207.12000000000003
+  },
+  {
+   "id": "c23",
+   "type": "speech",
+   "section": "s2",
+   "a": 207.12000000000003,
+   "b": 216.52000000000004
+  },
+  {
+   "id": "montage",
+   "type": "slide",
+   "section": "s2",
+   "a": 216.52000000000004,
+   "b": 231.52000000000004
+  },
+  {
+   "id": "message",
+   "type": "slide",
+   "section": "s2",
+   "a": 231.52000000000004,
+   "b": 238.52000000000004
+  },
+  {
+   "id": "s3",
+   "type": "slide",
+   "section": "closing",
+   "a": 238.52000000000004,
+   "b": 242.52000000000004
+  },
+  {
+   "id": "c27",
+   "type": "speech",
+   "section": "closing",
+   "a": 242.52000000000004,
+   "b": 248.88000000000005
+  },
+  {
+   "id": "c28",
+   "type": "speech",
+   "section": "closing",
+   "a": 248.88000000000005,
+   "b": 256.96000000000004
+  },
+  {
+   "id": "c29",
+   "type": "speech",
+   "section": "closing",
+   "a": 256.96000000000004,
+   "b": 282.28000000000003
+  },
+  {
+   "id": "c30",
+   "type": "speech",
+   "section": "closing",
+   "a": 282.28000000000003,
+   "b": 289.56
+  },
+  {
+   "id": "c31",
+   "type": "speech",
+   "section": "closing",
+   "a": 289.56,
+   "b": 293.36
+  },
+  {
+   "id": "c32",
+   "type": "speech",
+   "section": "closing",
+   "a": 293.36,
+   "b": 312.08000000000004
+  },
+  {
+   "id": "c33",
+   "type": "speech",
+   "section": "closing",
+   "a": 312.08000000000004,
+   "b": 321.92
+  },
+  {
+   "id": "c34",
+   "type": "speech",
+   "section": "closing",
+   "a": 321.92,
+   "b": 327.44
+  },
+  {
+   "id": "c35",
+   "type": "speech",
+   "section": "closing",
+   "a": 327.44,
+   "b": 333.28
+  },
+  {
+   "id": "c36",
+   "type": "speech",
+   "section": "closing",
+   "a": 333.28,
+   "b": 342.91999999999996
+  },
+  {
+   "id": "c37",
+   "type": "speech",
+   "section": "closing",
+   "a": 342.91999999999996,
+   "b": 354.08
+  },
+  {
+   "id": "c38",
+   "type": "speech",
+   "section": "closing",
+   "a": 354.08,
+   "b": 363.68
+  },
+  {
+   "id": "montage_sweet",
+   "type": "slide",
+   "section": "closing",
+   "a": 363.68,
+   "b": 378.68
+  },
+  {
+   "id": "c40",
+   "type": "speech",
+   "section": "closing",
+   "a": 378.68,
+   "b": 387.08
+  },
+  {
+   "id": "c41",
+   "type": "speech",
+   "section": "closing",
+   "a": 387.08,
+   "b": 406.0
+  },
+  {
+   "id": "end",
+   "type": "slide",
+   "section": "closing",
+   "a": 406.0,
+   "b": 409.52
+  },
+  {
+   "id": "sting_outro",
+   "type": "sting",
+   "section": "closing",
+   "a": 409.52,
+   "b": 419.52
+  }
+ ],
+ "music": [
+  {
+   "file": "68ea6bb218ea4b949277b9b903eff806.mp3",
+   "title": "The Temptations - My Girl",
+   "start": 7.0,
+   "end": 123.9,
+   "gainDb": -4.5
+  },
+  {
+   "file": "38d863700d5f4818a5cc6b3606ad017f.mp3",
+   "title": "I Can't Help Myself (Sugar Pie, Honey Bunch)",
+   "from": "s2",
+   "start": 121.4,
+   "end": 241.02,
+   "gainDb": -5.6
+  },
+  {
+   "file": "db59089e15684d5abbbd5e10d5bc420b.mp3",
+   "title": "Sister Sledge - We Are Family",
+   "from": "s3",
+   "start": 238.52,
+   "end": 419.52,
+   "gainDb": -1.4
+  }
+ ],
+ "masterGainDb": 0.0,
+ "start": 7.0,
+ "end": 409.52
+}

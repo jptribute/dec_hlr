@@ -1,0 +1,9 @@
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 4:10.48 (target 3:45.00 to 4:15.00)
+PASS  everyone appears: 22 of 22
+NOTE  not used: v01 (8178752) Designed card ('Hey Shawn / You are loved / Happy 53rd Birthday') with no submitter name and no audio
+PASS  no black frames over 0.6 s
+PASS  no unexpected silences over 0.7 s
+PASS  loudness -16.0 LUFS integrated (target -16)
+PASS  true peak -1.3 dBFS (at most -0.3, so the AAC encode doesn't clip)
+PASS  every speaker audible: clip medians -19.4 to -15.2 LUFS

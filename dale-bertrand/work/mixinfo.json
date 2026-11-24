@@ -1,0 +1,509 @@
+{
+ "segments": [
+  {
+   "id": "sting_intro",
+   "type": "sting",
+   "section": "open",
+   "a": 0.0,
+   "b": 7.0
+  },
+  {
+   "id": "title",
+   "type": "slide",
+   "section": "open",
+   "a": 7.0,
+   "b": 12.0
+  },
+  {
+   "id": "c02",
+   "type": "speech",
+   "section": "intro",
+   "a": 12.0,
+   "b": 25.68
+  },
+  {
+   "id": "c03",
+   "type": "speech",
+   "section": "intro",
+   "a": 25.68,
+   "b": 30.64
+  },
+  {
+   "id": "c04",
+   "type": "speech",
+   "section": "intro",
+   "a": 30.64,
+   "b": 33.68
+  },
+  {
+   "id": "c05",
+   "type": "speech",
+   "section": "intro",
+   "a": 33.68,
+   "b": 37.28
+  },
+  {
+   "id": "c06",
+   "type": "speech",
+   "section": "intro",
+   "a": 37.28,
+   "b": 41.44
+  },
+  {
+   "id": "c07",
+   "type": "speech",
+   "section": "intro",
+   "a": 41.44,
+   "b": 48.32
+  },
+  {
+   "id": "c08",
+   "type": "speech",
+   "section": "intro",
+   "a": 48.32,
+   "b": 51.04
+  },
+  {
+   "id": "c09",
+   "type": "speech",
+   "section": "intro",
+   "a": 51.04,
+   "b": 53.64
+  },
+  {
+   "id": "c10",
+   "type": "speech",
+   "section": "intro",
+   "a": 53.64,
+   "b": 63.64
+  },
+  {
+   "id": "c11",
+   "type": "speech",
+   "section": "intro",
+   "a": 63.64,
+   "b": 66.48
+  },
+  {
+   "id": "s1",
+   "type": "slide",
+   "section": "s1",
+   "a": 66.48,
+   "b": 70.48
+  },
+  {
+   "id": "c13",
+   "type": "speech",
+   "section": "s1",
+   "a": 70.48,
+   "b": 78.96000000000001
+  },
+  {
+   "id": "c14",
+   "type": "speech",
+   "section": "s1",
+   "a": 78.96000000000001,
+   "b": 84.36000000000001
+  },
+  {
+   "id": "c15",
+   "type": "speech",
+   "section": "s1",
+   "a": 84.36000000000001,
+   "b": 91.08000000000001
+  },
+  {
+   "id": "c16",
+   "type": "speech",
+   "section": "s1",
+   "a": 91.08000000000001,
+   "b": 101.56000000000002
+  },
+  {
+   "id": "c17",
+   "type": "visual",
+   "section": "s1",
+   "a": 101.56000000000002,
+   "b": 105.56000000000002
+  },
+  {
+   "id": "c18",
+   "type": "speech",
+   "section": "s1",
+   "a": 105.56000000000002,
+   "b": 112.96000000000002
+  },
+  {
+   "id": "c19",
+   "type": "speech",
+   "section": "s1",
+   "a": 112.96000000000002,
+   "b": 125.04000000000002
+  },
+  {
+   "id": "c20",
+   "type": "speech",
+   "section": "s1",
+   "a": 125.04000000000002,
+   "b": 130.40000000000003
+  },
+  {
+   "id": "c21",
+   "type": "speech",
+   "section": "s1",
+   "a": 130.40000000000003,
+   "b": 138.44000000000003
+  },
+  {
+   "id": "c22",
+   "type": "speech",
+   "section": "s1",
+   "a": 138.44000000000003,
+   "b": 145.84000000000003
+  },
+  {
+   "id": "c23",
+   "type": "speech",
+   "section": "s1",
+   "a": 145.84000000000003,
+   "b": 150.16000000000003
+  },
+  {
+   "id": "s2",
+   "type": "slide",
+   "section": "s2",
+   "a": 150.16000000000003,
+   "b": 154.16000000000003
+  },
+  {
+   "id": "m_young",
+   "type": "slide",
+   "section": "s2",
+   "a": 154.16000000000003,
+   "b": 164.16000000000003
+  },
+  {
+   "id": "c26",
+   "type": "speech",
+   "section": "s2",
+   "a": 164.16000000000003,
+   "b": 173.44000000000003
+  },
+  {
+   "id": "c27",
+   "type": "speech",
+   "section": "s2",
+   "a": 173.44000000000003,
+   "b": 183.40000000000003
+  },
+  {
+   "id": "c28",
+   "type": "speech",
+   "section": "s2",
+   "a": 183.40000000000003,
+   "b": 192.56000000000003
+  },
+  {
+   "id": "c29",
+   "type": "speech",
+   "section": "s2",
+   "a": 192.56000000000003,
+   "b": 211.28000000000003
+  },
+  {
+   "id": "c30",
+   "type": "speech",
+   "section": "s2",
+   "a": 211.28000000000003,
+   "b": 227.52000000000004
+  },
+  {
+   "id": "c31",
+   "type": "speech",
+   "section": "s2",
+   "a": 227.52000000000004,
+   "b": 235.16000000000003
+  },
+  {
+   "id": "c32",
+   "type": "speech",
+   "section": "s2",
+   "a": 235.16000000000003,
+   "b": 249.88000000000002
+  },
+  {
+   "id": "c33",
+   "type": "speech",
+   "section": "s2",
+   "a": 249.88000000000002,
+   "b": 256.64000000000004
+  },
+  {
+   "id": "c34",
+   "type": "speech",
+   "section": "s2",
+   "a": 256.64000000000004,
+   "b": 263.6
+  },
+  {
+   "id": "m_college",
+   "type": "slide",
+   "section": "s2",
+   "a": 263.6,
+   "b": 273.6
+  },
+  {
+   "id": "c36",
+   "type": "speech",
+   "section": "s2",
+   "a": 273.6,
+   "b": 284.56
+  },
+  {
+   "id": "c37",
+   "type": "speech",
+   "section": "s2",
+   "a": 284.56,
+   "b": 303.36
+  },
+  {
+   "id": "c38",
+   "type": "speech",
+   "section": "s2",
+   "a": 303.36,
+   "b": 311.56
+  },
+  {
+   "id": "c39",
+   "type": "speech",
+   "section": "s2",
+   "a": 311.56,
+   "b": 324.28000000000003
+  },
+  {
+   "id": "c40",
+   "type": "speech",
+   "section": "s2",
+   "a": 324.28000000000003,
+   "b": 334.40000000000003
+  },
+  {
+   "id": "c41",
+   "type": "speech",
+   "section": "s2",
+   "a": 334.40000000000003,
+   "b": 341.76000000000005
+  },
+  {
+   "id": "c42",
+   "type": "speech",
+   "section": "s2",
+   "a": 341.76000000000005,
+   "b": 353.08000000000004
+  },
+  {
+   "id": "c43",
+   "type": "speech",
+   "section": "s2",
+   "a": 353.08000000000004,
+   "b": 358.00000000000006
+  },
+  {
+   "id": "c44",
+   "type": "speech",
+   "section": "s2",
+   "a": 358.00000000000006,
+   "b": 365.32000000000005
+  },
+  {
+   "id": "c45",
+   "type": "speech",
+   "section": "s2",
+   "a": 365.32000000000005,
+   "b": 371.72
+  },
+  {
+   "id": "c46",
+   "type": "visual",
+   "section": "s2",
+   "a": 371.72,
+   "b": 375.72
+  },
+  {
+   "id": "c47",
+   "type": "visual",
+   "section": "s2",
+   "a": 375.72,
+   "b": 379.24
+  },
+  {
+   "id": "c48",
+   "type": "speech",
+   "section": "s2",
+   "a": 379.24,
+   "b": 385.04
+  },
+  {
+   "id": "c49",
+   "type": "visual",
+   "section": "s2",
+   "a": 385.04,
+   "b": 388.56
+  },
+  {
+   "id": "s3",
+   "type": "slide",
+   "section": "closing",
+   "a": 388.56,
+   "b": 393.56
+  },
+  {
+   "id": "c51",
+   "type": "speech",
+   "section": "closing",
+   "a": 393.56,
+   "b": 405.8
+  },
+  {
+   "id": "c52",
+   "type": "speech",
+   "section": "closing",
+   "a": 405.8,
+   "b": 415.92
+  },
+  {
+   "id": "c53",
+   "type": "speech",
+   "section": "closing",
+   "a": 415.92,
+   "b": 424.16
+  },
+  {
+   "id": "c54",
+   "type": "speech",
+   "section": "closing",
+   "a": 424.16,
+   "b": 431.76000000000005
+  },
+  {
+   "id": "c55",
+   "type": "speech",
+   "section": "closing",
+   "a": 431.76000000000005,
+   "b": 442.84000000000003
+  },
+  {
+   "id": "c56",
+   "type": "speech",
+   "section": "closing",
+   "a": 442.84000000000003,
+   "b": 453.04
+  },
+  {
+   "id": "c57",
+   "type": "speech",
+   "section": "closing",
+   "a": 453.04,
+   "b": 459.8
+  },
+  {
+   "id": "c58",
+   "type": "speech",
+   "section": "closing",
+   "a": 459.8,
+   "b": 465.8
+  },
+  {
+   "id": "c59",
+   "type": "speech",
+   "section": "closing",
+   "a": 465.8,
+   "b": 480.12
+  },
+  {
+   "id": "c60",
+   "type": "speech",
+   "section": "closing",
+   "a": 480.12,
+   "b": 486.04
+  },
+  {
+   "id": "m_family",
+   "type": "slide",
+   "section": "closing",
+   "a": 486.04,
+   "b": 496.04
+  },
+  {
+   "id": "c62",
+   "type": "speech",
+   "section": "closing",
+   "a": 496.04,
+   "b": 506.76000000000005
+  },
+  {
+   "id": "c63",
+   "type": "speech",
+   "section": "closing",
+   "a": 506.76000000000005,
+   "b": 514.36
+  },
+  {
+   "id": "c64",
+   "type": "speech",
+   "section": "closing",
+   "a": 514.36,
+   "b": 518.44
+  },
+  {
+   "id": "end",
+   "type": "slide",
+   "section": "closing",
+   "a": 518.44,
+   "b": 521.96
+  },
+  {
+   "id": "sting_outro",
+   "type": "sting",
+   "section": "closing",
+   "a": 521.96,
+   "b": 531.96
+  }
+ ],
+ "music": [
+  {
+   "file": "Spring_In_My_Step_128k.mp3",
+   "title": "Spring In My Step",
+   "start": 7.0,
+   "end": 68.98,
+   "gainDb": -6.8
+  },
+  {
+   "file": "Silver_Lakes_128k.mp3",
+   "title": "Silver Lakes",
+   "from": "s1",
+   "start": 66.48,
+   "end": 152.66,
+   "gainDb": -2.4
+  },
+  {
+   "file": "Water_Lily_128k.mp3",
+   "title": "Water Lily",
+   "from": "s2",
+   "start": 150.16,
+   "end": 391.06,
+   "gainDb": -4.5
+  },
+  {
+   "file": "Golden_Days_128k.mp3",
+   "title": "Golden Days",
+   "from": "s3",
+   "start": 388.56,
+   "end": 531.96,
+   "gainDb": -3.8
+  }
+ ],
+ "masterGainDb": 0.0,
+ "start": 7.0,
+ "end": 521.96
+}

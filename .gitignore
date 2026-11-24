@@ -1,0 +1,52 @@
+# ---- Video ---------------------------------------------------------------------
+*.mp4
+*.m4v
+*.mov
+*.mkv
+*.webm
+*.avi
+*.mts
+*.m2ts
+*.mpg
+*.mpeg
+*.wmv
+*.flv
+*.3gp
+*.mxf
+# Not *.ts: in this folder .ts files are Remotion TypeScript source, not video.
+
+# ---- Audio ---------------------------------------------------------------------
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.oga
+*.opus
+*.wma
+*.aif
+*.aiff
+*.caf
+
+# ---- Images: ignore all but the Canva slide exports ----------------------------
+# src/photos comes back with download.py; qc/, peek/, out/qc and scratch/ are
+# check frames the skill renders again. canva/ and review/ hold the approved
+# slide exports, whose Canva download links expire, so keep those.
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.heic
+*.heif
+!/*/canva/**
+!/*/review/**
+
+# ---- Remotion dependencies -----------------------------------------------------
+# Some reels have a real node_modules folder (up to 3 GB each); others have a
+# symlink into the tribute repo. Neither belongs in git.
+node_modules

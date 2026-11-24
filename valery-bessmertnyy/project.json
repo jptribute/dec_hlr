@@ -1,0 +1,429 @@
+{
+ "targetSec": 275,
+ "toleranceSec": 25,
+ "names": {
+  "v01": "Adriana y Yolanda",
+  "v02": "Christian Longue",
+  "v03": "Chawy",
+  "v04": "Samantha Francisco",
+  "v05": "Friends (unnamed)",
+  "v06": "David Lyons",
+  "v07": "Saloni",
+  "v08": "Mark Mansbridge",
+  "v10": "Koala (unnamed)",
+  "v11": "Sushant Bandarpalle",
+  "v12": "Connie Ip",
+  "v13": "Mason",
+  "v14": "Faustin",
+  "v15": "Terrence Green",
+  "v16": "Jose Tito",
+  "v17": "Elena Korsakova",
+  "v18": "Stephanie Liu",
+  "v19": "Gerardo Santana",
+  "v20": "Marie Cazeau",
+  "v21": "Haley Moore",
+  "v22": "Katie Allaway",
+  "v23": "Steve",
+  "v24": "Katherine Satsatin",
+  "v25": "Friend (unnamed)",
+  "v26": "Gayle Kipnis",
+  "v27": "John Redinski"
+ },
+ "noLabel": [
+  "v05",
+  "v10",
+  "v25",
+  "v27"
+ ],
+ "sections": {
+  "intro": "Hello, Val",
+  "s1": "Part I: Who you are to us",
+  "s2": "Part II: Dance floors and adventures",
+  "closing": "Part III: Here's to forty"
+ },
+ "edl": [
+  [
+   "sting",
+   "intro"
+  ],
+  [
+   "slide",
+   "title",
+   5.0
+  ],
+  [
+   "section",
+   "intro"
+  ],
+  [
+   "clip",
+   "v01",
+   0.56,
+   2.26
+  ],
+  [
+   "clip",
+   "v05",
+   0.24,
+   7.06
+  ],
+  [
+   "clip",
+   "v04",
+   0.96,
+   3.86
+  ],
+  [
+   "clip",
+   "v13",
+   0.4,
+   4.5
+  ],
+  [
+   "clip",
+   "v16",
+   0.88,
+   4.42
+  ],
+  [
+   "clip",
+   "v22",
+   0.24,
+   5.7
+  ],
+  [
+   "clip",
+   "v15",
+   0.88,
+   3.94
+  ],
+  [
+   "clip",
+   "v12",
+   1.76,
+   5.78
+  ],
+  [
+   "section",
+   "s1"
+  ],
+  [
+   "slide",
+   "s1",
+   4.0
+  ],
+  [
+   "clip",
+   "v08",
+   28.26,
+   38.82
+  ],
+  [
+   "clip",
+   "v21",
+   15.63,
+   21.82
+  ],
+  [
+   "clip",
+   "v02",
+   16.3,
+   26.71
+  ],
+  [
+   "clip",
+   "v17",
+   18.07,
+   26.8
+  ],
+  [
+   "clip",
+   "v25",
+   19.79,
+   23.64
+  ],
+  [
+   "clip",
+   "v03",
+   8.0,
+   14.66
+  ],
+  [
+   "clip",
+   "v19",
+   22.61,
+   32.69
+  ],
+  [
+   "section",
+   "s2"
+  ],
+  [
+   "slide",
+   "s2",
+   4.0
+  ],
+  [
+   "clip",
+   "v02",
+   3.28,
+   15.46
+  ],
+  [
+   "clip",
+   "v26",
+   17.2,
+   24.5
+  ],
+  [
+   "clip",
+   "v25",
+   4.64,
+   12.24
+  ],
+  [
+   "clip",
+   "v11",
+   7.2,
+   13.19
+  ],
+  [
+   "clip",
+   "v18",
+   2.32,
+   7.94
+  ],
+  [
+   "clip",
+   "v18",
+   12.88,
+   14.56
+  ],
+  [
+   "clip",
+   "v06",
+   2.72,
+   7.84
+  ],
+  [
+   "clip",
+   "v06",
+   34.0,
+   37.84
+  ],
+  [
+   "clip",
+   "v07",
+   42.57,
+   45.55
+  ],
+  [
+   "slide",
+   "montage",
+   12.0
+  ],
+  [
+   "section",
+   "closing"
+  ],
+  [
+   "slide",
+   "s3",
+   4.0
+  ],
+  [
+   "clip",
+   "v14",
+   0.24,
+   6.66
+  ],
+  [
+   "clip",
+   "v12",
+   12.4,
+   19.8
+  ],
+  [
+   "clip",
+   "v23",
+   18.41,
+   26.5
+  ],
+  [
+   "clip",
+   "v24",
+   9.12,
+   15.72
+  ],
+  [
+   "clip",
+   "v10",
+   6.96,
+   14.1
+  ],
+  [
+   "clip",
+   "v17",
+   31.94,
+   37.72
+  ],
+  [
+   "clip",
+   "v20",
+   11.04,
+   22.39
+  ],
+  [
+   "clip",
+   "v08",
+   94.56,
+   100.28
+  ],
+  [
+   "clip",
+   "v08",
+   125.25,
+   138.94
+  ],
+  [
+   "clip",
+   "v08",
+   165.32,
+   168.38
+  ],
+  [
+   "visual",
+   "v27",
+   3.0,
+   7.4
+  ],
+  [
+   "slide",
+   "end",
+   3.5
+  ],
+  [
+   "sting",
+   "outro"
+  ]
+ ],
+ "subtitles": {
+  "v01": [
+   [
+    0.4,
+    2.4,
+    "Happy birthday, Val!"
+   ]
+  ],
+  "v17": [
+   [
+    18.0,
+    23.1,
+    "I'm so glad my son gave us the chance to meet."
+   ],
+   [
+    23.1,
+    26.9,
+    "You are a sincere, good and reliable friend."
+   ],
+   [
+    31.8,
+    33.4,
+    "May your dreams come true,"
+   ],
+   [
+    34.4,
+    37.8,
+    "your life be bright, and your champagne always cold."
+   ]
+  ]
+ },
+ "musicOff": [
+  "v10"
+ ],
+ "slides": {
+  "title": {
+   "kind": "title",
+   "kicker": "Celebrating",
+   "name_lines": [
+    "Val"
+   ],
+   "subline": "Happy 40th birthday",
+   "photo": "p23.jpg",
+   "photoPos": "14% 30%"
+  },
+  "s1": {
+   "kind": "section",
+   "kicker": "Part one",
+   "title": "Who you are|to us",
+   "numeral": ""
+  },
+  "s2": {
+   "kind": "section",
+   "kicker": "Part two",
+   "title": "Dance floors|and adventures",
+   "numeral": ""
+  },
+  "montage": {
+   "kind": "montage",
+   "photos": [
+    "p26.jpg",
+    "p41.jpg",
+    "p31.jpg",
+    "p43.jpg"
+   ]
+  },
+  "s3": {
+   "kind": "section",
+   "kicker": "Part three",
+   "title": "Here's to|forty",
+   "numeral": ""
+  },
+  "end": {
+   "kind": "end",
+   "line1": "Happy 40th, Val",
+   "line2": "With love from all of us"
+  }
+ },
+ "music": [
+  {
+   "file": "205_full_clap-tap_0102.mp3",
+   "title": "Clap Tap"
+  },
+  {
+   "file": "Open_Highway_128k.mp3",
+   "title": "Open Highway",
+   "from": "s2"
+  },
+  {
+   "file": "Golden_Days_128k.mp3",
+   "title": "Golden Days",
+   "from": "montage"
+  }
+ ],
+ "design": {
+  "mode": "dark",
+  "direction": "Champagne fireworks (Canva A, DAHa5scPye8): near-black plum field, animated gold firework bursts in the upper corners and champagne bubbles rising at the edges, a huge thin gold-outline '40' behind the type; Montserrat ExtraBold champagne-cream name and caps titles, gold spaced-caps kickers with a glowing gold rule; Val in a circle with a gold ring that draws on",
+  "palette": {
+   "bg": "#241226",
+   "bgDeep": "#0d060e",
+   "text": "#f7e9c9",
+   "accent": "#c9963f",
+   "highlight": "#f0c45c",
+   "muted": "#d8c29a"
+  },
+  "fonts": {
+   "display": "Montserrat",
+   "body": "Montserrat"
+  }
+ },
+ "gainTrim": {
+  "v12": 5,
+  "v08": 3
+ },
+ "unused": {
+  "v09": "Duplicate upload of Mark Mansbridge's video (v08)",
+  "v28": "Saloni's test clip ('This is a test two')",
+  "v29": "Saloni's test clip (blank wall, 3 s)"
+ }
+}

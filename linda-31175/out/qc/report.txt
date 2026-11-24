@@ -1,0 +1,13 @@
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 6:59.52 (target 6:30.00 to 7:30.00)
+PASS  everyone appears: 17 of 17
+NOTE  not used: v01 (8192452) Silent animated 'Hey Linda!' card with no submitter name or audio
+NOTE  not used: v10 (8188130) Duplicate upload of v09 (Cliff)
+NOTE  not used: v19 (8187608) Duplicate upload of v18 (Annie)
+NOTE  not used: v25 (8186215) Duplicate upload of v20
+NOTE  not used: v33 (8179912) Longer duplicate take of v32
+PASS  no black frames over 0.6 s
+PASS  no unexpected silences over 0.7 s
+PASS  loudness -16.3 LUFS integrated (target -16)
+PASS  true peak -0.7 dBFS (at most -0.3, so the AAC encode doesn't clip)
+PASS  every speaker audible: clip medians -19.5 to -16.2 LUFS

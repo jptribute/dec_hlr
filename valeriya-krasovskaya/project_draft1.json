@@ -1,0 +1,963 @@
+{
+ "targetSec": 450,
+ "toleranceSec": 30,
+ "names": {
+  "v01": "Liora Eidels",
+  "v02": "Anna",
+  "v03": "Misha",
+  "v05": "Inga Eiriksdottir",
+  "v06": "Alejandro",
+  "v07": "Vitalii",
+  "v15": "Marylou",
+  "v16": "Juanito",
+  "v18": "Jacqueline Tse",
+  "v19": "Margarita E",
+  "v20": "Eric Inge",
+  "v21": "Rodo",
+  "v23": "Marat",
+  "v24": "Madina",
+  "v25": "Madina",
+  "v26": "Madina",
+  "v27": "Madina",
+  "v28": "Olya",
+  "v29": "Kati",
+  "v30": "Yulia Clark",
+  "v31": "Shakir Dzheyranov",
+  "v32": "Jorge Andrade",
+  "v33": "Claudio Marquez",
+  "v34": "Claudio Marquez",
+  "v35": "Cielo Andrade",
+  "v37": "Valeriya's niece",
+  "v38": "Gogui",
+  "v39": "Tia Paulinha & Tio Diogo",
+  "v40": "Eleanora & Vladimir",
+  "v41": "Marta & Gogas",
+  "v42": "Olga Goncharova"
+ },
+ "noLabel": [
+  "v04",
+  "v08",
+  "v12",
+  "v17",
+  "v36"
+ ],
+ "sections": {
+  "open": "Overture",
+  "intro": "Happy 40th",
+  "norilsk": "Norilsk",
+  "moscow": "Moscow",
+  "paris": "Paris",
+  "hongkong": "Hong Kong",
+  "newyork": "New York",
+  "travels": "Puerto Escondido & beyond",
+  "liora": "Liora",
+  "finale": "Valeriya"
+ },
+ "edl": [
+  [
+   "sting",
+   "intro"
+  ],
+  [
+   "section",
+   "open"
+  ],
+  [
+   "manual",
+   "v37",
+   0.0,
+   5.5
+  ],
+  [
+   "manual",
+   "v37",
+   13.3,
+   20.0
+  ],
+  [
+   "slide",
+   "title",
+   5.0
+  ],
+  [
+   "section",
+   "intro"
+  ],
+  [
+   "clip",
+   "v01",
+   1.92,
+   5.54
+  ],
+  [
+   "clip",
+   "v02",
+   1.68,
+   6.66
+  ],
+  [
+   "clip",
+   "v07",
+   1.84,
+   6.98
+  ],
+  [
+   "clip",
+   "v41",
+   0.16,
+   1.62
+  ],
+  [
+   "clip",
+   "v38",
+   2.56,
+   4.34
+  ],
+  [
+   "clip",
+   "v35",
+   0.96,
+   3.06
+  ],
+  [
+   "clip",
+   "v06",
+   3.36,
+   7.22
+  ],
+  [
+   "clip",
+   "v42",
+   7.36,
+   12.5
+  ],
+  [
+   "clip",
+   "v39",
+   6.48,
+   8.9
+  ],
+  [
+   "clip",
+   "v03",
+   0.48,
+   8.1
+  ],
+  [
+   "section",
+   "norilsk"
+  ],
+  [
+   "slide",
+   "s1",
+   3.2
+  ],
+  [
+   "slide",
+   "m_norilsk",
+   9.0
+  ],
+  [
+   "clip",
+   "v40",
+   38.91,
+   58.12
+  ],
+  [
+   "clip",
+   "v40",
+   71.59,
+   82.84
+  ],
+  [
+   "clip",
+   "v36",
+   27.35,
+   36.33
+  ],
+  [
+   "section",
+   "moscow"
+  ],
+  [
+   "slide",
+   "s2",
+   3.2
+  ],
+  [
+   "slide",
+   "m_moscow",
+   8.0
+  ],
+  [
+   "clip",
+   "v26",
+   23.3,
+   34.24
+  ],
+  [
+   "clip",
+   "v25",
+   4.08,
+   7.06
+  ],
+  [
+   "clip",
+   "v04",
+   5.76,
+   18.5
+  ],
+  [
+   "clip",
+   "v29",
+   6.0,
+   17.41
+  ],
+  [
+   "section",
+   "paris"
+  ],
+  [
+   "slide",
+   "s3",
+   3.2
+  ],
+  [
+   "manual",
+   "v30",
+   8.0,
+   14.0
+  ],
+  [
+   "slide",
+   "m_paris",
+   8.0
+  ],
+  [
+   "clip",
+   "v17",
+   46.41,
+   57.15
+  ],
+  [
+   "section",
+   "hongkong"
+  ],
+  [
+   "slide",
+   "s4",
+   3.2
+  ],
+  [
+   "slide",
+   "m_hk",
+   5.5
+  ],
+  [
+   "clip",
+   "v16",
+   5.68,
+   12.74
+  ],
+  [
+   "clip",
+   "v31",
+   9.28,
+   19.52
+  ],
+  [
+   "section",
+   "newyork"
+  ],
+  [
+   "slide",
+   "s5",
+   3.2
+  ],
+  [
+   "clip",
+   "v08",
+   12.48,
+   27.0
+  ],
+  [
+   "slide",
+   "m_ny",
+   8.0
+  ],
+  [
+   "clip",
+   "v15",
+   1.84,
+   6.42
+  ],
+  [
+   "clip",
+   "v15",
+   24.32,
+   33.36
+  ],
+  [
+   "section",
+   "travels"
+  ],
+  [
+   "slide",
+   "s6",
+   3.2
+  ],
+  [
+   "slide",
+   "m_travel",
+   8.0
+  ],
+  [
+   "clip",
+   "v21",
+   17.84,
+   26.34
+  ],
+  [
+   "slide",
+   "m_injury",
+   5.5
+  ],
+  [
+   "clip",
+   "v21",
+   34.22,
+   46.05
+  ],
+  [
+   "clip",
+   "v34",
+   28.08,
+   37.86
+  ],
+  [
+   "clip",
+   "v07",
+   10.48,
+   15.21
+  ],
+  [
+   "slide",
+   "m_andrade",
+   5.5
+  ],
+  [
+   "clip",
+   "v32",
+   57.49,
+   72.65
+  ],
+  [
+   "section",
+   "liora"
+  ],
+  [
+   "slide",
+   "s7",
+   3.2
+  ],
+  [
+   "slide",
+   "m_liora",
+   8.0
+  ],
+  [
+   "clip",
+   "v40",
+   84.27,
+   94.05
+  ],
+  [
+   "clip",
+   "v20",
+   25.05,
+   30.99
+  ],
+  [
+   "visual",
+   "v12",
+   14.0,
+   19.0
+  ],
+  [
+   "clip",
+   "v19",
+   37.14,
+   43.08
+  ],
+  [
+   "section",
+   "finale"
+  ],
+  [
+   "slide",
+   "s8",
+   3.2
+  ],
+  [
+   "clip",
+   "v31",
+   35.15,
+   46.44
+  ],
+  [
+   "clip",
+   "v05",
+   18.69,
+   27.91
+  ],
+  [
+   "clip",
+   "v40",
+   187.78,
+   208.39
+  ],
+  [
+   "clip",
+   "v28",
+   21.75,
+   27.52
+  ],
+  [
+   "slide",
+   "m_valeriya",
+   9.0
+  ],
+  [
+   "clip",
+   "v18",
+   1.2,
+   5.38
+  ],
+  [
+   "clip",
+   "v41",
+   37.5,
+   42.88
+  ],
+  [
+   "manual",
+   "v23",
+   0.0,
+   13.31
+  ],
+  [
+   "slide",
+   "end",
+   4.0
+  ],
+  [
+   "sting",
+   "outro"
+  ]
+ ],
+ "slides": {
+  "title": {
+   "kind": "title",
+   "kicker": "Forty years of",
+   "name_lines": [
+    "Valeriya"
+   ],
+   "subline": "A journey from Norilsk to everywhere"
+  },
+  "s1": {
+   "kind": "section",
+   "kicker": "Chapter one",
+   "title": "Norilsk",
+   "stamp": "stamp_norilsk.png"
+  },
+  "s2": {
+   "kind": "section",
+   "kicker": "Chapter two",
+   "title": "Moscow",
+   "stamp": "stamp_moscow.png"
+  },
+  "s3": {
+   "kind": "section",
+   "kicker": "Chapter three",
+   "title": "Paris",
+   "stamp": "stamp_paris.png"
+  },
+  "s4": {
+   "kind": "section",
+   "kicker": "Chapter four",
+   "title": "Hong Kong",
+   "stamp": "stamp_hongkong.png"
+  },
+  "s5": {
+   "kind": "section",
+   "kicker": "Chapter five",
+   "title": "New York",
+   "stamp": "stamp_newyork.png"
+  },
+  "s6": {
+   "kind": "section",
+   "kicker": "Chapter six",
+   "title": "Puerto Escondido & beyond",
+   "stamp": "stamp_puerto.png"
+  },
+  "s7": {
+   "kind": "section",
+   "kicker": "Chapter seven",
+   "title": "Liora",
+   "drawn": {
+    "shape": "rect",
+    "top": "WELCOME",
+    "main": "LIORA",
+    "bottom": "★ 2026 ★",
+    "color": "#b8573b"
+   }
+  },
+  "s8": {
+   "kind": "section",
+   "kicker": "And above all",
+   "title": "Valeriya",
+   "drawn": {
+    "shape": "circle",
+    "top": "VALERIYA",
+    "main": "40",
+    "bottom": "AND COUNTING",
+    "color": "#4d6b6a"
+   }
+  },
+  "m_norilsk": {
+   "kind": "montage",
+   "photos": [
+    "p158.jpg",
+    "p162.jpg",
+    "p161.jpg",
+    "p170.jpg",
+    "p169.jpg",
+    "p175.jpg",
+    "p171.jpg"
+   ]
+  },
+  "m_moscow": {
+   "kind": "montage",
+   "photos": [
+    "p141.jpg",
+    "p173.jpg",
+    "p164.jpg",
+    "p180.jpg"
+   ]
+  },
+  "m_paris": {
+   "kind": "montage",
+   "photos": [
+    "p130.jpg",
+    "p128.jpg",
+    "p137.jpg",
+    "p140.jpg"
+   ]
+  },
+  "m_hk": {
+   "kind": "montage",
+   "photos": [
+    "p11.jpg",
+    "p15.jpg",
+    "p13.jpg"
+   ]
+  },
+  "m_ny": {
+   "kind": "montage",
+   "photos": [
+    "p21.jpg",
+    "p28.jpg",
+    "p12.jpg",
+    "p09.jpg",
+    "p42.jpg"
+   ]
+  },
+  "m_travel": {
+   "kind": "montage",
+   "photos": [
+    "p17.jpg",
+    "p19.jpg",
+    "p16.jpg",
+    "p184.jpg"
+   ]
+  },
+  "m_injury": {
+   "kind": "montage",
+   "photos": [
+    "p50.jpg",
+    "p54.jpg",
+    "p60.jpg"
+   ]
+  },
+  "m_andrade": {
+   "kind": "montage",
+   "photos": [
+    "p101.jpg",
+    "p105.jpg",
+    "p106.jpg"
+   ]
+  },
+  "m_liora": {
+   "kind": "montage",
+   "photos": [
+    "p83.jpg",
+    "p38.jpg",
+    "p85.jpg",
+    "p43.jpg",
+    "p36.jpg"
+   ]
+  },
+  "m_valeriya": {
+   "kind": "montage",
+   "photos": [
+    "p14.jpg",
+    "p87.jpg",
+    "p78.jpg",
+    "p72.jpg",
+    "p144.jpg"
+   ]
+  },
+  "end": {
+   "kind": "end",
+   "line1": "Happy 40th, Valeriya",
+   "line2": "The best is yet to come"
+  }
+ },
+ "music": [
+  {
+   "file": "niece_piano.mp3",
+   "title": "Niece's piano (from v37)",
+   "from": "title"
+  },
+  {
+   "file": "Spring_In_My_Step_128k.mp3",
+   "title": "Spring In My Step",
+   "from": "c06"
+  },
+  {
+   "file": "As_We_Go_128k.mp3",
+   "title": "As We Go",
+   "from": "s1"
+  },
+  {
+   "file": "The_Bluest_Star_128k.mp3",
+   "title": "The Bluest Star",
+   "from": "s3"
+  },
+  {
+   "file": "Silver_Lakes_128k.mp3",
+   "title": "Silver Lakes",
+   "from": "s4"
+  },
+  {
+   "file": "Water_Lily_128k.mp3",
+   "title": "Water Lily",
+   "from": "s6"
+  },
+  {
+   "file": "Golden_Days_128k.mp3",
+   "title": "Golden Days",
+   "from": "s7"
+  },
+  {
+   "file": "Open_Highway_128k.mp3",
+   "title": "Open Highway",
+   "from": "s8"
+  }
+ ],
+ "musicOff": [
+  "v37"
+ ],
+ "subtitles": {
+  "v02": [
+   [
+    1.68,
+    6.02,
+    "Lerunka, happy birthday from our whole family!"
+   ],
+   [
+    6.16,
+    6.66,
+    "Hooray!"
+   ]
+  ],
+  "v07": [
+   [
+    1.84,
+    4.66,
+    "Valeria, my precious, my delicious, my queen."
+   ],
+   [
+    5.12,
+    6.98,
+    "Happy birthday, my love."
+   ],
+   [
+    10.48,
+    15.21,
+    "Because, Puerto Rico, watch out: the queen is here."
+   ]
+  ],
+  "v38": [
+   [
+    2.56,
+    4.34,
+    "Hi, my friend. Hi, Vale."
+   ]
+  ],
+  "v35": [
+   [
+    0.96,
+    3.06,
+    "Happy birthday, many blessings."
+   ]
+  ],
+  "v42": [
+   [
+    7.36,
+    12.5,
+    "Happy trip around the sun!"
+   ]
+  ],
+  "v03": [
+   [
+    0.48,
+    2.02,
+    "Hi, Lera!"
+   ],
+   [
+    3.04,
+    4.02,
+    "Happy birthday!"
+   ],
+   [
+    5.52,
+    6.5,
+    "I'm the boss!"
+   ],
+   [
+    7.6,
+    8.1,
+    "Whippersnapper!"
+   ]
+  ],
+  "v40": [
+   [
+    38.91,
+    45.01,
+    "I still can't believe it. Since that terrible,"
+   ],
+   [
+    45.01,
+    49.55,
+    "freezing Norilsk morning, minus 43,"
+   ],
+   [
+    49.55,
+    56.2,
+    "when I jumped up barefoot and, I think, ran ahead of the doctors."
+   ],
+   [
+    56.34,
+    58.12,
+    "My swift one."
+   ],
+   [
+    71.59,
+    80.05,
+    "I remember this little girl: cheeks like this, round black eyes, looking at me so questioningly."
+   ],
+   [
+    80.27,
+    82.84,
+    "“Who are you, and what do you want?”"
+   ],
+   [
+    84.27,
+    90.53,
+    "And now you have your own chubby-cheeked girl,"
+   ],
+   [
+    90.53,
+    94.05,
+    "with round eyes too, probably looking at you just as questioningly."
+   ],
+   [
+    187.78,
+    192.93,
+    "And I wish you could wake up tomorrow and say to yourself:"
+   ],
+   [
+    192.93,
+    198.69,
+    "“Hell yes! I'm living exactly the life I always dreamed of.”"
+   ],
+   [
+    199.15,
+    202.53,
+    "Remember what you dreamed about, sitting on the potty?"
+   ],
+   [
+    204.93,
+    208.39,
+    "♪ American boy, American boy, take me away with you! ♪"
+   ]
+  ],
+  "v36": [
+   [
+    27.35,
+    30.47,
+    "I remember how creative you were,"
+   ],
+   [
+    30.47,
+    36.33,
+    "but only Lera would shave her eyebrows before a music-school recital. And it was great."
+   ]
+  ],
+  "v26": [
+   [
+    23.3,
+    29.96,
+    "I remember watching from these windows, waiting for you, so I could bring you sandwiches"
+   ],
+   [
+    31.1,
+    34.24,
+    "and tea. Back then you drank black tea with milk, for some reason."
+   ]
+  ],
+  "v25": [
+   [
+    4.08,
+    7.06,
+    "Khamovniki and Frunzenskaya say hello!"
+   ]
+  ],
+  "v04": [
+   [
+    5.76,
+    11.38,
+    "For me you'll always be 20, just with good experience."
+   ],
+   [
+    12.96,
+    18.5,
+    "May your years be counted only in cakes eaten and silly selfies."
+   ]
+  ],
+  "v29": [
+   [
+    6.0,
+    12.8,
+    "Honestly, I never thought we'd be celebrating a number like this,"
+   ],
+   [
+    12.8,
+    17.41,
+    "because I still haven't gotten over my 30th… or my 35th."
+   ]
+  ],
+  "v17": [
+   [
+    46.41,
+    52.24,
+    "I'd love our love affair with Paris to never end. Someday we'll go there with the kids,"
+   ],
+   [
+    52.24,
+    57.15,
+    "sit on a veranda, drink champagne and chase it with fries."
+   ]
+  ],
+  "v16": [
+   [
+    5.68,
+    8.84,
+    "Sending you a big hug from the city that misses you."
+   ],
+   [
+    8.84,
+    12.74,
+    "Hong Kong. I miss you too, and I can't wait to meet your daughter."
+   ]
+  ],
+  "v08": [
+   [
+    10.4,
+    16.11,
+    "…to wish you a happy birthday. But I'd also like to ask for the number"
+   ],
+   [
+    17.12,
+    19.86,
+    "of a really handsome guy from Switzerland."
+   ],
+   [
+    21.61,
+    26.98,
+    "Very sweet, doesn't understand much, but he'd be perfect for me."
+   ]
+  ],
+  "v28": [
+   [
+    21.75,
+    24.64,
+    "From here it only gets cooler and cooler,"
+   ],
+   [
+    25.5,
+    27.52,
+    "so this new decade is going to be amazing."
+   ]
+  ],
+  "v23": [
+   [
+    0.0,
+    5.6,
+    "♪ Happy birthday to you, happy birthday to you ♪"
+   ],
+   [
+    5.6,
+    11.55,
+    "♪ Happy birthday, dear Valeria ♪"
+   ],
+   [
+    11.55,
+    13.31,
+    "♪ Happy birthday to you! ♪"
+   ]
+  ]
+ },
+ "design": {
+  "mode": "light",
+  "direction": "Travel journal (Canva A, DAHbm5Scytg): warm cream paper, ink passport stamps (stamp red, slate teal) that land one by one per city; deep navy Playfair Display name, Poppins spaced caps; each chapter card stamps its city",
+  "palette": {
+   "bg": "#f1e2c3",
+   "bgDeep": "#e4cfa6",
+   "text": "#13213d",
+   "accent": "#b8573b",
+   "highlight": "#4d6b6a",
+   "muted": "#5d5243"
+  },
+  "fonts": {
+   "display": "Playfair Display",
+   "body": "Poppins"
+  }
+ },
+ "unused": {
+  "v09": "Silent archive clip of Valeriya walking through a house; no message",
+  "v10": "Dark night party footage; no message",
+  "v11": "Almost black night footage from a car",
+  "v13": "Duplicate of v08",
+  "v14": "Shorter version of the v08 archive clip",
+  "v22": "Unnamed generic Portuguese video essay (4000 weeks); not a personal message",
+  "v24": "Madina's same Frunzenskaya memory; v26 and v25 used instead",
+  "v27": "Madina's child asking her age; Madina already appears twice",
+  "v33": "Silent skateboarding clip; dropped for length (Claudio appears in v34)"
+ },
+ "gainTrim": {
+  "v37": 6.0,
+  "v38": 4.5
+ }
+}

@@ -1,0 +1,359 @@
+[
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/00_sting_intro.mkv",
+  "type": "sting",
+  "id": "sting_intro",
+  "section": "open",
+  "dur": 7.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/01_title.mkv",
+  "type": "slide",
+  "id": "title",
+  "section": "open",
+  "dur": 5.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/02_c02.mkv",
+  "type": "speech",
+  "id": "c02",
+  "section": "intro",
+  "dur": 1.6
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/03_c03.mkv",
+  "type": "speech",
+  "id": "c03",
+  "section": "intro",
+  "dur": 4.56
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/04_c04.mkv",
+  "type": "speech",
+  "id": "c04",
+  "section": "intro",
+  "dur": 4.32
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/05_c05.mkv",
+  "type": "speech",
+  "id": "c05",
+  "section": "intro",
+  "dur": 5.44
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/06_c06.mkv",
+  "type": "speech",
+  "id": "c06",
+  "section": "intro",
+  "dur": 3.4
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/07_c07.mkv",
+  "type": "speech",
+  "id": "c07",
+  "section": "intro",
+  "dur": 2.28
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/08_c08.mkv",
+  "type": "speech",
+  "id": "c08",
+  "section": "intro",
+  "dur": 2.56
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/09_c09.mkv",
+  "type": "speech",
+  "id": "c09",
+  "section": "intro",
+  "dur": 1.84
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/10_c10.mkv",
+  "type": "speech",
+  "id": "c10",
+  "section": "intro",
+  "dur": 4.8
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/11_s1.mkv",
+  "type": "slide",
+  "id": "s1",
+  "section": "s1",
+  "dur": 4.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/12_c12.mkv",
+  "type": "speech",
+  "id": "c12",
+  "section": "s1",
+  "dur": 21.8
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/13_c13.mkv",
+  "type": "speech",
+  "id": "c13",
+  "section": "s1",
+  "dur": 15.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/14_c14.mkv",
+  "type": "speech",
+  "id": "c14",
+  "section": "s1",
+  "dur": 3.84
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/15_c15.mkv",
+  "type": "speech",
+  "id": "c15",
+  "section": "s1",
+  "dur": 10.56
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/16_c16.mkv",
+  "type": "speech",
+  "id": "c16",
+  "section": "s1",
+  "dur": 4.12
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/17_c17.mkv",
+  "type": "speech",
+  "id": "c17",
+  "section": "s1",
+  "dur": 15.24
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/18_c18.mkv",
+  "type": "speech",
+  "id": "c18",
+  "section": "s1",
+  "dur": 9.88
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/19_c19.mkv",
+  "type": "speech",
+  "id": "c19",
+  "section": "s1",
+  "dur": 11.12
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/20_c20.mkv",
+  "type": "speech",
+  "id": "c20",
+  "section": "s1",
+  "dur": 3.88
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/21_c21.mkv",
+  "type": "speech",
+  "id": "c21",
+  "section": "s1",
+  "dur": 9.36
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/22_s2.mkv",
+  "type": "slide",
+  "id": "s2",
+  "section": "s2",
+  "dur": 4.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/23_c23.mkv",
+  "type": "speech",
+  "id": "c23",
+  "section": "s2",
+  "dur": 18.16
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/24_c24.mkv",
+  "type": "speech",
+  "id": "c24",
+  "section": "s2",
+  "dur": 14.68
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/25_c25.mkv",
+  "type": "speech",
+  "id": "c25",
+  "section": "s2",
+  "dur": 12.28
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/26_c26.mkv",
+  "type": "speech",
+  "id": "c26",
+  "section": "s2",
+  "dur": 7.44
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/27_c27.mkv",
+  "type": "speech",
+  "id": "c27",
+  "section": "s2",
+  "dur": 28.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/28_c28.mkv",
+  "type": "speech",
+  "id": "c28",
+  "section": "s2",
+  "dur": 10.32
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/29_c29.mkv",
+  "type": "speech",
+  "id": "c29",
+  "section": "s2",
+  "dur": 12.32
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/30_c30.mkv",
+  "type": "speech",
+  "id": "c30",
+  "section": "s2",
+  "dur": 10.36
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/31_montage.mkv",
+  "type": "slide",
+  "id": "montage",
+  "section": "s2",
+  "dur": 12.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/32_note1.mkv",
+  "type": "slide",
+  "id": "note1",
+  "section": "s2",
+  "dur": 7.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/33_s3.mkv",
+  "type": "slide",
+  "id": "s3",
+  "section": "closing",
+  "dur": 4.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/34_c34.mkv",
+  "type": "speech",
+  "id": "c34",
+  "section": "closing",
+  "dur": 7.88
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/35_c35.mkv",
+  "type": "speech",
+  "id": "c35",
+  "section": "closing",
+  "dur": 7.64
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/36_c36.mkv",
+  "type": "speech",
+  "id": "c36",
+  "section": "closing",
+  "dur": 2.36
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/37_c37.mkv",
+  "type": "speech",
+  "id": "c37",
+  "section": "closing",
+  "dur": 5.96
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/38_c38.mkv",
+  "type": "speech",
+  "id": "c38",
+  "section": "closing",
+  "dur": 5.44
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/39_c39.mkv",
+  "type": "speech",
+  "id": "c39",
+  "section": "closing",
+  "dur": 7.4
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/40_c40.mkv",
+  "type": "speech",
+  "id": "c40",
+  "section": "closing",
+  "dur": 6.68
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/41_c41.mkv",
+  "type": "speech",
+  "id": "c41",
+  "section": "closing",
+  "dur": 7.4
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/42_c42.mkv",
+  "type": "speech",
+  "id": "c42",
+  "section": "closing",
+  "dur": 6.48
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/43_c43.mkv",
+  "type": "speech",
+  "id": "c43",
+  "section": "closing",
+  "dur": 3.44
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/44_c44.mkv",
+  "type": "visual",
+  "id": "c44",
+  "section": "closing",
+  "dur": 2.36
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/45_c45.mkv",
+  "type": "speech",
+  "id": "c45",
+  "section": "closing",
+  "dur": 2.16
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/46_c46.mkv",
+  "type": "speech",
+  "id": "c46",
+  "section": "closing",
+  "dur": 14.56
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/47_c47.mkv",
+  "type": "speech",
+  "id": "c47",
+  "section": "closing",
+  "dur": 9.04
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/48_c48.mkv",
+  "type": "speech",
+  "id": "c48",
+  "section": "closing",
+  "dur": 8.92
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/49_end.mkv",
+  "type": "slide",
+  "id": "end",
+  "section": "closing",
+  "dur": 3.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/tom-16510/work/50_sting_outro.mkv",
+  "type": "sting",
+  "id": "sting_outro",
+  "section": "closing",
+  "dur": 10.0
+ }
+]

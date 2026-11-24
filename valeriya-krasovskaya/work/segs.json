@@ -1,0 +1,513 @@
+[
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/00_sting_intro.mkv",
+  "type": "sting",
+  "id": "sting_intro",
+  "section": "open",
+  "dur": 7.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/01_c01.mkv",
+  "type": "speech",
+  "id": "c01",
+  "section": "open",
+  "dur": 5.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/02_c02.mkv",
+  "type": "speech",
+  "id": "c02",
+  "section": "open",
+  "dur": 6.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/03_title.mkv",
+  "type": "slide",
+  "id": "title",
+  "section": "open",
+  "dur": 5.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/04_c04.mkv",
+  "type": "speech",
+  "id": "c04",
+  "section": "intro",
+  "dur": 4.16
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/05_c05.mkv",
+  "type": "speech",
+  "id": "c05",
+  "section": "intro",
+  "dur": 5.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/06_c06.mkv",
+  "type": "speech",
+  "id": "c06",
+  "section": "intro",
+  "dur": 5.36
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/07_c07.mkv",
+  "type": "speech",
+  "id": "c07",
+  "section": "intro",
+  "dur": 2.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/08_c08.mkv",
+  "type": "speech",
+  "id": "c08",
+  "section": "intro",
+  "dur": 2.04
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/09_c09.mkv",
+  "type": "speech",
+  "id": "c09",
+  "section": "intro",
+  "dur": 2.44
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/10_c10.mkv",
+  "type": "speech",
+  "id": "c10",
+  "section": "intro",
+  "dur": 4.4
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/11_c11.mkv",
+  "type": "speech",
+  "id": "c11",
+  "section": "intro",
+  "dur": 5.68
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/12_c12.mkv",
+  "type": "speech",
+  "id": "c12",
+  "section": "intro",
+  "dur": 2.96
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/13_c13.mkv",
+  "type": "speech",
+  "id": "c13",
+  "section": "intro",
+  "dur": 8.16
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/14_s1.mkv",
+  "type": "slide",
+  "id": "s1",
+  "section": "norilsk",
+  "dur": 3.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/15_m_norilsk.mkv",
+  "type": "slide",
+  "id": "m_norilsk",
+  "section": "norilsk",
+  "dur": 9.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/16_c16.mkv",
+  "type": "speech",
+  "id": "c16",
+  "section": "norilsk",
+  "dur": 19.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/17_c17.mkv",
+  "type": "speech",
+  "id": "c17",
+  "section": "norilsk",
+  "dur": 11.84
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/18_c18.mkv",
+  "type": "speech",
+  "id": "c18",
+  "section": "norilsk",
+  "dur": 9.32
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/19_s2.mkv",
+  "type": "slide",
+  "id": "s2",
+  "section": "moscow",
+  "dur": 3.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/20_m_moscow.mkv",
+  "type": "slide",
+  "id": "m_moscow",
+  "section": "moscow",
+  "dur": 8.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/21_c21.mkv",
+  "type": "speech",
+  "id": "c21",
+  "section": "moscow",
+  "dur": 11.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/22_c22.mkv",
+  "type": "speech",
+  "id": "c22",
+  "section": "moscow",
+  "dur": 3.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/23_c23.mkv",
+  "type": "speech",
+  "id": "c23",
+  "section": "moscow",
+  "dur": 13.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/24_c24.mkv",
+  "type": "speech",
+  "id": "c24",
+  "section": "moscow",
+  "dur": 11.64
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/25_s3.mkv",
+  "type": "slide",
+  "id": "s3",
+  "section": "paris",
+  "dur": 3.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/26_c26.mkv",
+  "type": "speech",
+  "id": "c26",
+  "section": "paris",
+  "dur": 13.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/27_m_paris.mkv",
+  "type": "slide",
+  "id": "m_paris",
+  "section": "paris",
+  "dur": 8.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/28_c28.mkv",
+  "type": "speech",
+  "id": "c28",
+  "section": "paris",
+  "dur": 11.08
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/29_s4.mkv",
+  "type": "slide",
+  "id": "s4",
+  "section": "hongkong",
+  "dur": 3.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/30_m_hk.mkv",
+  "type": "slide",
+  "id": "m_hk",
+  "section": "hongkong",
+  "dur": 5.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/31_c31.mkv",
+  "type": "speech",
+  "id": "c31",
+  "section": "hongkong",
+  "dur": 7.56
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/32_c32.mkv",
+  "type": "speech",
+  "id": "c32",
+  "section": "hongkong",
+  "dur": 8.8
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/33_c33.mkv",
+  "type": "speech",
+  "id": "c33",
+  "section": "hongkong",
+  "dur": 10.68
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/34_s5.mkv",
+  "type": "slide",
+  "id": "s5",
+  "section": "newyork",
+  "dur": 3.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/35_c35.mkv",
+  "type": "speech",
+  "id": "c35",
+  "section": "newyork",
+  "dur": 14.84
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/36_m_ny.mkv",
+  "type": "slide",
+  "id": "m_ny",
+  "section": "newyork",
+  "dur": 8.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/37_c37.mkv",
+  "type": "speech",
+  "id": "c37",
+  "section": "newyork",
+  "dur": 5.12
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/38_c38.mkv",
+  "type": "speech",
+  "id": "c38",
+  "section": "newyork",
+  "dur": 9.32
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/39_c39.mkv",
+  "type": "speech",
+  "id": "c39",
+  "section": "newyork",
+  "dur": 8.92
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/40_c40.mkv",
+  "type": "speech",
+  "id": "c40",
+  "section": "newyork",
+  "dur": 9.84
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/41_c41.mkv",
+  "type": "speech",
+  "id": "c41",
+  "section": "newyork",
+  "dur": 16.56
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/42_s6.mkv",
+  "type": "slide",
+  "id": "s6",
+  "section": "travels",
+  "dur": 3.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/43_m_travel.mkv",
+  "type": "slide",
+  "id": "m_travel",
+  "section": "travels",
+  "dur": 8.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/44_c44.mkv",
+  "type": "speech",
+  "id": "c44",
+  "section": "travels",
+  "dur": 8.84
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/45_m_injury.mkv",
+  "type": "slide",
+  "id": "m_injury",
+  "section": "travels",
+  "dur": 5.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/46_c46.mkv",
+  "type": "speech",
+  "id": "c46",
+  "section": "travels",
+  "dur": 11.84
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/47_c47.mkv",
+  "type": "speech",
+  "id": "c47",
+  "section": "travels",
+  "dur": 10.32
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/48_c48.mkv",
+  "type": "speech",
+  "id": "c48",
+  "section": "travels",
+  "dur": 4.96
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/49_c49.mkv",
+  "type": "speech",
+  "id": "c49",
+  "section": "travels",
+  "dur": 6.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/50_m_andrade.mkv",
+  "type": "slide",
+  "id": "m_andrade",
+  "section": "travels",
+  "dur": 5.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/51_c51.mkv",
+  "type": "speech",
+  "id": "c51",
+  "section": "travels",
+  "dur": 15.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/52_s7.mkv",
+  "type": "slide",
+  "id": "s7",
+  "section": "liora",
+  "dur": 3.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/53_m_liora.mkv",
+  "type": "slide",
+  "id": "m_liora",
+  "section": "liora",
+  "dur": 8.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/54_c54.mkv",
+  "type": "speech",
+  "id": "c54",
+  "section": "liora",
+  "dur": 10.28
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/55_c55.mkv",
+  "type": "speech",
+  "id": "c55",
+  "section": "liora",
+  "dur": 6.48
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/56_c56.mkv",
+  "type": "visual",
+  "id": "c56",
+  "section": "liora",
+  "dur": 5.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/57_c57.mkv",
+  "type": "speech",
+  "id": "c57",
+  "section": "liora",
+  "dur": 6.48
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/58_s8.mkv",
+  "type": "slide",
+  "id": "s8",
+  "section": "finale",
+  "dur": 3.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/59_c59.mkv",
+  "type": "speech",
+  "id": "c59",
+  "section": "finale",
+  "dur": 11.64
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/60_c60.mkv",
+  "type": "speech",
+  "id": "c60",
+  "section": "finale",
+  "dur": 9.76
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/61_c61.mkv",
+  "type": "speech",
+  "id": "c61",
+  "section": "finale",
+  "dur": 21.16
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/62_c62.mkv",
+  "type": "speech",
+  "id": "c62",
+  "section": "finale",
+  "dur": 6.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/63_c63.mkv",
+  "type": "speech",
+  "id": "c63",
+  "section": "finale",
+  "dur": 9.96
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/64_c64.mkv",
+  "type": "speech",
+  "id": "c64",
+  "section": "finale",
+  "dur": 3.84
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/65_c65.mkv",
+  "type": "speech",
+  "id": "c65",
+  "section": "finale",
+  "dur": 12.4
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/66_c66.mkv",
+  "type": "speech",
+  "id": "c66",
+  "section": "finale",
+  "dur": 4.28
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/67_m_valeriya.mkv",
+  "type": "slide",
+  "id": "m_valeriya",
+  "section": "finale",
+  "dur": 9.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/68_c68.mkv",
+  "type": "speech",
+  "id": "c68",
+  "section": "finale",
+  "dur": 4.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/69_c69.mkv",
+  "type": "speech",
+  "id": "c69",
+  "section": "finale",
+  "dur": 5.84
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/70_c70.mkv",
+  "type": "speech",
+  "id": "c70",
+  "section": "finale",
+  "dur": 13.32
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/71_end.mkv",
+  "type": "slide",
+  "id": "end",
+  "section": "finale",
+  "dur": 4.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/72_sting_outro.mkv",
+  "type": "sting",
+  "id": "sting_outro",
+  "section": "finale",
+  "dur": 10.0
+ }
+]

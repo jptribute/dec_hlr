@@ -1,0 +1,104 @@
+{
+ "segments": [
+  {
+   "id": "sting_intro",
+   "type": "sting",
+   "section": "open",
+   "a": 0.0,
+   "b": 7.0
+  },
+  {
+   "id": "title",
+   "type": "slide",
+   "section": "open",
+   "a": 7.0,
+   "b": 12.52
+  },
+  {
+   "id": "c02",
+   "type": "speech",
+   "section": "open",
+   "a": 12.52,
+   "b": 29.8
+  },
+  {
+   "id": "m1",
+   "type": "slide",
+   "section": "m1",
+   "a": 29.8,
+   "b": 119.8
+  },
+  {
+   "id": "c04",
+   "type": "speech",
+   "section": "juan",
+   "a": 119.8,
+   "b": 163.8
+  },
+  {
+   "id": "m2",
+   "type": "slide",
+   "section": "m2",
+   "a": 163.8,
+   "b": 247.8
+  },
+  {
+   "id": "c06",
+   "type": "speech",
+   "section": "closing",
+   "a": 247.8,
+   "b": 330.6
+  },
+  {
+   "id": "end",
+   "type": "slide",
+   "section": "closing",
+   "a": 330.6,
+   "b": 334.6
+  },
+  {
+   "id": "sting_outro",
+   "type": "sting",
+   "section": "closing",
+   "a": 334.6,
+   "b": 344.6
+  }
+ ],
+ "music": [
+  {
+   "file": "205_full_clap-tap_0102.mp3",
+   "title": "Clap Tap",
+   "from": "title",
+   "start": 7.0,
+   "end": 32.3,
+   "gainDb": -4.7
+  },
+  {
+   "file": "212_full_hello-sunshine_0191.mp3",
+   "title": "Hello Sunshine",
+   "from": "m1",
+   "start": 29.8,
+   "end": 166.3,
+   "gainDb": -8.7
+  },
+  {
+   "file": "184_full_good-people_0151.mp3",
+   "title": "Good People",
+   "from": "m2",
+   "start": 163.8,
+   "end": 250.3,
+   "gainDb": -8.4
+  },
+  {
+   "file": "12_full_working-solutions_0145.mp3",
+   "title": "Working Solutions",
+   "from": "c06",
+   "start": 247.8,
+   "end": 344.6,
+   "gainDb": -9.3
+  }
+ ],
+ "masterGainDb": 1.1,
+ "start": 7.0,
+ "end": 334.6
+}
