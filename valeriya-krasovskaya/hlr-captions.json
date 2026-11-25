@@ -5527,5 +5527,652 @@
     ]
    }
   ]
+ },
+ "8196920": {
+  "video_url": "https://tribute-production-encode.b-cdn.net/51/9083dc14fb45d39c05ff9796f50b07/116060.mp4",
+  "captions": [
+   {
+    "text": "Hola.",
+    "startMs": 480,
+    "endMs": 980,
+    "timestampMs": null,
+    "confidence": 0.8171387,
+    "words": [
+     {
+      "word": "Hola.",
+      "startMs": 480,
+      "endMs": 980,
+      "confidence": 0.8171387
+     }
+    ]
+   },
+   {
+    "text": "Well, we are the last ones.",
+    "startMs": 2240,
+    "endMs": 4740,
+    "timestampMs": null,
+    "confidence": 0.9508870566666666,
+    "words": [
+     {
+      "word": "Well,",
+      "startMs": 2240,
+      "endMs": 2740,
+      "confidence": 0.970459
+     },
+     {
+      "word": "we",
+      "startMs": 3360,
+      "endMs": 3520,
+      "confidence": 0.76464844
+     },
+     {
+      "word": "are",
+      "startMs": 3520,
+      "endMs": 3840,
+      "confidence": 0.9819336
+     },
+     {
+      "word": "the",
+      "startMs": 3840,
+      "endMs": 4000,
+      "confidence": 0.9902344
+     },
+     {
+      "word": "last",
+      "startMs": 4000,
+      "endMs": 4240,
+      "confidence": 1.0
+     },
+     {
+      "word": "ones.",
+      "startMs": 4240,
+      "endMs": 4740,
+      "confidence": 0.9980469
+     }
+    ]
+   },
+   {
+    "text": "Unfortunately, it's been hard to get the",
+    "startMs": 5280,
+    "endMs": 7360,
+    "timestampMs": null,
+    "confidence": 0.9314313614285714,
+    "words": [
+     {
+      "word": "Unfortunately,",
+      "startMs": 5280,
+      "endMs": 5680,
+      "confidence": 0.83935547
+     },
+     {
+      "word": "it's",
+      "startMs": 5680,
+      "endMs": 5920,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "been",
+      "startMs": 5920,
+      "endMs": 6080,
+      "confidence": 1.0
+     },
+     {
+      "word": "hard",
+      "startMs": 6080,
+      "endMs": 6580,
+      "confidence": 1.0
+     },
+     {
+      "word": "to",
+      "startMs": 6800,
+      "endMs": 6960,
+      "confidence": 0.9863281
+     },
+     {
+      "word": "get",
+      "startMs": 6960,
+      "endMs": 7120,
+      "confidence": 0.99316406
+     },
+     {
+      "word": "the",
+      "startMs": 7120,
+      "endMs": 7360,
+      "confidence": 0.703125
+     }
+    ]
+   },
+   {
+    "text": "time,",
+    "startMs": 7360,
+    "endMs": 7860,
+    "timestampMs": null,
+    "confidence": 0.85058594,
+    "words": [
+     {
+      "word": "time,",
+      "startMs": 7360,
+      "endMs": 7860,
+      "confidence": 0.85058594
+     }
+    ]
+   },
+   {
+    "text": "but here we are in Puerto Rico.",
+    "startMs": 9120,
+    "endMs": 11300,
+    "timestampMs": null,
+    "confidence": 0.9973493342857144,
+    "words": [
+     {
+      "word": "but",
+      "startMs": 9120,
+      "endMs": 9440,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "here",
+      "startMs": 9440,
+      "endMs": 9680,
+      "confidence": 0.9941406
+     },
+     {
+      "word": "we",
+      "startMs": 9680,
+      "endMs": 9840,
+      "confidence": 1.0
+     },
+     {
+      "word": "are",
+      "startMs": 9840,
+      "endMs": 10160,
+      "confidence": 1.0
+     },
+     {
+      "word": "in",
+      "startMs": 10160,
+      "endMs": 10400,
+      "confidence": 0.9951172
+     },
+     {
+      "word": "Puerto",
+      "startMs": 10400,
+      "endMs": 10800,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "Rico.",
+      "startMs": 10800,
+      "endMs": 11300,
+      "confidence": 0.9951172
+     }
+    ]
+   },
+   {
+    "text": "Yeah.",
+    "startMs": 12895,
+    "endMs": 13215,
+    "timestampMs": null,
+    "confidence": 0.6230469,
+    "words": [
+     {
+      "word": "Yeah.",
+      "startMs": 12895,
+      "endMs": 13215,
+      "confidence": 0.6230469
+     }
+    ]
+   },
+   {
+    "text": "Puerto Rico.",
+    "startMs": 13215,
+    "endMs": 14195,
+    "timestampMs": null,
+    "confidence": 0.97607422,
+    "words": [
+     {
+      "word": "Puerto",
+      "startMs": 13215,
+      "endMs": 13695,
+      "confidence": 0.9921875
+     },
+     {
+      "word": "Rico.",
+      "startMs": 13695,
+      "endMs": 14195,
+      "confidence": 0.95996094
+     }
+    ]
+   },
+   {
+    "text": "And we're gonna say happy birthday to",
+    "startMs": 15615,
+    "endMs": 17615,
+    "timestampMs": null,
+    "confidence": 0.9628208714285714,
+    "words": [
+     {
+      "word": "And",
+      "startMs": 15615,
+      "endMs": 15775,
+      "confidence": 0.7685547
+     },
+     {
+      "word": "we're",
+      "startMs": 15775,
+      "endMs": 16015,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "gonna",
+      "startMs": 16015,
+      "endMs": 16335,
+      "confidence": 0.9921875
+     },
+     {
+      "word": "say",
+      "startMs": 16335,
+      "endMs": 16655,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "happy",
+      "startMs": 16655,
+      "endMs": 16975,
+      "confidence": 0.98291016
+     },
+     {
+      "word": "birthday",
+      "startMs": 16975,
+      "endMs": 17375,
+      "confidence": 1.0
+     },
+     {
+      "word": "to",
+      "startMs": 17375,
+      "endMs": 17615,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "mommy and that we love you very",
+    "startMs": 17615,
+    "endMs": 20095,
+    "timestampMs": null,
+    "confidence": 0.92414202,
+    "words": [
+     {
+      "word": "mommy",
+      "startMs": 17615,
+      "endMs": 18115,
+      "confidence": 0.99365234
+     },
+     {
+      "word": "and",
+      "startMs": 18815,
+      "endMs": 19135,
+      "confidence": 0.4909668
+     },
+     {
+      "word": "that",
+      "startMs": 19135,
+      "endMs": 19295,
+      "confidence": 0.98535156
+     },
+     {
+      "word": "we",
+      "startMs": 19295,
+      "endMs": 19455,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "love",
+      "startMs": 19455,
+      "endMs": 19695,
+      "confidence": 1.0
+     },
+     {
+      "word": "you",
+      "startMs": 19695,
+      "endMs": 19855,
+      "confidence": 1.0
+     },
+     {
+      "word": "very",
+      "startMs": 19855,
+      "endMs": 20095,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "much and thank you for everything you",
+    "startMs": 20095,
+    "endMs": 22015,
+    "timestampMs": null,
+    "confidence": 0.9151088171428572,
+    "words": [
+     {
+      "word": "much",
+      "startMs": 20095,
+      "endMs": 20415,
+      "confidence": 1.0
+     },
+     {
+      "word": "and",
+      "startMs": 20415,
+      "endMs": 20735,
+      "confidence": 0.40576172
+     },
+     {
+      "word": "thank",
+      "startMs": 20735,
+      "endMs": 20975,
+      "confidence": 1.0
+     },
+     {
+      "word": "you",
+      "startMs": 20975,
+      "endMs": 21135,
+      "confidence": 1.0
+     },
+     {
+      "word": "for",
+      "startMs": 21135,
+      "endMs": 21375,
+      "confidence": 1.0
+     },
+     {
+      "word": "everything",
+      "startMs": 21375,
+      "endMs": 21855,
+      "confidence": 1.0
+     },
+     {
+      "word": "you",
+      "startMs": 21855,
+      "endMs": 22015,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "do for us and that we want",
+    "startMs": 22015,
+    "endMs": 25810,
+    "timestampMs": null,
+    "confidence": 0.9312220985714286,
+    "words": [
+     {
+      "word": "do",
+      "startMs": 22015,
+      "endMs": 22255,
+      "confidence": 1.0
+     },
+     {
+      "word": "for",
+      "startMs": 22255,
+      "endMs": 22415,
+      "confidence": 1.0
+     },
+     {
+      "word": "us",
+      "startMs": 22415,
+      "endMs": 22915,
+      "confidence": 1.0
+     },
+     {
+      "word": "and",
+      "startMs": 23695,
+      "endMs": 24015,
+      "confidence": 0.51953125
+     },
+     {
+      "word": "that",
+      "startMs": 24015,
+      "endMs": 24515,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "we",
+      "startMs": 25330,
+      "endMs": 25490,
+      "confidence": 1.0
+     },
+     {
+      "word": "want",
+      "startMs": 25490,
+      "endMs": 25810,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "you to be happy and healthy and",
+    "startMs": 25810,
+    "endMs": 28530,
+    "timestampMs": null,
+    "confidence": 0.9861886142857142,
+    "words": [
+     {
+      "word": "you",
+      "startMs": 25810,
+      "endMs": 25890,
+      "confidence": 1.0
+     },
+     {
+      "word": "to",
+      "startMs": 25890,
+      "endMs": 26050,
+      "confidence": 1.0
+     },
+     {
+      "word": "be",
+      "startMs": 26050,
+      "endMs": 26290,
+      "confidence": 1.0
+     },
+     {
+      "word": "happy",
+      "startMs": 26290,
+      "endMs": 26770,
+      "confidence": 1.0
+     },
+     {
+      "word": "and",
+      "startMs": 26770,
+      "endMs": 27090,
+      "confidence": 0.9716797
+     },
+     {
+      "word": "healthy",
+      "startMs": 27090,
+      "endMs": 27590,
+      "confidence": 1.0
+     },
+     {
+      "word": "and",
+      "startMs": 28210,
+      "endMs": 28530,
+      "confidence": 0.9316406
+     }
+    ]
+   },
+   {
+    "text": "live your best life.",
+    "startMs": 28530,
+    "endMs": 29830,
+    "timestampMs": null,
+    "confidence": 0.9813842825,
+    "words": [
+     {
+      "word": "live",
+      "startMs": 28530,
+      "endMs": 28770,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "your",
+      "startMs": 28770,
+      "endMs": 29010,
+      "confidence": 1.0
+     },
+     {
+      "word": "best",
+      "startMs": 29010,
+      "endMs": 29330,
+      "confidence": 1.0
+     },
+     {
+      "word": "life.",
+      "startMs": 29330,
+      "endMs": 29830,
+      "confidence": 0.92749023
+     }
+    ]
+   },
+   {
+    "text": "And and,",
+    "startMs": 30690,
+    "endMs": 32230,
+    "timestampMs": null,
+    "confidence": 0.957153335,
+    "words": [
+     {
+      "word": "And",
+      "startMs": 30690,
+      "endMs": 31190,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "and,",
+      "startMs": 31730,
+      "endMs": 32230,
+      "confidence": 0.91625977
+     }
+    ]
+   },
+   {
+    "text": "and, yeah, Leora.",
+    "startMs": 33570,
+    "endMs": 34530,
+    "timestampMs": null,
+    "confidence": 0.7603759666666666,
+    "words": [
+     {
+      "word": "and,",
+      "startMs": 33570,
+      "endMs": 33890,
+      "confidence": 0.7252197
+     },
+     {
+      "word": "yeah,",
+      "startMs": 33890,
+      "endMs": 34210,
+      "confidence": 0.920166
+     },
+     {
+      "word": "Leora.",
+      "startMs": 34210,
+      "endMs": 34530,
+      "confidence": 0.6357422
+     }
+    ]
+   },
+   {
+    "text": "What you got to say?",
+    "startMs": 34530,
+    "endMs": 35410,
+    "timestampMs": null,
+    "confidence": 0.957080078,
+    "words": [
+     {
+      "word": "What",
+      "startMs": 34530,
+      "endMs": 34770,
+      "confidence": 0.99316406
+     },
+     {
+      "word": "you",
+      "startMs": 34770,
+      "endMs": 34850,
+      "confidence": 0.8408203
+     },
+     {
+      "word": "got",
+      "startMs": 34850,
+      "endMs": 35090,
+      "confidence": 0.9633789
+     },
+     {
+      "word": "to",
+      "startMs": 35090,
+      "endMs": 35170,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "say?",
+      "startMs": 35170,
+      "endMs": 35410,
+      "confidence": 0.98999023
+     }
+    ]
+   },
+   {
+    "text": "Look at your booger.",
+    "startMs": 35410,
+    "endMs": 36470,
+    "timestampMs": null,
+    "confidence": 0.9622802675,
+    "words": [
+     {
+      "word": "Look",
+      "startMs": 35410,
+      "endMs": 35650,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "at",
+      "startMs": 35650,
+      "endMs": 35730,
+      "confidence": 1.0
+     },
+     {
+      "word": "your",
+      "startMs": 35730,
+      "endMs": 35970,
+      "confidence": 0.87158203
+     },
+     {
+      "word": "booger.",
+      "startMs": 35970,
+      "endMs": 36470,
+      "confidence": 0.9785156
+     }
+    ]
+   },
+   {
+    "text": "Love you.",
+    "startMs": 39650,
+    "endMs": 40390,
+    "timestampMs": null,
+    "confidence": 0.67065431,
+    "words": [
+     {
+      "word": "Love",
+      "startMs": 39650,
+      "endMs": 39890,
+      "confidence": 0.34326172
+     },
+     {
+      "word": "you.",
+      "startMs": 39890,
+      "endMs": 40390,
+      "confidence": 0.9980469
+     }
+    ]
+   }
+  ]
  }
 }

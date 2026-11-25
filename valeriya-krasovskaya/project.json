@@ -1,5 +1,5 @@
 {
- "targetSec": 540,
+ "targetSec": 570,
  "toleranceSec": 30,
  "names": {
   "v01": "Liora Eidels",
@@ -38,7 +38,8 @@
   "v46": "Olya, Oda & Grusha",
   "v47": "Irena Kukhta",
   "v48": "Jo Kessler",
-  "v49": "Nina Bulatskaya"
+  "v49": "Nina Bulatskaya",
+  "v50": "Scott"
  },
  "noLabel": [
   "v04",
@@ -161,7 +162,7 @@
   [
    "slide",
    "m_norilsk",
-   9.0
+   11.0
   ],
   [
    "clip",
@@ -193,7 +194,7 @@
   [
    "slide",
    "m_moscow",
-   8.0
+   9.0
   ],
   [
    "clip",
@@ -426,6 +427,12 @@
    43.08
   ],
   [
+   "clip",
+   "v50",
+   15.62,
+   29.83
+  ],
+  [
    "section",
    "finale"
   ],
@@ -587,95 +594,100 @@
   "m_norilsk": {
    "kind": "montage",
    "photos": [
-    "p158.jpg",
-    "p162.jpg",
-    "p161.jpg",
-    "p170.jpg",
-    "p169.jpg",
-    "p175.jpg",
-    "p171.jpg"
+    "p160.jpg",
+    "p164.jpg",
+    "p163.jpg",
+    "p171.jpg",
+    "p172.jpg",
+    "p156.jpg",
+    "p173.jpg",
+    "p177.jpg",
+    "p141.jpg"
    ]
   },
   "m_moscow": {
    "kind": "montage",
    "photos": [
-    "p141.jpg",
-    "p173.jpg",
-    "p164.jpg",
-    "p180.jpg"
+    "p152.jpg",
+    "p170.jpg",
+    "p159.jpg",
+    "p143.jpg",
+    "p154.jpg",
+    "p166.jpg",
+    "p175.jpg"
    ]
   },
   "m_paris": {
    "kind": "montage",
    "photos": [
+    "p132.jpg",
     "p130.jpg",
-    "p128.jpg",
-    "p137.jpg",
-    "p140.jpg"
+    "p139.jpg",
+    "p142.jpg"
    ]
   },
   "m_hk": {
    "kind": "montage",
    "photos": [
-    "p11.jpg",
-    "p15.jpg",
-    "p13.jpg"
+    "p13.jpg",
+    "p17.jpg",
+    "p15.jpg"
    ]
   },
   "m_ny": {
    "kind": "montage",
    "photos": [
-    "p21.jpg",
-    "p28.jpg",
-    "p12.jpg",
-    "p09.jpg",
-    "p42.jpg"
+    "p23.jpg",
+    "p30.jpg",
+    "p14.jpg",
+    "p11.jpg",
+    "p44.jpg"
    ]
   },
   "m_travel": {
    "kind": "montage",
    "photos": [
-    "p17.jpg",
     "p19.jpg",
-    "p186.jpg",
-    "p16.jpg",
-    "p184.jpg"
+    "p21.jpg",
+    "p188.jpg",
+    "p18.jpg",
+    "p186.jpg"
    ]
   },
   "m_injury": {
    "kind": "montage",
    "photos": [
-    "p50.jpg",
-    "p54.jpg",
-    "p60.jpg"
+    "p52.jpg",
+    "p56.jpg",
+    "p62.jpg"
    ]
   },
   "m_andrade": {
    "kind": "montage",
    "photos": [
-    "p101.jpg",
-    "p105.jpg",
-    "p106.jpg"
+    "p103.jpg",
+    "p107.jpg",
+    "p108.jpg"
    ]
   },
   "m_liora": {
    "kind": "montage",
    "photos": [
-    "p83.jpg",
-    "p38.jpg",
     "p85.jpg",
-    "p43.jpg",
-    "p36.jpg"
+    "p40.jpg",
+    "p87.jpg",
+    "p45.jpg",
+    "p38.jpg"
    ]
   },
   "m_valeriya": {
    "kind": "montage",
    "photos": [
-    "p14.jpg",
-    "p87.jpg",
-    "p78.jpg",
-    "p72.jpg",
-    "p144.jpg"
+    "p16.jpg",
+    "p89.jpg",
+    "p80.jpg",
+    "p74.jpg",
+    "p146.jpg"
    ]
   },
   "end": {
@@ -1103,6 +1115,7 @@
   "v38": 4.5,
   "v30": 5.0,
   "v49": 5.0,
-  "v48": 5.0
+  "v48": 5.0,
+  "v46": 3.0
  }
 }

@@ -1,0 +1,105 @@
+rendered title 125 5.4s
+rendered s1 80 3.6s
+rendered m_norilsk 275 33.8s
+rendered s2 80 3.6s
+rendered m_moscow 225 26.8s
+rendered s3 80 3.6s
+rendered m_paris 200 25.7s
+rendered s4 80 3.6s
+rendered m_hk 138 17.7s
+rendered s5 80 3.5s
+rendered m_ny 200 26.9s
+rendered s6 80 3.6s
+rendered m_travel 200 20.4s
+rendered m_injury 138 14.7s
+rendered m_andrade 138 11.0s
+rendered s7 80 4.1s
+rendered m_liora 200 21.4s
+rendered s8 80 3.9s
+rendered m_valeriya 225 29.1s
+rendered end 100 4.3s
+rendered label_v37 100 5.4s
+rendered label_v01 100 5.3s
+rendered label_v02 100 5.5s
+rendered label_v07 100 5.5s
+rendered label_v41 46 2.9s
+rendered label_v38 47 2.9s
+rendered label_v35 57 3.4s
+rendered label_v06 100 5.5s
+rendered label_v42 100 5.4s
+rendered label_v39 70 3.9s
+rendered label_v03 100 5.4s
+rendered label_v40 100 5.5s
+rendered label_v26 100 5.4s
+rendered label_v25 84 4.6s
+rendered label_v29 100 5.5s
+rendered label_v30 100 5.4s
+rendered label_v16 100 5.5s
+rendered label_v20 100 5.4s
+rendered label_v31 100 5.5s
+rendered label_v15 100 5.5s
+rendered label_v44 100 5.4s
+rendered label_v49 100 5.4s
+rendered label_v47 100 5.4s
+rendered label_v21 100 5.5s
+rendered label_v34 100 5.5s
+rendered label_v43 100 5.4s
+rendered label_v32 100 5.5s
+rendered label_v19 100 5.4s
+rendered label_v50 100 5.5s
+rendered label_v05 100 5.4s
+rendered label_v28 100 5.6s
+rendered label_v46 100 5.4s
+rendered label_v48 100 5.5s
+rendered label_v18 100 5.5s
+rendered label_v23 100 5.5s
+rendered subs_c05 138 7.4s
+rendered subs_c06 134 6.9s
+rendered subs_c08 51 3.1s
+rendered subs_c09 61 3.5s
+rendered subs_c11 142 7.4s
+rendered subs_c13 204 10.9s
+rendered subs_c16 493 24.6s
+rendered subs_c17 296 15.0s
+rendered subs_c18 233 12.0s
+rendered subs_c21 288 14.7s
+rendered subs_c22 88 4.8s
+rendered subs_c23 330 16.6s
+rendered subs_c24 291 14.7s
+rendered subs_c26 325 16.7s
+rendered subs_c28 277 14.2s
+rendered subs_c31 189 9.8s
+rendered subs_c35 371 18.8s
+rendered subs_c39 223 11.4s
+rendered subs_c40 246 12.7s
+rendered subs_c41 414 20.8s
+rendered subs_c48 124 6.6s
+rendered subs_c54 257 13.2s
+rendered subs_c62 529 26.7s
+rendered subs_c63 155 8.0s
+rendered subs_c64 249 12.7s
+rendered subs_c65 96 5.3s
+rendered subs_c71 333 16.9s
+segments 74 sum 585.12
+ok /home/jonnatan/hlr/valeriya-krasovskaya/out/reel.mp4  585.12s  -16.1 LUFS (master +0.0 dB)
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 9:45.12 (target 9:00.00 to 10:00.00)
+FAIL  everyone appears: 32 of 36, missing ['Madina', 'Madina', 'Claudio Marquez', 'Margarita']
+NOTE  not used: v09 (8191360) Silent archive clip of Valeriya walking through a house; no message
+NOTE  not used: v10 (8191359) Dark night party footage; no message
+NOTE  not used: v11 (8191358) Almost black night footage from a car
+NOTE  not used: v13 (8191354) Duplicate of v08
+NOTE  not used: v14 (8191353) Shorter version of the v08 archive clip
+NOTE  not used: v22 (8190993) Unnamed generic Portuguese video essay (4000 weeks); not a personal message
+NOTE  not used: v24 (8190652) Madina's same Frunzenskaya memory; v26 and v25 used instead
+NOTE  not used: v27 (8190582) Madina's child asking her age; Madina already appears twice
+NOTE  not used: v33 (8188119) Silent skateboarding clip; dropped for length (Claudio appears in v34)
+NOTE  not used: v45 (8193102) Margarita: a 1.6 s silent clip with no message
+PASS  no black frames over 0.6 s
+PASS  no unexpected silences over 0.7 s
+PASS  loudness -16.1 LUFS integrated (target -16)
+PASS  true peak -0.7 dBFS (at most -0.3, so the AAC encode doesn't clip)
+FAIL  every speaker audible: clip medians -20.1 to -11.6 LUFS; quiet: ['Olya, Oda & Grusha at 8:37.72 (-20.1); add a gainTrim for v46']
+
+QC FAILED (2)
+EXIT 1

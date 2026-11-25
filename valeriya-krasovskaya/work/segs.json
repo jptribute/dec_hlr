@@ -109,7 +109,7 @@
   "type": "slide",
   "id": "m_norilsk",
   "section": "norilsk",
-  "dur": 9.0
+  "dur": 11.0
  },
  {
   "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/16_c16.mkv",
@@ -144,7 +144,7 @@
   "type": "slide",
   "id": "m_moscow",
   "section": "moscow",
-  "dur": 8.0
+  "dur": 9.0
  },
  {
   "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/21_c21.mkv",
@@ -406,105 +406,112 @@
   "dur": 6.48
  },
  {
-  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/58_s8.mkv",
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/58_c58.mkv",
+  "type": "speech",
+  "id": "c58",
+  "section": "liora",
+  "dur": 14.76
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/59_s8.mkv",
   "type": "slide",
   "id": "s8",
   "section": "finale",
   "dur": 3.2
  },
  {
-  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/59_c59.mkv",
-  "type": "speech",
-  "id": "c59",
-  "section": "finale",
-  "dur": 11.64
- },
- {
   "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/60_c60.mkv",
   "type": "speech",
   "id": "c60",
   "section": "finale",
-  "dur": 9.76
+  "dur": 11.64
  },
  {
   "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/61_c61.mkv",
   "type": "speech",
   "id": "c61",
   "section": "finale",
-  "dur": 21.16
+  "dur": 9.76
  },
  {
   "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/62_c62.mkv",
   "type": "speech",
   "id": "c62",
   "section": "finale",
-  "dur": 6.2
+  "dur": 21.16
  },
  {
   "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/63_c63.mkv",
   "type": "speech",
   "id": "c63",
   "section": "finale",
-  "dur": 9.96
+  "dur": 6.2
  },
  {
   "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/64_c64.mkv",
   "type": "speech",
   "id": "c64",
   "section": "finale",
-  "dur": 3.84
+  "dur": 9.96
  },
  {
   "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/65_c65.mkv",
   "type": "speech",
   "id": "c65",
   "section": "finale",
-  "dur": 12.4
+  "dur": 3.84
  },
  {
   "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/66_c66.mkv",
   "type": "speech",
   "id": "c66",
   "section": "finale",
+  "dur": 12.4
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/67_c67.mkv",
+  "type": "speech",
+  "id": "c67",
+  "section": "finale",
   "dur": 4.28
  },
  {
-  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/67_m_valeriya.mkv",
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/68_m_valeriya.mkv",
   "type": "slide",
   "id": "m_valeriya",
   "section": "finale",
   "dur": 9.0
  },
  {
-  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/68_c68.mkv",
-  "type": "speech",
-  "id": "c68",
-  "section": "finale",
-  "dur": 4.72
- },
- {
   "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/69_c69.mkv",
   "type": "speech",
   "id": "c69",
   "section": "finale",
-  "dur": 5.84
+  "dur": 4.72
  },
  {
   "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/70_c70.mkv",
   "type": "speech",
   "id": "c70",
   "section": "finale",
+  "dur": 5.84
+ },
+ {
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/71_c71.mkv",
+  "type": "speech",
+  "id": "c71",
+  "section": "finale",
   "dur": 13.32
  },
  {
-  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/71_end.mkv",
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/72_end.mkv",
   "type": "slide",
   "id": "end",
   "section": "finale",
   "dur": 4.0
  },
  {
-  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/72_sting_outro.mkv",
+  "file": "/home/jonnatan/hlr/valeriya-krasovskaya/work/73_sting_outro.mkv",
   "type": "sting",
   "id": "sting_outro",
   "section": "finale",

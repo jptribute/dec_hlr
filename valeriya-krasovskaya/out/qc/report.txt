@@ -1,6 +1,6 @@
 PASS  format h264 1920x1080 25/1 / aac 48000 Hz
-PASS  length 9:27.36 (target 8:30.00 to 9:30.00)
-FAIL  everyone appears: 31 of 35, missing ['Madina', 'Madina', 'Claudio Marquez', 'Margarita']
+PASS  length 9:45.12 (target 9:00.00 to 10:00.00)
+FAIL  everyone appears: 32 of 36, missing ['Madina', 'Madina', 'Claudio Marquez', 'Margarita']
 NOTE  not used: v09 (8191360) Silent archive clip of Valeriya walking through a house; no message
 NOTE  not used: v10 (8191359) Dark night party footage; no message
 NOTE  not used: v11 (8191358) Almost black night footage from a car
@@ -14,5 +14,5 @@ NOTE  not used: v45 (8193102) Margarita: a 1.6 s silent clip with no message
 PASS  no black frames over 0.6 s
 PASS  no unexpected silences over 0.7 s
 PASS  loudness -16.1 LUFS integrated (target -16)
-PASS  true peak -0.9 dBFS (at most -0.3, so the AAC encode doesn't clip)
-PASS  every speaker audible: clip medians -20.0 to -11.6 LUFS
+PASS  true peak -0.5 dBFS (at most -0.3, so the AAC encode doesn't clip)
+PASS  every speaker audible: clip medians -19.9 to -11.6 LUFS
