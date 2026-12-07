@@ -1,0 +1,330 @@
+{
+ "targetSec": 280,
+ "toleranceSec": 60,
+ "names": {
+  "v09": "Harvey",
+  "v23": "David",
+  "v21": "David & Rozi",
+  "v33": "Elisa",
+  "v12": "Elisa",
+  "v20": "Jen Bowers",
+  "v05": "Lily Bowers",
+  "v19": "Brielle",
+  "v26": "Karol Berkowitz"
+ },
+ "noLabel": [
+  "v12"
+ ],
+ "sections": {
+  "intro": "Intro hellos",
+  "s1": "Part I: What you mean to us",
+  "s2": "Part II: Favorite memories",
+  "closing": "Part III: Here's to 80"
+ },
+ "edl": [
+  [
+   "sting",
+   "intro"
+  ],
+  [
+   "slide",
+   "title",
+   5.0
+  ],
+  [
+   "section",
+   "intro"
+  ],
+  [
+   "clip",
+   "v09",
+   0.1,
+   2.0,
+   {
+    "noLabel": true
+   }
+  ],
+  [
+   "section",
+   "s1"
+  ],
+  [
+   "slide",
+   "s1",
+   4.0
+  ],
+  [
+   "clip",
+   "v09",
+   2.6,
+   29.1
+  ],
+  [
+   "clip",
+   "v23",
+   3.5,
+   13.4
+  ],
+  [
+   "clip",
+   "v33",
+   12.3,
+   18.6
+  ],
+  [
+   "clip",
+   "v12",
+   10.5,
+   19.2
+  ],
+  [
+   "clip",
+   "v20",
+   1.4,
+   19.1
+  ],
+  [
+   "clip",
+   "v20",
+   38.9,
+   46.2
+  ],
+  [
+   "clip",
+   "v05",
+   0.2,
+   15.9
+  ],
+  [
+   "clip",
+   "v19",
+   7.3,
+   12.5
+  ],
+  [
+   "section",
+   "s2"
+  ],
+  [
+   "slide",
+   "s2",
+   4.0
+  ],
+  [
+   "clip",
+   "v09",
+   90.8,
+   99.3
+  ],
+  [
+   "clip",
+   "v09",
+   111.7,
+   124.4
+  ],
+  [
+   "clip",
+   "v23",
+   32.8,
+   45.9
+  ],
+  [
+   "clip",
+   "v33",
+   19.5,
+   33.3
+  ],
+  [
+   "clip",
+   "v05",
+   16.3,
+   22.0
+  ],
+  [
+   "clip",
+   "v19",
+   13.7,
+   25.5
+  ],
+  [
+   "broll",
+   "v31",
+   1.0,
+   6.0
+  ],
+  [
+   "broll",
+   "v24",
+   3.0,
+   8.0
+  ],
+  [
+   "section",
+   "closing"
+  ],
+  [
+   "slide",
+   "s3",
+   4.0
+  ],
+  [
+   "clip",
+   "v09",
+   125.1,
+   138.4
+  ],
+  [
+   "clip",
+   "v23",
+   54.4,
+   58.9
+  ],
+  [
+   "clip",
+   "v33",
+   39.8,
+   43.7
+  ],
+  [
+   "clip",
+   "v20",
+   126.2,
+   136.6
+  ],
+  [
+   "clip",
+   "v21",
+   0.4,
+   6.5
+  ],
+  [
+   "clip",
+   "v05",
+   23.1,
+   31.5
+  ],
+  [
+   "clip",
+   "v19",
+   35.4,
+   38.4
+  ],
+  [
+   "clip",
+   "v26",
+   2.5,
+   21.4
+  ],
+  [
+   "slide",
+   "end",
+   3.5
+  ],
+  [
+   "sting",
+   "outro"
+  ]
+ ],
+ "slides": {
+  "title": {
+   "kind": "stage_title",
+   "variant": "marquee",
+   "kicker": "Celebrating the 80th birthday of",
+   "name_lines": [
+    "Susan",
+    "Berkowitz"
+   ],
+   "subline": "You're the star of the show",
+   "photo": "p134.jpg"
+  },
+  "s1": {
+   "kind": "stage_card",
+   "numeral": "I",
+   "kicker": "Part one",
+   "title": "What you mean to us"
+  },
+  "s2": {
+   "kind": "stage_card",
+   "numeral": "II",
+   "kicker": "Part two",
+   "title": "Favorite memories"
+  },
+  "s3": {
+   "kind": "stage_card",
+   "numeral": "III",
+   "kicker": "Part three",
+   "title": "Here's to 80"
+  },
+  "end": {
+   "kind": "stage_end",
+   "line1": "Happy 80th birthday",
+   "line2": "We love you, Susan"
+  }
+ },
+ "music": [
+  {
+   "file": "Golden_Days_128k.mp3",
+   "title": "Golden Days"
+  },
+  {
+   "file": "212_full_hello-sunshine_0191.mp3",
+   "title": "Hello Sunshine",
+   "from": "s2"
+  },
+  {
+   "file": "116_full_where-we-go-2_0152.mp3",
+   "title": "Where We Go",
+   "from": "s3"
+  }
+ ],
+ "design": {
+  "mode": "dark",
+  "direction": "Opening night marquee (Canva connector A, DAHcrGY71Yc; rebuilt in code): black stage, gold light-bulb marquee frame with chasing bulbs, soft gold spotlight beams and drifting sparkles, the concierge's gold (#F3D27A) Playfair Display name with Montserrat tracked caps; framed portrait with slow push-in",
+  "palette": {
+   "bg": "#0b0906",
+   "bgDeep": "#000000",
+   "text": "#f3d27a",
+   "accent": "#d4af37",
+   "highlight": "#f3d27a",
+   "muted": "#f2e6c8"
+  },
+  "fonts": {
+   "display": "Playfair Display",
+   "body": "Montserrat"
+  }
+ },
+ "gainTrim": {
+  "v20": 1.5,
+  "v09": 1.5
+ },
+ "unused": {
+  "v01": "Customer, draft 1 notes: immediate family only",
+  "v02": "Silent bonfire clip; editor chose to leave it out",
+  "v03": "Customer, draft 1 notes: immediate family only",
+  "v04": "Customer, draft 1 notes: immediate family only",
+  "v06": "Customer, draft 1 notes: immediate family only",
+  "v07": "Customer, draft 1 notes: immediate family only",
+  "v08": "Customer, draft 1 notes: immediate family only",
+  "v10": "Party dance-floor clip; editor chose to leave it out",
+  "v11": "Exact duplicate of v09",
+  "v13": "Customer, draft 1 notes: immediate family only",
+  "v14": "Customer, draft 1 notes: immediate family only",
+  "v15": "Silent gamelan performance; editor chose to leave it out",
+  "v16": "Customer, draft 1 notes: immediate family only",
+  "v17": "Customer, draft 1 notes: immediate family only",
+  "v18": "Customer, draft 1 notes: immediate family only",
+  "v22": "Customer, draft 1 notes: immediate family only",
+  "v25": "Customer, draft 1 notes: immediate family only",
+  "v27": "Customer, draft 1 notes: immediate family only",
+  "v28": "Customer, draft 1 notes: immediate family only",
+  "v29": "Customer, draft 1 notes: immediate family only",
+  "v30": "Customer, draft 1 notes: immediate family only",
+  "v32": "Party dance clip; editor chose to leave it out",
+  "v34": "Customer, draft 1 notes: immediate family only",
+  "v35": "Exact duplicate of v34 (Elise)",
+  "v36": "Customer, draft 1 notes: immediate family only",
+  "v37": "Customer, draft 1 notes: immediate family only",
+  "v38": "Customer, draft 1 notes: immediate family only",
+  "v39": "Test recording (\"Testing, 1-2-3\")"
+ }
+}

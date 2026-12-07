@@ -1,0 +1,346 @@
+{
+  "targetSec": 225,
+  "toleranceSec": 15,
+  "names": {},
+  "sections": {
+    "intro": "Intro hellos",
+    "s1": "Part I: What you've meant to us",
+    "s2": "Part II: Leading with heart",
+    "closing": "Part III: Here's to the next chapter"
+  },
+  "edl": [
+    [
+      "sting",
+      "intro"
+    ],
+    [
+      "slide",
+      "title",
+      6.0
+    ],
+    [
+      "section",
+      "intro"
+    ],
+    [
+      "clip",
+      "v01",
+      2.24,
+      6.82
+    ],
+    [
+      "clip",
+      "v11",
+      1.2,
+      2.82
+    ],
+    [
+      "clip",
+      "v07",
+      1.12,
+      6.66
+    ],
+    [
+      "clip",
+      "v12",
+      0.56,
+      7.46
+    ],
+    [
+      "clip",
+      "v10",
+      0.48,
+      4.9
+    ],
+    [
+      "section",
+      "s1"
+    ],
+    [
+      "slide",
+      "s1",
+      4.5
+    ],
+    [
+      "clip",
+      "v09",
+      7.28,
+      16.16
+    ],
+    [
+      "clip",
+      "v10",
+      9.68,
+      18.07
+    ],
+    [
+      "clip",
+      "v05",
+      10.64,
+      17.57
+    ],
+    [
+      "clip",
+      "v08",
+      13.04,
+      24.29
+    ],
+    [
+      "clip",
+      "v09",
+      43.7,
+      53.88
+    ],
+    [
+      "section",
+      "s2"
+    ],
+    [
+      "slide",
+      "s2",
+      4.5
+    ],
+    [
+      "clip",
+      "v06",
+      3.44,
+      16.81
+    ],
+    [
+      "clip",
+      "v07",
+      9.52,
+      17.64
+    ],
+    [
+      "clip",
+      "v10",
+      42.31,
+      50.12
+    ],
+    [
+      "broll",
+      "v02",
+      42.0,
+      45.5
+    ],
+    [
+      "broll",
+      "v02",
+      12.0,
+      15.0
+    ],
+    [
+      "broll",
+      "v02",
+      69.0,
+      71.5
+    ],
+    [
+      "broll",
+      "v02",
+      75.0,
+      77.5
+    ],
+    [
+      "broll",
+      "v02",
+      123.5,
+      128.5
+    ],
+    [
+      "clip",
+      "v10",
+      60.25,
+      64.03
+    ],
+    [
+      "section",
+      "closing"
+    ],
+    [
+      "slide",
+      "s3",
+      5.0
+    ],
+    [
+      "clip",
+      "v11",
+      3.44,
+      8.66
+    ],
+    [
+      "clip",
+      "v08",
+      43.65,
+      47.51
+    ],
+    [
+      "clip",
+      "v07",
+      21.07,
+      29.8
+    ],
+    [
+      "clip",
+      "v01",
+      15.8,
+      25.34
+    ],
+    [
+      "clip",
+      "v01",
+      32.01,
+      34.97
+    ],
+    [
+      "clip",
+      "v04",
+      1.36,
+      3.22
+    ],
+    [
+      "broll",
+      "v04",
+      33.0,
+      44.0
+    ],
+    [
+      "clip",
+      "v03",
+      7.92,
+      17.25
+    ],
+    [
+      "clip",
+      "v03",
+      31.24,
+      45.09
+    ],
+    [
+      "slide",
+      "end",
+      4.5
+    ],
+    [
+      "sting",
+      "outro"
+    ]
+  ],
+  "slides": {
+    "title": {
+      "kind": "title",
+      "kicker": "Celebrating the retirement of",
+      "name_lines": [
+        "Cathy",
+        "Stevens"
+      ],
+      "subline": "The Final Tour \u2022 34 years",
+      "photo": "p23.jpg",
+      "photos": [
+        "p89.jpg",
+        "p61.jpg"
+      ]
+    },
+    "s1": {
+      "kind": "section",
+      "numeral": "I",
+      "kicker": "Part one",
+      "title": "What you've meant to us",
+      "photos": [
+        "p33.jpg",
+        "p57.jpg",
+        "p45.jpg",
+        "p40.jpg"
+      ],
+      "captions": [
+        "Leading with care",
+        "Making a difference",
+        "Building together",
+        "Inspiring every day"
+      ]
+    },
+    "s2": {
+      "kind": "section",
+      "numeral": "II",
+      "kicker": "Part two",
+      "title": "Leading with heart",
+      "photos": [
+        "p70.jpg",
+        "p134.jpg",
+        "p149.jpg",
+        "p62.jpg"
+      ],
+      "captions": [
+        "Area 124",
+        "Candid coaching",
+        "One team",
+        "We get there"
+      ]
+    },
+    "s3": {
+      "kind": "section",
+      "numeral": "III",
+      "kicker": "Part three",
+      "title": "Here's to the next chapter",
+      "titleSize": 124,
+      "photos": [
+        "p06.jpg",
+        "p26.jpg",
+        "p84.jpg",
+        "p152.jpg"
+      ],
+      "captions": [
+        "Next stop: retirement",
+        "Full-time Mimi",
+        "No matter what",
+        "Adventures ahead"
+      ]
+    },
+    "end": {
+      "kind": "end",
+      "line1": "Congratulations,",
+      "name": "Cathy",
+      "line2": "Happy retirement",
+      "note": [
+        "Thank you for 34 incredible years.",
+        "Here's to your next great adventure."
+      ],
+      "photo": "p68.jpg",
+      "caption": "The road ahead is yours"
+    }
+  },
+  "music": [
+    {
+      "file": "212_full_hello-sunshine_0191.mp3",
+      "title": "Hello Sunshine"
+    },
+    {
+      "file": "184_full_good-people_0151.mp3",
+      "title": "Good People",
+      "from": "s2"
+    }
+  ],
+  "design": {
+    "mode": "light",
+    "direction": "Final Tour (Canva connector DAHc_-joDAc, rebuilt in code): cream paper with a torn coffee-house green edge, a black road ribbon unrolling with a red Beetle driving in, pinned white Polaroids of Cathy and Area 124, Calistoga + Satisfy script + Poppins; continues the creator's own 'Final Tour 2026' cover without the Starbucks logo",
+    "palette": {
+      "bg": "#F5E9D3",
+      "bgDeep": "#EADBC0",
+      "text": "#1F1F1F",
+      "accent": "#1E5B3F",
+      "highlight": "#D7372B",
+      "muted": "#3E5F55"
+    },
+    "fonts": {
+      "display": "Calistoga",
+      "body": "Poppins"
+    }
+  },
+  "gainTrim": {
+    "v07": 3.0,
+    "v12": 4.5,
+    "v04": 3.5
+  },
+  "unused": {}
+}

@@ -1,0 +1,407 @@
+{
+  "targetSec": 390,
+  "toleranceSec": 30,
+  "names": {
+    "v01": "Bill Cobb",
+    "v02": "Morgan",
+    "v03": "Morgan",
+    "v04": "T.C. Sanders",
+    "v05": "T.C. Sanders",
+    "v06": "T.C. Sanders",
+    "v07": "T.C. Sanders",
+    "v08": "Alyson Privitera",
+    "v09": "Nina Nami",
+    "v10": "William Boyd",
+    "v11": "Nancy",
+    "v12": "Jennifer Williams",
+    "v13": "Nancy Cropper",
+    "v14": "Luke & Seth",
+    "v15": "Jack",
+    "v16": "Cindy Leedom",
+    "v17": "Elliot and Ethan",
+    "v18": "Jen Dugan",
+    "v19": "Bob & Mary",
+    "v20": "Melissa Cobb",
+    "v21": "Kim Fisher",
+    "v22": "Lynette",
+    "v23": "Debbie and Andy",
+    "v24": "Jennifer",
+    "v25": "Ann Cobb",
+    "v26": "Suzanne",
+    "v27": "Marlo",
+    "v28": "Angela Romano"
+  },
+  "sections": {
+    "intro": "Happy 60th, Lauri",
+    "s1": "Part I: Lauri, in a word",
+    "s2": "Part II: Favorite memories",
+    "closing": "Part III: Here's to the next decade"
+  },
+  "edl": [
+    [
+      "sting",
+      "intro"
+    ],
+    [
+      "slide",
+      "title",
+      5.0
+    ],
+    [
+      "section",
+      "intro"
+    ],
+    [
+      "clip",
+      "v04",
+      0.6,
+      3.94
+    ],
+    [
+      "clip",
+      "v17",
+      0.3,
+      4.91
+    ],
+    [
+      "clip",
+      "v09",
+      0.1,
+      2.98
+    ],
+    [
+      "clip",
+      "v01",
+      1.3,
+      8.18
+    ],
+    [
+      "clip",
+      "v23",
+      0.2,
+      12.58
+    ],
+    [
+      "clip",
+      "v26",
+      2.0,
+      7.94
+    ],
+    [
+      "clip",
+      "v03",
+      0.2,
+      6.66
+    ],
+    [
+      "clip",
+      "v03",
+      39.0,
+      43.54
+    ],
+    [
+      "section",
+      "s1"
+    ],
+    [
+      "slide",
+      "s1",
+      4.0
+    ],
+    [
+      "clip",
+      "v21",
+      2.0,
+      17.11
+    ],
+    [
+      "clip",
+      "v05",
+      0.7,
+      10.9
+    ],
+    [
+      "clip",
+      "v24",
+      17.5,
+      27.32
+    ],
+    [
+      "clip",
+      "v27",
+      7.2,
+      15.71
+    ],
+    [
+      "clip",
+      "v19",
+      5.2,
+      14.82
+    ],
+    [
+      "clip",
+      "v14",
+      21.7,
+      23.89
+    ],
+    [
+      "clip",
+      "v23",
+      21.0,
+      28.17
+    ],
+    [
+      "clip",
+      "v16",
+      19.1,
+      29.11
+    ],
+    [
+      "clip",
+      "v28",
+      37.1,
+      51.12
+    ],
+    [
+      "section",
+      "s2"
+    ],
+    [
+      "slide",
+      "s2",
+      4.0
+    ],
+    [
+      "clip",
+      "v06",
+      13.4,
+      41.62
+    ],
+    [
+      "clip",
+      "v12",
+      62.5,
+      87.03
+    ],
+    [
+      "clip",
+      "v10",
+      25.9,
+      41.56
+    ],
+    [
+      "clip",
+      "v16",
+      44.7,
+      61.38
+    ],
+    [
+      "clip",
+      "v13",
+      38.1,
+      52.73
+    ],
+    [
+      "clip",
+      "v26",
+      45.0,
+      70.0
+    ],
+    [
+      "clip",
+      "v27",
+      61.1,
+      73.14
+    ],
+    [
+      "visual",
+      "v18",
+      0.0,
+      1.3
+    ],
+    [
+      "slide",
+      "montage",
+      10.0
+    ],
+    [
+      "slide",
+      "message",
+      7.0
+    ],
+    [
+      "section",
+      "closing"
+    ],
+    [
+      "slide",
+      "s3",
+      4.0
+    ],
+    [
+      "clip",
+      "v22",
+      48.5,
+      56.12
+    ],
+    [
+      "clip",
+      "v28",
+      147.4,
+      155.15
+    ],
+    [
+      "clip",
+      "v08",
+      3.85,
+      12.42
+    ],
+    [
+      "clip",
+      "v20",
+      0.1,
+      7.06
+    ],
+    [
+      "clip",
+      "v11",
+      113.5,
+      123.88
+    ],
+    [
+      "clip",
+      "v15",
+      3.4,
+      11.3
+    ],
+    [
+      "clip",
+      "v25",
+      53.3,
+      59.77
+    ],
+    [
+      "clip",
+      "v25",
+      66.6,
+      75.26
+    ],
+    [
+      "clip",
+      "v02",
+      264.3,
+      280.02
+    ],
+    [
+      "slide",
+      "end",
+      3.5
+    ],
+    [
+      "sting",
+      "outro"
+    ]
+  ],
+  "slides": {
+    "title": {
+      "kind": "title",
+      "kicker": "Happy 60th birthday",
+      "name_lines": [
+        "Lauri"
+      ],
+      "subline": "With love from your family and friends",
+      "photo": "p02.jpg",
+      "art": "art/peony_title.png"
+    },
+    "s1": {
+      "kind": "section",
+      "numeral": "I",
+      "kicker": "Part one",
+      "title": "Lauri,|in a word",
+      "art": "art/peony_card.png"
+    },
+    "s2": {
+      "kind": "section",
+      "numeral": "II",
+      "kicker": "Part two",
+      "title": "Favorite|memories",
+      "art": "art/peony_card.png"
+    },
+    "montage": {
+      "kind": "montage",
+      "photos": [
+        "p13.jpg",
+        "p20.jpg",
+        "p29.jpg",
+        "p16.jpg",
+        "p32.jpg",
+        "p01.jpg"
+      ],
+      "aspects": [
+        0.75,
+        1.333,
+        1.333,
+        0.75,
+        1.498,
+        1.333
+      ]
+    },
+    "message": {
+      "kind": "message",
+      "kicker": "A note from Pam Johnson",
+      "text": "Lauri, your thoughtfulness is a wonderful gift for everyone who knows you, and you make our world a better place.",
+      "art": "art/peony_note.png"
+    },
+    "s3": {
+      "kind": "section",
+      "numeral": "III",
+      "kicker": "Part three",
+      "title": "Here's to|the next decade",
+      "art": "art/peony_card.png"
+    },
+    "end": {
+      "kind": "end",
+      "line1": "Happy 60th, Lauri",
+      "line2": "We love you",
+      "art": "art/peony_card.png"
+    }
+  },
+  "music": [
+    {
+      "file": "Sunflower_128k.mp3",
+      "title": "Sunflower"
+    },
+    {
+      "file": "Spring_In_My_Step_128k.mp3",
+      "title": "Spring In My Step",
+      "from": "s2"
+    },
+    {
+      "file": "Golden_Days_128k.mp3",
+      "title": "Golden Days",
+      "from": "montage"
+    }
+  ],
+  "design": {
+    "mode": "light",
+    "direction": "Peony garden (Canva connector DAHcroEmnTo, rebuilt in code): warm linen field, watercolor plum and lavender peonies with sage leaves from the Tribute's own art, plum Playfair Display with Jost; letter-rise name, slow push on the photo",
+    "palette": {
+      "bg": "#f5f1ea",
+      "bgDeep": "#e9e2d7",
+      "text": "#6e2f4f",
+      "accent": "#8a5a78",
+      "highlight": "#a57fb5",
+      "muted": "#7d8c74"
+    },
+    "fonts": {
+      "display": "Playfair Display",
+      "body": "Jost"
+    }
+  },
+  "gainTrim": {
+    "v10": 2.0
+  },
+  "unused": {
+    "v07": "Exact duplicate of v05 (T.C. Sanders, 'selfless')"
+  }
+}

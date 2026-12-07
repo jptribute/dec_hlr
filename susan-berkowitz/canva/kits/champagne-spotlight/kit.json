@@ -1,0 +1,127 @@
+{
+ "canvas": [
+  1920,
+  1080
+ ],
+ "pieces": [
+  {
+   "n": 1,
+   "file": "kits/champagne-spotlight/01.png",
+   "width": 901,
+   "height": 922,
+   "box": null,
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": true,
+   "transparentShare": 0.65,
+   "fullBleed": false
+  },
+  {
+   "n": 2,
+   "file": "kits/champagne-spotlight/02.png",
+   "width": 937,
+   "height": 938,
+   "box": null,
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": true,
+   "transparentShare": 0.57,
+   "fullBleed": false
+  },
+  {
+   "n": 3,
+   "file": "kits/champagne-spotlight/03.png",
+   "width": 494,
+   "height": 674,
+   "box": {
+    "left": 271,
+    "top": -476,
+    "width": 1375,
+    "height": 1876
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.61,
+   "fullBleed": false
+  },
+  {
+   "n": 4,
+   "file": "kits/champagne-spotlight/04.png",
+   "width": 183,
+   "height": 768,
+   "box": {
+    "left": 1336,
+    "top": 386,
+    "width": 152,
+    "height": 641
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.63,
+   "fullBleed": false
+  },
+  {
+   "n": 5,
+   "file": "kits/champagne-spotlight/05.png",
+   "width": 189,
+   "height": 793,
+   "box": {
+    "left": 435,
+    "top": 383,
+    "width": 152,
+    "height": 641
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.63,
+   "fullBleed": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "80 YEARS OF JOY",
+   "left": 374,
+   "top": 301,
+   "width": 1171,
+   "height": 619,
+   "inGroup": false,
+   "fontFamily": "TAN Harmoni",
+   "fontSizePx": 329,
+   "color": "#1E5147"
+  },
+  {
+   "text": "Happy 80th Birthday",
+   "left": 671,
+   "top": 817,
+   "width": 578,
+   "height": 68,
+   "inGroup": false,
+   "fontFamily": "Loubag",
+   "fontSizePx": 51,
+   "color": "#D1AB59"
+  },
+  {
+   "text": "A TRIBUTE TO",
+   "left": 608,
+   "top": 180,
+   "width": 705,
+   "height": 85,
+   "inGroup": false,
+   "fontFamily": "Loubag",
+   "fontSizePx": 64,
+   "color": "#D1AB59"
+  }
+ ],
+ "label": "Champagne Spotlight",
+ "slug": "champagne-spotlight",
+ "brief": "Light, bright 80th birthday art: warm champagne-ivory (#F6EEDC) field with a soft golden glow, delicate metallic gold (#C9A24A) Art Deco fan accents in the corners, an arched gold frame outline for a portrait, a few falling gold confetti pieces and fine sparkles, midnight blue (#1B2A4A) thin accent lines. Elegant and celebratory, not childish; no balloons, no text.",
+ "canvaDesignId": "DAHcrVXyGwA"
+}

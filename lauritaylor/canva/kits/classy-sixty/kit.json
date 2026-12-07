@@ -1,0 +1,180 @@
+{
+ "canvas": [
+  1920,
+  1080
+ ],
+ "pieces": [
+  {
+   "n": 1,
+   "file": "kits/classy-sixty/01.png",
+   "width": 539,
+   "height": 505,
+   "box": {
+    "left": 1135,
+    "top": 840,
+    "width": 458,
+    "height": 429
+   },
+   "rotation": 173.5,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.76,
+   "fullBleed": false
+  },
+  {
+   "n": 2,
+   "file": "kits/classy-sixty/02.png",
+   "width": 1376,
+   "height": 14,
+   "box": {
+    "left": -6723,
+    "top": -473,
+    "width": 12203,
+    "height": 122
+   },
+   "rotation": -170.1,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.25,
+   "fullBleed": false
+  },
+  {
+   "n": 3,
+   "file": "kits/classy-sixty/03.png",
+   "width": 829,
+   "height": 656,
+   "box": {
+    "left": 1569,
+    "top": 379,
+    "width": 1089,
+    "height": 862
+   },
+   "rotation": -180.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.82,
+   "fullBleed": false
+  },
+  {
+   "n": 4,
+   "file": "kits/classy-sixty/04.png",
+   "width": 574,
+   "height": 608,
+   "box": {
+    "left": 1098,
+    "top": 33,
+    "width": 1070,
+    "height": 1134
+   },
+   "rotation": -13.3,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.75,
+   "fullBleed": false
+  },
+  {
+   "n": 5,
+   "file": "kits/classy-sixty/05.png",
+   "width": 1376,
+   "height": 28,
+   "box": {
+    "left": -2255,
+    "top": 1069,
+    "width": 5925,
+    "height": 118
+   },
+   "rotation": 10.7,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.5,
+   "fullBleed": false
+  },
+  {
+   "n": 6,
+   "file": "kits/classy-sixty/06.png",
+   "width": 1050,
+   "height": 704,
+   "box": {
+    "left": -86,
+    "top": -84,
+    "width": 645,
+    "height": 432
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.63,
+   "fullBleed": false
+  },
+  {
+   "n": 7,
+   "file": "kits/classy-sixty/07.png",
+   "width": 633,
+   "height": 478,
+   "box": {
+    "left": 292,
+    "top": -15,
+    "width": 459,
+    "height": 347
+   },
+   "rotation": -7.6,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.44,
+   "fullBleed": false
+  },
+  {
+   "n": 8,
+   "file": "kits/classy-sixty/08.png",
+   "width": 598,
+   "height": 545,
+   "box": {
+    "left": -259,
+    "top": 136,
+    "width": 1068,
+    "height": 974
+   },
+   "rotation": 11.5,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.76,
+   "fullBleed": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "60 A Celebration of a Beautiful Life",
+   "left": 462,
+   "top": 257,
+   "width": 996,
+   "height": 499,
+   "inGroup": false,
+   "fontFamily": "Daydream",
+   "fontSizePx": 164,
+   "color": "#302B27"
+  },
+  {
+   "text": "In Loving Tribute",
+   "left": 746,
+   "top": 884,
+   "width": 429,
+   "height": 62,
+   "inGroup": false,
+   "fontFamily": "Poppins",
+   "fontSizePx": 48,
+   "color": "#000000"
+  }
+ ],
+ "label": "Classy Sixty",
+ "slug": "classy-sixty",
+ "brief": "Minimal art for a sage green (#a9b8a0) field: a large thin outlined serif numeral 60 in cream, a thin gold rule (#c9a45c), and a slender cream rectangular photo frame. Editorial, calm; no illustrations, no other words.",
+ "canvaDesignId": "DAHcrrkT9JU"
+}

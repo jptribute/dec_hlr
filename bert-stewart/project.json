@@ -1,0 +1,647 @@
+{
+ "targetSec": 660,
+ "toleranceSec": 30,
+ "names": {
+  "v03": "Kate, Jessica & Gina",
+  "v06": "Kelly Bladow",
+  "v11": "Katie Higgins",
+  "v14": "Tracy",
+  "v15": "Sydney Allen",
+  "v16": "Sydney Allen",
+  "v36": "Stacey Cox & Lauren Liu"
+ },
+ "noLabel": [
+  "v13",
+  "v21",
+  "v26"
+ ],
+ "frame": {
+  "v03": [
+   0.5,
+   0.36,
+   1.0,
+   1.0
+  ],
+  "v04": [
+   0.5,
+   0.3,
+   1.0,
+   0.9
+  ],
+  "v06": [
+   0.5,
+   0.42,
+   1.0,
+   1.0
+  ],
+  "v11": [
+   0.5,
+   0.32,
+   1.0,
+   1.0
+  ],
+  "v15": [
+   0.5,
+   0.45,
+   1.0,
+   1.7778
+  ],
+  "v16": [
+   0.5,
+   0.45,
+   1.0,
+   1.7778
+  ],
+  "v20": [
+   0.5,
+   0.45,
+   1.0,
+   1.0
+  ],
+  "v24": [
+   0.5,
+   0.45,
+   1.0,
+   1.0
+  ],
+  "v36": [
+   0.5,
+   0.38,
+   1.0,
+   1.0
+  ],
+  "v37": [
+   0.5,
+   0.55,
+   1.0,
+   1.0
+  ],
+  "v41": [
+   0.5,
+   0.5,
+   1.0,
+   1.0
+  ],
+  "v42": [
+   0.5,
+   0.5,
+   1.0,
+   1.0
+  ]
+ },
+ "sections": {
+  "open": "Farewells",
+  "s1": "I still remember when we first met",
+  "s2": "Three words to describe you",
+  "s3": "Thanks to you",
+  "s4": "Advice for your next chapter",
+  "closing": "Let the next adventure begin",
+  "button": "And one more thing"
+ },
+ "edl": [
+  [
+   "sting",
+   "intro"
+  ],
+  [
+   "slide",
+   "title",
+   6.0
+  ],
+  [
+   "section",
+   "open"
+  ],
+  [
+   "clip",
+   "v07",
+   1.6,
+   6.98
+  ],
+  [
+   "clip",
+   "v05",
+   0.56,
+   3.76
+  ],
+  [
+   "clip",
+   "v14",
+   6.08,
+   10.9
+  ],
+  [
+   "clip",
+   "v19",
+   12.72,
+   22.32
+  ],
+  [
+   "clip",
+   "v21",
+   7.44,
+   17.04
+  ],
+  [
+   "clip",
+   "v40",
+   2.8,
+   11.3
+  ],
+  [
+   "clip",
+   "v35",
+   0.4,
+   7.06
+  ],
+  [
+   "clip",
+   "v04",
+   0.0,
+   5.46
+  ],
+  [
+   "clip",
+   "v06",
+   3.28,
+   10.18
+  ],
+  [
+   "clip",
+   "v34",
+   2.64,
+   11.04
+  ],
+  [
+   "clip",
+   "v34",
+   16.77,
+   21.27
+  ],
+  [
+   "section",
+   "s1"
+  ],
+  [
+   "slide",
+   "s1",
+   4.5
+  ],
+  [
+   "clip",
+   "v41",
+   2.0,
+   12.99
+  ],
+  [
+   "clip",
+   "v25",
+   12.32,
+   24.11
+  ],
+  [
+   "clip",
+   "v25",
+   30.04,
+   34.46
+  ],
+  [
+   "clip",
+   "v14",
+   58.62,
+   72.64
+  ],
+  [
+   "clip",
+   "v28",
+   0.8,
+   10.02
+  ],
+  [
+   "clip",
+   "v33",
+   40.12,
+   52.49
+  ],
+  [
+   "clip",
+   "v33",
+   84.11,
+   93.99
+  ],
+  [
+   "clip",
+   "v11",
+   5.52,
+   27.11
+  ],
+  [
+   "clip",
+   "v23",
+   24.3,
+   35.66
+  ],
+  [
+   "clip",
+   "v36",
+   68.79,
+   81.42
+  ],
+  [
+   "section",
+   "s2"
+  ],
+  [
+   "slide",
+   "s2",
+   4.5
+  ],
+  [
+   "clip",
+   "v15",
+   1.36,
+   21.96
+  ],
+  [
+   "clip",
+   "v24",
+   14.21,
+   17.98
+  ],
+  [
+   "clip",
+   "v37",
+   1.04,
+   4.9
+  ],
+  [
+   "clip",
+   "v36",
+   20.98,
+   39.54
+  ],
+  [
+   "clip",
+   "v14",
+   26.32,
+   42.21
+  ],
+  [
+   "broll",
+   "v01",
+   1.0,
+   4.0
+  ],
+  [
+   "clip",
+   "v40",
+   29.15,
+   34.77
+  ],
+  [
+   "clip",
+   "v42",
+   16.66,
+   35.73
+  ],
+  [
+   "clip",
+   "v19",
+   191.66,
+   202.47
+  ],
+  [
+   "clip",
+   "v18",
+   60.96,
+   72.24
+  ],
+  [
+   "section",
+   "s3"
+  ],
+  [
+   "slide",
+   "s3",
+   4.5
+  ],
+  [
+   "clip",
+   "v32",
+   1.04,
+   20.36
+  ],
+  [
+   "clip",
+   "v17",
+   17.79,
+   25.96
+  ],
+  [
+   "clip",
+   "v19",
+   108.56,
+   116.21
+  ],
+  [
+   "clip",
+   "v14",
+   119.86,
+   130.04
+  ],
+  [
+   "clip",
+   "v14",
+   142.44,
+   149.88
+  ],
+  [
+   "clip",
+   "v23",
+   66.53,
+   87.94
+  ],
+  [
+   "clip",
+   "v16",
+   17.04,
+   26.66
+  ],
+  [
+   "clip",
+   "v16",
+   40.42,
+   54.48
+  ],
+  [
+   "clip",
+   "v03",
+   38.98,
+   49.55
+  ],
+  [
+   "clip",
+   "v25",
+   61.35,
+   78.22
+  ],
+  [
+   "section",
+   "s4"
+  ],
+  [
+   "slide",
+   "s4",
+   4.5
+  ],
+  [
+   "clip",
+   "v34",
+   63.66,
+   79.6
+  ],
+  [
+   "clip",
+   "v34",
+   95.44,
+   99.94
+  ],
+  [
+   "clip",
+   "v30",
+   74.91,
+   87.14
+  ],
+  [
+   "clip",
+   "v41",
+   36.34,
+   49.2
+  ],
+  [
+   "clip",
+   "v37",
+   43.51,
+   52.38
+  ],
+  [
+   "clip",
+   "v13",
+   14.93,
+   26.07
+  ],
+  [
+   "clip",
+   "v20",
+   12.7,
+   18.7
+  ],
+  [
+   "clip",
+   "v29",
+   7.52,
+   12.58
+  ],
+  [
+   "clip",
+   "v14",
+   158.58,
+   163.28
+  ],
+  [
+   "section",
+   "closing"
+  ],
+  [
+   "slide",
+   "s5",
+   6.0
+  ],
+  [
+   "broll",
+   "v02",
+   12.0,
+   16.0
+  ],
+  [
+   "broll",
+   "v22",
+   0.4,
+   3.4
+  ],
+  [
+   "clip",
+   "v30",
+   0.96,
+   19.91
+  ],
+  [
+   "clip",
+   "v19",
+   127.08,
+   140.78
+  ],
+  [
+   "clip",
+   "v16",
+   54.48,
+   68.84
+  ],
+  [
+   "clip",
+   "v14",
+   166.62,
+   169.84
+  ],
+  [
+   "clip",
+   "v25",
+   121.55,
+   142.35
+  ],
+  [
+   "slide",
+   "end",
+   4.0
+  ],
+  [
+   "section",
+   "button"
+  ],
+  [
+   "slide",
+   "message",
+   3.0
+  ],
+  [
+   "clip",
+   "v26",
+   1.84,
+   27.98
+  ],
+  [
+   "sting",
+   "outro"
+  ]
+ ],
+ "slides": {
+  "title": {
+   "kind": "title",
+   "kicker": "Congratulations, Quitter",
+   "name_lines": [
+    "Bert",
+    "Stewart"
+   ],
+   "subline": "Let the next adventure begin",
+   "photo": "bert_round.png",
+   "variant": "park"
+  },
+  "s1": {
+   "kind": "section",
+   "numeral": "I",
+   "kicker": "Part one",
+   "title": "I still remember when we first met"
+  },
+  "s2": {
+   "kind": "section",
+   "numeral": "II",
+   "kicker": "Part two",
+   "title": "Three words to describe you"
+  },
+  "s3": {
+   "kind": "section",
+   "numeral": "III",
+   "kicker": "Part three",
+   "title": "Thanks to you"
+  },
+  "s4": {
+   "kind": "section",
+   "numeral": "IV",
+   "kicker": "Part four",
+   "title": "Advice for your next chapter"
+  },
+  "s5": {
+   "kind": "section",
+   "numeral": "",
+   "kicker": "And finally",
+   "title": "Here's to you, Bert",
+   "photos": [
+    "p01.jpg",
+    "p03.jpg",
+    "p04.jpg",
+    "p06.jpg"
+   ]
+  },
+  "message": {
+   "kind": "message",
+   "kicker": "Oh, and",
+   "text": "One more|thing\u2026"
+  },
+  "end": {
+   "kind": "end",
+   "line1": "Happy retirement,|Bert",
+   "line2": "Let the next adventure begin"
+  }
+ },
+ "music": [
+  {
+   "file": "As_We_Go_128k.mp3",
+   "title": "As We Go"
+  },
+  {
+   "file": "Silver_Lakes_128k.mp3",
+   "title": "Silver Lakes",
+   "from": "s1"
+  },
+  {
+   "file": "212_full_hello-sunshine_0191.mp3",
+   "title": "Hello Sunshine",
+   "from": "s2"
+  },
+  {
+   "file": "Desert_Sky_128k.mp3",
+   "title": "Desert Sky",
+   "from": "s3"
+  },
+  {
+   "file": "Spring_In_My_Step_128k.mp3",
+   "title": "Spring In My Step",
+   "from": "s4"
+  },
+  {
+   "file": "Open_Highway_128k.mp3",
+   "title": "Open Highway",
+   "from": "s5"
+  }
+ ],
+ "design": {
+  "mode": "light",
+  "direction": "National Park poster (Canva connector DAHc_3r8hRA, rebuilt in code): cream sky, banded sunset sun, sunset-orange and teal layered mountains, pine silhouettes; tall condensed Oswald caps, golden-yellow ribbon for the tagline; sun rises, letters rise, ribbon wipes on",
+  "palette": {
+   "bg": "#F8EBD3",
+   "bgDeep": "#F3DDB4",
+   "text": "#1F3D3A",
+   "accent": "#E8743B",
+   "highlight": "#F2B33D",
+   "muted": "#1F5C63"
+  },
+  "fonts": {
+   "display": "Oswald",
+   "body": "Oswald"
+  }
+ },
+ "gainTrim": {
+  "v16": 5.0,
+  "v26": 5.0,
+  "v34": 1.5
+ },
+ "unused": {
+  "v08": "Exact duplicate of v07 (Sam Pisani)",
+  "v09": "Exact duplicate of v05 (DD's Ladies), uploaded under katie higgins",
+  "v10": "Exact duplicate of v04 (Lisa Charon), uploaded under katie higgins",
+  "v12": "Exact duplicate of v11 (Katie Higgins)",
+  "v31": "Samantha Leon already appears five times; strongest lines taken from her other takes",
+  "v38": "Subset of v37 (Elizabeth Mansfield)",
+  "v39": "Subset of v37 (Elizabeth Mansfield)"
+ }
+}

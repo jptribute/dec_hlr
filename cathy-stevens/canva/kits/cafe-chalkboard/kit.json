@@ -1,0 +1,180 @@
+{
+ "canvas": [
+  1920,
+  1080
+ ],
+ "pieces": [
+  {
+   "n": 1,
+   "file": "kits/cafe-chalkboard/01.png",
+   "width": 1376,
+   "height": 768,
+   "box": {
+    "left": 0,
+    "top": 0,
+    "width": 1920,
+    "height": 1080
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.0,
+   "fullBleed": true
+  },
+  {
+   "n": 2,
+   "file": "kits/cafe-chalkboard/02.png",
+   "width": 116,
+   "height": 164,
+   "box": {
+    "left": 1434,
+    "top": 318,
+    "width": 34,
+    "height": 48
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.54,
+   "fullBleed": false
+  },
+  {
+   "n": 3,
+   "file": "kits/cafe-chalkboard/03.png",
+   "width": 261,
+   "height": 233,
+   "box": {
+    "left": 1659,
+    "top": 829,
+    "width": 160,
+    "height": 142
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.68,
+   "fullBleed": false
+  },
+  {
+   "n": 4,
+   "file": "kits/cafe-chalkboard/04.png",
+   "width": 267,
+   "height": 330,
+   "box": {
+    "left": 106,
+    "top": 140,
+    "width": 145,
+    "height": 179
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.56,
+   "fullBleed": false
+  },
+  {
+   "n": 5,
+   "file": "kits/cafe-chalkboard/05.png",
+   "width": 222,
+   "height": 215,
+   "box": {
+    "left": 463,
+    "top": 275,
+    "width": 87,
+    "height": 85
+   },
+   "rotation": -6.4,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.52,
+   "fullBleed": false
+  },
+  {
+   "n": 6,
+   "file": "kits/cafe-chalkboard/06.png",
+   "width": 278,
+   "height": 218,
+   "box": {
+    "left": 1278,
+    "top": 656,
+    "width": 113,
+    "height": 89
+   },
+   "rotation": 138.9,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.53,
+   "fullBleed": false
+  },
+  {
+   "n": 7,
+   "file": "kits/cafe-chalkboard/07.png",
+   "width": 459,
+   "height": 292,
+   "box": {
+    "left": 1189,
+    "top": 383,
+    "width": 302,
+    "height": 192
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.68,
+   "fullBleed": false
+  },
+  {
+   "n": 8,
+   "file": "kits/cafe-chalkboard/08.png",
+   "width": 132,
+   "height": 116,
+   "box": {
+    "left": 512,
+    "top": 522,
+    "width": 45,
+    "height": 40
+   },
+   "rotation": -25.9,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.28,
+   "fullBleed": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "A Tribute to Our Cafe",
+   "left": 421,
+   "top": 315,
+   "width": 1045,
+   "height": 410,
+   "inGroup": false,
+   "fontFamily": "Quotes Caps",
+   "fontSizePx": 215,
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "With gratitude, warmth, and love — for every cup shared and every memory made",
+   "left": 445,
+   "top": 789,
+   "width": 1030,
+   "height": 32,
+   "inGroup": false,
+   "fontFamily": "Montserrat",
+   "fontSizePx": 24,
+   "color": "#FFFFFF"
+  }
+ ],
+ "label": "Cafe Chalkboard",
+ "slug": "cafe-chalkboard",
+ "brief": "Charcoal chalkboard texture with white, mint green (#5DBB8A) and warm yellow (#F2C14E) chalk doodles: coffee cups, beans, steam, little stars and laurel flourishes, a wooden menu-board frame edge; playful cafe specials board, no logos, no words.",
+ "canvaDesignId": "DAHc_1uqfnk"
+}

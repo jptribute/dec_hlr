@@ -1,0 +1,5 @@
+/home/jonnatan/Documents/code/tribute/.agents/skills/tribute-highlight-reel/scripts/canva_kit.py:210: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  return round(sum(1 for v in alpha.getdata() if v < 16) / 4096, 2)
+Canva is drawing "Sixty and Sparkling" (10 API credits). About a minute.
+Kit "Sixty and Sparkling": 12 pieces in /home/jonnatan/hlr/lauritaylor/src/photos/kits/sixty-and-sparkling
+Look at /home/jonnatan/hlr/lauritaylor/canva/kits/sixty-and-sparkling/sheet.png (pieces numbered as in kit.json); /home/jonnatan/hlr/lauritaylor/canva/kits/sixty-and-sparkling/slide.png is Canva's own layout, reference only.

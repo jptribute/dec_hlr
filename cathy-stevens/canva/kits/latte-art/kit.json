@@ -1,0 +1,137 @@
+{
+ "canvas": [
+  1920,
+  1080
+ ],
+ "pieces": [
+  {
+   "n": 1,
+   "file": "kits/latte-art/01.png",
+   "width": 1024,
+   "height": 1024,
+   "box": {
+    "left": 19,
+    "top": -141,
+    "width": 1080,
+    "height": 1080
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.41,
+   "fullBleed": false
+  },
+  {
+   "n": 2,
+   "file": "kits/latte-art/02.png",
+   "width": 753,
+   "height": 552,
+   "box": {
+    "left": -6,
+    "top": 514,
+    "width": 785,
+    "height": 576
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.81,
+   "fullBleed": false
+  },
+  {
+   "n": 3,
+   "file": "kits/latte-art/03.png",
+   "width": 862,
+   "height": 734,
+   "box": {
+    "left": 1089,
+    "top": -10,
+    "width": 819,
+    "height": 697
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.74,
+   "fullBleed": false
+  },
+  {
+   "n": 4,
+   "file": "kits/latte-art/04.png",
+   "width": 567,
+   "height": 735,
+   "box": {
+    "left": 1502,
+    "top": 648,
+    "width": 437,
+    "height": 567
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.23,
+   "fullBleed": false
+  },
+  {
+   "n": 5,
+   "file": "kits/latte-art/05.png",
+   "width": 824,
+   "height": 657,
+   "box": {
+    "left": 258,
+    "top": -31,
+    "width": 1342,
+    "height": 1069
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.27,
+   "fullBleed": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "A Warm Tribute",
+   "left": 397,
+   "top": 420,
+   "width": 1126,
+   "height": 152,
+   "inGroup": false,
+   "fontFamily": "DM Sans",
+   "fontSizePx": 157,
+   "color": "#6B3E0A"
+  },
+  {
+   "text": "Crafted with Love, Poured from the Heart",
+   "left": 380,
+   "top": 606,
+   "width": 1161,
+   "height": 41,
+   "inGroup": false,
+   "fontFamily": "Montserrat Light",
+   "fontSizePx": 31,
+   "color": "#6B3E0A"
+  },
+  {
+   "text": "A Video Tribute",
+   "left": 509,
+   "top": 672,
+   "width": 902,
+   "height": 29,
+   "inGroup": false,
+   "fontFamily": "Montserrat Light",
+   "fontSizePx": 22,
+   "color": "#6B3E0A"
+  }
+ ],
+ "label": "Latte Art",
+ "slug": "latte-art",
+ "brief": "Warm latte-foam cream (#F3E7D6) field with espresso brown (#3B2418) and fresh green (#2E7D4F): a large top-down latte cup with a heart in the foam, a few coffee beans and soft steam curls; bright, simple, airy, no logos.",
+ "canvaDesignId": "DAHc_6ST2XY"
+}

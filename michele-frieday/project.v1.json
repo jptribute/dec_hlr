@@ -1,0 +1,415 @@
+{
+  "targetSec": 315,
+  "toleranceSec": 15,
+  "names": {
+    "v01": "Danielle",
+    "v03": "Cheryl",
+    "v04": "Patience",
+    "v05": "Todd",
+    "v06": "Stephane",
+    "v07": "Jenny",
+    "v08": "Guillaume",
+    "v09": "Kevin",
+    "v10": "Jennifer",
+    "v11": "Celia",
+    "v12": "Tuan",
+    "v13": "Randy",
+    "v14": "Dirk",
+    "v15": "Scott",
+    "v16": "Mindy",
+    "v17": "Todd",
+    "v18": "Biju",
+    "v19": "Amanda",
+    "v21": "Hasina",
+    "v22": "Arielle",
+    "v23": "Kim",
+    "v24": "Janis",
+    "v25": "Stephanie",
+    "v26": "Sergiy"
+  },
+  "sections": {
+    "intro": "Intro hellos",
+    "s1": "Part I: What you've meant to us",
+    "s2": "Part II: Behind the work",
+    "closing": "Part III: Here's to the next chapter"
+  },
+  "edl": [
+    [
+      "sting",
+      "intro"
+    ],
+    [
+      "slide",
+      "title",
+      5.0
+    ],
+    [
+      "section",
+      "intro"
+    ],
+    [
+      "clip",
+      "v16",
+      0.72,
+      4.18
+    ],
+    [
+      "clip",
+      "v13",
+      2.56,
+      6.08
+    ],
+    [
+      "clip",
+      "v18",
+      1.04,
+      5.38
+    ],
+    [
+      "clip",
+      "v17",
+      0.88,
+      3.7
+    ],
+    [
+      "visual",
+      "v04",
+      0.6,
+      3.6
+    ],
+    [
+      "clip",
+      "v24",
+      0.4,
+      2.58
+    ],
+    [
+      "clip",
+      "v15",
+      7.52,
+      13.38
+    ],
+    [
+      "section",
+      "s1"
+    ],
+    [
+      "slide",
+      "s1",
+      4.0
+    ],
+    [
+      "clip",
+      "v25",
+      2.88,
+      11.86
+    ],
+    [
+      "clip",
+      "v26",
+      8.96,
+      15.06
+    ],
+    [
+      "clip",
+      "v15",
+      21.57,
+      32.41
+    ],
+    [
+      "clip",
+      "v12",
+      1.6,
+      10.34
+    ],
+    [
+      "clip",
+      "v12",
+      36.57,
+      45.75
+    ],
+    [
+      "clip",
+      "v09",
+      7.36,
+      11.46
+    ],
+    [
+      "clip",
+      "v05",
+      22.75,
+      33.99
+    ],
+    [
+      "clip",
+      "v15",
+      36.09,
+      38.67
+    ],
+    [
+      "clip",
+      "v19",
+      57.25,
+      61.59
+    ],
+    [
+      "clip",
+      "v23",
+      12.48,
+      26.11
+    ],
+    [
+      "clip",
+      "v22",
+      12.0,
+      24.67
+    ],
+    [
+      "clip",
+      "v16",
+      76.47,
+      87.76
+    ],
+    [
+      "clip",
+      "v16",
+      92.3,
+      94.09
+    ],
+    [
+      "section",
+      "s2"
+    ],
+    [
+      "slide",
+      "s2",
+      4.0
+    ],
+    [
+      "clip",
+      "v13",
+      13.1,
+      20.07
+    ],
+    [
+      "clip",
+      "v13",
+      25.52,
+      29.06
+    ],
+    [
+      "clip",
+      "v01",
+      14.21,
+      20.07
+    ],
+    [
+      "clip",
+      "v01",
+      51.95,
+      56.3
+    ],
+    [
+      "clip",
+      "v16",
+      10.56,
+      27.18
+    ],
+    [
+      "clip",
+      "v08",
+      19.29,
+      37.38
+    ],
+    [
+      "clip",
+      "v07",
+      37.28,
+      49.77
+    ],
+    [
+      "clip",
+      "v13",
+      88.84,
+      100.83
+    ],
+    [
+      "slide",
+      "message",
+      7.0
+    ],
+    [
+      "section",
+      "closing"
+    ],
+    [
+      "slide",
+      "s3",
+      5.0
+    ],
+    [
+      "clip",
+      "v03",
+      24.64,
+      32.23
+    ],
+    [
+      "clip",
+      "v11",
+      17.62,
+      26.2
+    ],
+    [
+      "clip",
+      "v21",
+      13.78,
+      16.1
+    ],
+    [
+      "clip",
+      "v14",
+      5.92,
+      10.42
+    ],
+    [
+      "clip",
+      "v06",
+      7.92,
+      12.08
+    ],
+    [
+      "clip",
+      "v10",
+      19.12,
+      27.14
+    ],
+    [
+      "clip",
+      "v08",
+      105.11,
+      112.09
+    ],
+    [
+      "clip",
+      "v25",
+      23.14,
+      25.71
+    ],
+    [
+      "clip",
+      "v01",
+      78.78,
+      88.95
+    ],
+    [
+      "clip",
+      "v01",
+      98.89,
+      102.03
+    ],
+    [
+      "slide",
+      "end",
+      3.5
+    ],
+    [
+      "sting",
+      "outro"
+    ]
+  ],
+  "slides": {
+    "title": {
+      "kind": "title",
+      "kicker": "Celebrating the retirement of",
+      "name_lines": [
+        "Michele",
+        "Frieday"
+      ],
+      "subline": "From your Graymont family",
+      "photo": "for_intro.png",
+      "photoZoom": 1.0,
+      "photoOrigin": "50% 30%",
+      "art": "art/toast_title.svg"
+    },
+    "s1": {
+      "kind": "section",
+      "numeral": "I",
+      "kicker": "Part one",
+      "title": "What you've meant to us",
+      "art": "art/toast_title.svg"
+    },
+    "s2": {
+      "kind": "section",
+      "numeral": "II",
+      "kicker": "Part two",
+      "title": "Behind the work",
+      "art": "art/toast_title.svg"
+    },
+    "s3": {
+      "kind": "section",
+      "numeral": "III",
+      "kicker": "Part three",
+      "title": "Here's to the next chapter",
+      "photos": [
+        "p09.jpg",
+        "p04.jpg",
+        "p06.jpg",
+        "p03.jpg",
+        "p08.jpg"
+      ]
+    },
+    "message": {
+      "kind": "message",
+      "kicker": "A note for you",
+      "text": "No tears, no regrets, only lots of memories filled with laughter (ok, some tears) and good times! You have truly been the glue that keeps us together.",
+      "art": "art/toast_title.svg"
+    },
+    "end": {
+      "kind": "end",
+      "line1": "Cheers, Michele",
+      "line2": "Happy retirement",
+      "art": "art/toast_title.svg"
+    }
+  },
+  "music": [
+    {
+      "file": "Silver_Lakes_128k.mp3",
+      "title": "Silver Lakes",
+      "skipSec": 2.8
+    },
+    {
+      "file": "Open_Highway_128k.mp3",
+      "title": "Open Highway",
+      "from": "s2"
+    },
+    {
+      "file": "Water_Lily_128k.mp3",
+      "title": "Water Lily",
+      "from": "s3"
+    }
+  ],
+  "design": {
+    "mode": "light",
+    "direction": "A toast: warm ivory/champagne field (#fbf6ee) with berry (#9e2b3a) and blush (#e8a7b5) from Michele's pink fascinator and red hat, brass line-drawn clinking coupes and sparkles (drawn SVG; Canva AI quota was in cooldown, Canva comp DAHcjSPJr2I informed the layout spread), Bodoni Moda + Jost; letter-rise name, slow push on the portrait",
+    "palette": {
+      "bg": "#fbf6ee",
+      "bgDeep": "#efe3d2",
+      "text": "#5a1a26",
+      "accent": "#b8924f",
+      "highlight": "#9e2b3a",
+      "muted": "#8a6f6a"
+    },
+    "fonts": {
+      "display": "Bodoni Moda",
+      "body": "Jost"
+    }
+  },
+  "gainTrim": {
+    "v18": 6.5,
+    "v17": 3.0
+  },
+  "unused": {
+    "v02": "No submitter name (man; thanks Michele for bringing him onto the team). Include only if the editor names him",
+    "v20": "Amanda's earlier, shorter take; v19 is the full version"
+  }
+}

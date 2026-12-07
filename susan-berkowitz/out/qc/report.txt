@@ -1,0 +1,38 @@
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 4:41.84 (target 3:40.00 to 5:40.00)
+PASS  everyone appears: 20 of 20
+NOTE  not used: v01 (8200399) Customer, draft 1 notes: immediate family only
+NOTE  not used: v02 (8199181) Silent bonfire clip; editor chose to leave it out
+NOTE  not used: v03 (8198393) Customer, draft 1 notes: immediate family only
+NOTE  not used: v04 (8197988) Customer, draft 1 notes: immediate family only
+NOTE  not used: v06 (8196444) Customer, draft 1 notes: immediate family only
+NOTE  not used: v07 (8195334) Customer, draft 1 notes: immediate family only
+NOTE  not used: v08 (8191670) Customer, draft 1 notes: immediate family only
+NOTE  not used: v10 (8189058) Party dance-floor clip; editor chose to leave it out
+NOTE  not used: v11 (8188601) Exact duplicate of v09
+NOTE  not used: v13 (8177163) Customer, draft 1 notes: immediate family only
+NOTE  not used: v14 (8176746) Customer, draft 1 notes: immediate family only
+NOTE  not used: v15 (8176635) Silent gamelan performance; editor chose to leave it out
+NOTE  not used: v17 (8175922) Customer, draft 1 notes: immediate family only
+NOTE  not used: v18 (8175174) Customer, draft 1 notes: immediate family only
+NOTE  not used: v22 (8171761) Customer, draft 1 notes: immediate family only
+NOTE  not used: v25 (8167475) Customer, draft 1 notes: immediate family only
+NOTE  not used: v27 (8165745) Customer, draft 1 notes: immediate family only
+NOTE  not used: v28 (8165744) Customer, draft 1 notes: immediate family only
+NOTE  not used: v29 (8165743) Customer, draft 1 notes: immediate family only
+NOTE  not used: v30 (8165724) Customer, draft 1 notes: immediate family only
+NOTE  not used: v32 (8161763) Party dance clip; editor chose to leave it out
+NOTE  not used: v34 (8161287) Customer, draft 1 notes: immediate family only
+NOTE  not used: v35 (8155087) Exact duplicate of v34 (Elise)
+NOTE  not used: v36 (8152463) Customer, draft 1 notes: immediate family only
+NOTE  not used: v37 (8147670) Customer, draft 1 notes: immediate family only
+NOTE  not used: v38 (8147652) Customer, draft 1 notes: immediate family only
+NOTE  not used: v39 (8147556) Test recording ("Testing, 1-2-3")
+NOTE  not used: v21 (8173870) Customer, draft 2 notes: not Rozi; replaced with Rozi's own video (v16)
+NOTE  not used: v24 (8167855) Customer, draft 2 notes: remove the dance clip
+NOTE  not used: v31 (8161766) Customer, draft 2 notes: remove the ducks clip
+PASS  no black frames over 0.6 s
+PASS  no unexpected silences over 0.7 s
+PASS  loudness -15.9 LUFS integrated (target -16)
+PASS  true peak -0.8 dBFS (at most -0.3, so the AAC encode doesn't clip)
+PASS  every speaker audible: clip medians -19.3 to -15.3 LUFS

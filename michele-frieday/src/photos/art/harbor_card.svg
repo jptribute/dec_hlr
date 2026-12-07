@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+ <defs>
+  <pattern id="rope" width="14" height="8" patternUnits="userSpaceOnUse"><path d="M0 8 L7 0 M7 8 L14 0" stroke="#c9a45c" stroke-width="2.2"/></pattern>
+  <g id="knot" fill="none" stroke="#c9a45c" stroke-width="3"><circle cx="0" cy="0" r="16"/><circle cx="14" cy="14" r="11"/><path d="M-6 -6 q 20 4 22 22"/></g>
+ </defs>
+ <g opacity="0.9">
+  <rect x="44" y="40" width="1832" height="8" fill="url(#rope)"/>
+  <rect x="44" y="1032" width="1832" height="8" fill="url(#rope)"/>
+  <rect x="40" y="44" width="8" height="992" fill="url(#rope)" transform="rotate(0)"/>
+  <rect x="1872" y="44" width="8" height="992" fill="url(#rope)"/>
+  <use href="#knot" x="58" y="56"/><use href="#knot" x="1862" y="56" transform="scale(-1 1) translate(-3724 0)"/>
+  <use href="#knot" x="58" y="1024" transform="scale(1 -1) translate(0 -2048)"/><use href="#knot" x="1862" y="1024" transform="rotate(180 1862 1024)"/>
+ </g>
+<g fill="none" stroke="#c9a45c" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" transform="translate(1610 640)">
+  <path d="M90 0 L90 300" stroke-width="3"/>
+  <path d="M86 20 L10 270 L86 270 Z" stroke-width="2"/>
+  <path d="M96 40 L190 270 L96 270 Z" stroke-width="2"/>
+  <path d="M96 10 L210 280" stroke-width="1.2"/>
+  <path d="M-20 290 L230 290 L205 330 L10 330 Z" stroke-width="2.5"/>
+  <path d="M0 308 L218 308" stroke-width="1.2"/>
+  <g stroke-width="1.4" opacity="0.6"><path d="M-60 350 q 30 -8 60 0 t 60 0 t 60 0 t 60 0 t 60 0"/><path d="M-30 368 q 30 -8 60 0 t 60 0 t 60 0 t 60 0"/><path d="M10 384 q 30 -8 60 0 t 60 0 t 60 0"/></g>
+ </g>
+</svg>

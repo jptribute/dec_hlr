@@ -1,0 +1,19 @@
+{
+  "name": "tribute-highlight-reel-graphics",
+  "private": true,
+  "type": "module",
+  "description": "Remotion graphics for Claude-made highlight reels (title, section cards, note, end card, name labels). See ../SKILL.md.",
+  "scripts": {
+    "render": "node render.mjs",
+    "studio": "remotion studio src/index.ts"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.424",
+    "@remotion/cli": "4.0.424",
+    "@remotion/google-fonts": "4.0.424",
+    "@remotion/renderer": "4.0.424",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.424"
+  }
+}

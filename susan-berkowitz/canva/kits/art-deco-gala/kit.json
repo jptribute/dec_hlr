@@ -1,0 +1,127 @@
+{
+ "canvas": [
+  1920,
+  1080
+ ],
+ "pieces": [
+  {
+   "n": 1,
+   "file": "kits/art-deco-gala/01.png",
+   "width": 817,
+   "height": 816,
+   "box": null,
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": true,
+   "transparentShare": 0.0,
+   "fullBleed": false
+  },
+  {
+   "n": 2,
+   "file": "kits/art-deco-gala/02.png",
+   "width": 1024,
+   "height": 1024,
+   "box": null,
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": true,
+   "transparentShare": 0.0,
+   "fullBleed": false
+  },
+  {
+   "n": 3,
+   "file": "kits/art-deco-gala/03.png",
+   "width": 1306,
+   "height": 675,
+   "box": {
+    "left": 183,
+    "top": 142,
+    "width": 1555,
+    "height": 804
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.74,
+   "fullBleed": false
+  },
+  {
+   "n": 4,
+   "file": "kits/art-deco-gala/04.png",
+   "width": 292,
+   "height": 419,
+   "box": {
+    "left": 1305,
+    "top": 504,
+    "width": 186,
+    "height": 267
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.57,
+   "fullBleed": false
+  },
+  {
+   "n": 5,
+   "file": "kits/art-deco-gala/05.png",
+   "width": 279,
+   "height": 454,
+   "box": {
+    "left": 440,
+    "top": 467,
+    "width": 192,
+    "height": 312
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.65,
+   "fullBleed": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "80 YEARS OF ELEGANCE",
+   "left": 374,
+   "top": 297,
+   "width": 1171,
+   "height": 537,
+   "inGroup": false,
+   "fontFamily": "TAN Harmoni",
+   "fontSizePx": 286,
+   "color": "#1E5147"
+  },
+  {
+   "text": "A Birthday Video Tribute",
+   "left": 671,
+   "top": 819,
+   "width": 578,
+   "height": 56,
+   "inGroup": false,
+   "fontFamily": "Loubag",
+   "fontSizePx": 43,
+   "color": "#D1AB59"
+  },
+  {
+   "text": "A TRIBUTE TO",
+   "left": 608,
+   "top": 180,
+   "width": 705,
+   "height": 85,
+   "inGroup": false,
+   "fontFamily": "Loubag",
+   "fontSizePx": 64,
+   "color": "#D1AB59"
+  }
+ ],
+ "label": "Art Deco Gala",
+ "slug": "art-deco-gala",
+ "brief": "Classy and simple 80th birthday art on solid black: fine metallic gold (#D4AF37) Art Deco line work only: fan motifs in the four corners, thin double rules, a stepped Art Deco frame border, a large outlined gold Art Deco numeral 80. Lots of negative space, black and gold with a touch of champagne (#F3E3B5). No photos, no balloons, no text other than the 80.",
+ "canvaDesignId": "DAHcrUEZKwY"
+}

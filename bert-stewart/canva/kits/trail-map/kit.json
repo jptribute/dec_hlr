@@ -1,0 +1,141 @@
+{
+ "canvas": [
+  1920,
+  1080
+ ],
+ "pieces": [
+  {
+   "n": 1,
+   "file": "kits/trail-map/01.png",
+   "width": 1376,
+   "height": 768,
+   "box": {
+    "left": 0,
+    "top": 0,
+    "width": 1920,
+    "height": 1080
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.0,
+   "fullBleed": true
+  },
+  {
+   "n": 2,
+   "file": "kits/trail-map/02.png",
+   "width": 1143,
+   "height": 58,
+   "box": {
+    "left": -303,
+    "top": 791,
+    "width": 1448,
+    "height": 72
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.64,
+   "fullBleed": false
+  },
+  {
+   "n": 3,
+   "file": "kits/trail-map/03.png",
+   "width": 164,
+   "height": 163,
+   "box": {
+    "left": 1612,
+    "top": 874,
+    "width": 84,
+    "height": 84
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.2,
+   "fullBleed": false
+  },
+  {
+   "n": 4,
+   "file": "kits/trail-map/04.png",
+   "width": 267,
+   "height": 164,
+   "box": {
+    "left": 79,
+    "top": 66,
+    "width": 162,
+    "height": 100
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.46,
+   "fullBleed": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "A VIDEO TRIBUTE",
+   "left": 108,
+   "top": 450,
+   "width": 948,
+   "height": 57,
+   "inGroup": false,
+   "fontFamily": "Roboto Bold",
+   "fontSizePx": 53,
+   "color": "#873A00"
+  },
+  {
+   "text": "JUNE 2030",
+   "left": 1672,
+   "top": 88,
+   "width": 180,
+   "height": 20,
+   "inGroup": false,
+   "fontFamily": "Roboto Bold",
+   "fontSizePx": 18,
+   "color": "#000000"
+  },
+  {
+   "text": "Honoring a Life of Adventure",
+   "left": 241,
+   "top": 808,
+   "width": 383,
+   "height": 19,
+   "inGroup": false,
+   "fontFamily": "Roboto Bold",
+   "fontSizePx": 17,
+   "color": "#000000"
+  },
+  {
+   "text": "IN MEMORIAM",
+   "left": 123,
+   "top": 631,
+   "width": 405,
+   "height": 28,
+   "inGroup": false,
+   "fontFamily": "Roboto",
+   "fontSizePx": 21,
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "A TRAIL WELL WALKED",
+   "left": 108,
+   "top": 275,
+   "width": 571,
+   "height": 184,
+   "inGroup": false,
+   "fontFamily": "Roboto Bold",
+   "fontSizePx": 85,
+   "color": "#000000"
+  }
+ ],
+ "label": "Trail Map",
+ "slug": "trail-map",
+ "brief": "Classy minimal art: very fine slate-navy #22324A topographic contour lines in the top-right corner only, a thin dashed orange #E4572E hiking trail line curving across the lower third ending in a small trail-marker dot, off-white paper #F7F5F0 field; lots of empty space, no illustrations, no words.",
+ "canvaDesignId": "DAHdALdvln4"
+}

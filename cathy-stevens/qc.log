@@ -1,0 +1,10 @@
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 3:53.60 (target 3:30.00 to 4:00.00)
+PASS  everyone appears: 11 of 11
+PASS  no black frames over 0.6 s
+PASS  no unexpected silences over 0.7 s
+PASS  loudness -16.0 LUFS integrated (target -16)
+PASS  true peak -0.5 dBFS (at most -0.3, so the AAC encode doesn't clip)
+FAIL  every speaker audible: clip medians -21.8 to -15.2 LUFS; quiet: ['Greg at 0:19.72 (-20.3); add a gainTrim for v07', 'Bryan Black at 0:25.72 (-21.8); add a gainTrim for v12', 'Ian Stevens at 3:02.16 (-20.5); add a gainTrim for v04']
+
+QC FAILED (1)

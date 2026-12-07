@@ -1,0 +1,258 @@
+{
+ "canvas": [
+  1920,
+  1080
+ ],
+ "pieces": [
+  {
+   "n": 1,
+   "file": "kits/sixty-and-sparkling/01.png",
+   "width": 1376,
+   "height": 768,
+   "box": {
+    "left": 0,
+    "top": 0,
+    "width": 1920,
+    "height": 1080
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.0,
+   "fullBleed": true
+  },
+  {
+   "n": 2,
+   "file": "kits/sixty-and-sparkling/02.png",
+   "width": 314,
+   "height": 300,
+   "box": {
+    "left": 203,
+    "top": 640,
+    "width": 234,
+    "height": 224
+   },
+   "rotation": -145.1,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.35,
+   "fullBleed": false
+  },
+  {
+   "n": 3,
+   "file": "kits/sixty-and-sparkling/03.png",
+   "width": 562,
+   "height": 721,
+   "box": {
+    "left": 110,
+    "top": 263,
+    "width": 475,
+    "height": 610
+   },
+   "rotation": -8.6,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.66,
+   "fullBleed": false
+  },
+  {
+   "n": 4,
+   "file": "kits/sixty-and-sparkling/04.png",
+   "width": 698,
+   "height": 727,
+   "box": {
+    "left": 147,
+    "top": 692,
+    "width": 662,
+    "height": 690
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.83,
+   "fullBleed": false
+  },
+  {
+   "n": 5,
+   "file": "kits/sixty-and-sparkling/05.png",
+   "width": 863,
+   "height": 818,
+   "box": {
+    "left": 1109,
+    "top": 8,
+    "width": 928,
+    "height": 879
+   },
+   "rotation": -14.8,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.73,
+   "fullBleed": false
+  },
+  {
+   "n": 6,
+   "file": "kits/sixty-and-sparkling/06.png",
+   "width": 1101,
+   "height": 358,
+   "box": {
+    "left": 1134,
+    "top": -125,
+    "width": 950,
+    "height": 308
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.55,
+   "fullBleed": false
+  },
+  {
+   "n": 7,
+   "file": "kits/sixty-and-sparkling/07.png",
+   "width": 797,
+   "height": 709,
+   "box": {
+    "left": 1220,
+    "top": 10,
+    "width": 1144,
+    "height": 1018
+   },
+   "rotation": -48.6,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.69,
+   "fullBleed": false
+  },
+  {
+   "n": 8,
+   "file": "kits/sixty-and-sparkling/08.png",
+   "width": 554,
+   "height": 549,
+   "box": {
+    "left": 1380,
+    "top": 200,
+    "width": 398,
+    "height": 394
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.39,
+   "fullBleed": false
+  },
+  {
+   "n": 9,
+   "file": "kits/sixty-and-sparkling/09.png",
+   "width": 1376,
+   "height": 768,
+   "box": null,
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": true,
+   "transparentShare": 0.0,
+   "fullBleed": false
+  },
+  {
+   "n": 10,
+   "file": "kits/sixty-and-sparkling/10.png",
+   "width": 438,
+   "height": 406,
+   "box": {
+    "left": 127,
+    "top": 809,
+    "width": 290,
+    "height": 269
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.3,
+   "fullBleed": false
+  },
+  {
+   "n": 11,
+   "file": "kits/sixty-and-sparkling/11.png",
+   "width": 619,
+   "height": 433,
+   "box": {
+    "left": -63,
+    "top": -137,
+    "width": 460,
+    "height": 321
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.59,
+   "fullBleed": false
+  },
+  {
+   "n": 12,
+   "file": "kits/sixty-and-sparkling/12.png",
+   "width": 1094,
+   "height": 686,
+   "box": {
+    "left": -442,
+    "top": -27,
+    "width": 994,
+    "height": 622
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.68,
+   "fullBleed": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "A TRIBUTE TO REMEMBER",
+   "left": 63,
+   "top": 108,
+   "width": 1305,
+   "height": 210,
+   "inGroup": false,
+   "fontFamily": "Fry's Baskerville",
+   "fontSizePx": 115,
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "Celebrating a life beautifully lived, and the cherished moments that will live on in our hearts forever.",
+   "left": 63,
+   "top": 324,
+   "width": 958,
+   "height": 83,
+   "inGroup": false,
+   "fontFamily": "Helvetica World",
+   "fontSizePx": 30,
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "forever",
+   "left": 533,
+   "top": 138,
+   "width": 362,
+   "height": 220,
+   "inGroup": false,
+   "fontFamily": "Sloop Script Pro",
+   "fontSizePx": 163,
+   "color": "#FFFFFF"
+  }
+ ],
+ "label": "Sixty and Sparkling",
+ "slug": "sixty-and-sparkling",
+ "brief": "Dark festive art on deep aubergine (#2a1630): gentle falling gold confetti and fine gold sparkles (#d8b25a) concentrated near the top edge and corners, and a thin gold circular frame. Glamorous and tasteful; no balloons, no words.",
+ "canvaDesignId": "DAHcric3YlM"
+}

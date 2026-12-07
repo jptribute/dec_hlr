@@ -1,0 +1,188 @@
+{
+ "canvas": [
+  1920,
+  1080
+ ],
+ "pieces": [
+  {
+   "n": 1,
+   "file": "kits/campfire-night/01.png",
+   "width": 980,
+   "height": 503,
+   "box": {
+    "left": -135,
+    "top": 8,
+    "width": 740,
+    "height": 380
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.67,
+   "fullBleed": false
+  },
+  {
+   "n": 2,
+   "file": "kits/campfire-night/02.png",
+   "width": 743,
+   "height": 922,
+   "box": null,
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": true,
+   "transparentShare": 0.0,
+   "fullBleed": false
+  },
+  {
+   "n": 3,
+   "file": "kits/campfire-night/03.png",
+   "width": 963,
+   "height": 557,
+   "box": {
+    "left": 1095,
+    "top": 619,
+    "width": 847,
+    "height": 489
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.67,
+   "fullBleed": false
+  },
+  {
+   "n": 4,
+   "file": "kits/campfire-night/04.png",
+   "width": 461,
+   "height": 826,
+   "box": null,
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": true,
+   "transparentShare": 0.0,
+   "fullBleed": false
+  },
+  {
+   "n": 5,
+   "file": "kits/campfire-night/05.png",
+   "width": 202,
+   "height": 386,
+   "box": {
+    "left": 851,
+    "top": 155,
+    "width": 146,
+    "height": 279
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.33,
+   "fullBleed": false
+  },
+  {
+   "n": 6,
+   "file": "kits/campfire-night/06.png",
+   "width": 635,
+   "height": 330,
+   "box": {
+    "left": 1444,
+    "top": 758,
+    "width": 492,
+    "height": 255
+   },
+   "rotation": -8.5,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.34,
+   "fullBleed": false
+  },
+  {
+   "n": 7,
+   "file": "kits/campfire-night/07.png",
+   "width": 260,
+   "height": 247,
+   "box": {
+    "left": 1582,
+    "top": 140,
+    "width": 174,
+    "height": 165
+   },
+   "rotation": 77.9,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.58,
+   "fullBleed": false
+  },
+  {
+   "n": 8,
+   "file": "kits/campfire-night/08.png",
+   "width": 122,
+   "height": 118,
+   "box": {
+    "left": 1264,
+    "top": 185,
+    "width": 78,
+    "height": 76
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.56,
+   "fullBleed": false
+  },
+  {
+   "n": 9,
+   "file": "kits/campfire-night/09.png",
+   "width": 116,
+   "height": 136,
+   "box": {
+    "left": 313,
+    "top": 894,
+    "width": 70,
+    "height": 82
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.74,
+   "fullBleed": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Campfire Night",
+   "left": 1050,
+   "top": 339,
+   "width": 796,
+   "height": 173,
+   "inGroup": false,
+   "fontFamily": "Berthold Block",
+   "fontSizePx": 146,
+   "color": "#FFE8AB"
+  },
+  {
+   "text": "A Video Tribute",
+   "left": 1188,
+   "top": 597,
+   "width": 473,
+   "height": 52,
+   "inGroup": false,
+   "fontFamily": "Hero",
+   "fontSizePx": 44,
+   "color": "#FFE8AB"
+  }
+ ],
+ "label": "Campfire Night",
+ "slug": "campfire-night",
+ "brief": "Dark night-sky art: deep midnight blue #0F1B33 field fading to #1E3358, scattered small white and warm stars, a dark ridge of pine-tree silhouettes along the bottom edge, a small campfire with ember amber #F2A541 and orange #E2622E glow at bottom right; cozy, magical, no words.",
+ "canvaDesignId": "DAHdAJ-555U"
+}

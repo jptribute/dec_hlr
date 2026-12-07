@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/jonnatan/Documents/tribute_dev/tribute/.agents/skills/tribute-highlight-reel/scripts/mix.py", line 79, in <module>
+    starts = [mstart] + [by_id[tr['from']]['a'] for tr in tracks[1:]]
+                         ~~~~~^^^^^^^^^^^^
+KeyError: 'closing'

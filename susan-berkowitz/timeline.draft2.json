@@ -1,0 +1,1090 @@
+{
+ "schema": "tribute-hlr-timeline",
+ "version": 1,
+ "tributeId": 431834,
+ "occasion": "Birthday Tribute for Susan Berkowitz",
+ "recipient": "Susan Berkowitz",
+ "fps": 25,
+ "width": 1920,
+ "height": 1080,
+ "durationSec": 289.5,
+ "durationInFrames": 7238,
+ "design": {
+  "mode": "dark",
+  "direction": "Opening night marquee (Canva connector A, DAHcrGY71Yc; rebuilt in code): black stage, gold light-bulb marquee frame with chasing bulbs, soft gold spotlight beams and drifting sparkles, the concierge's gold (#F3D27A) Playfair Display name with Montserrat tracked caps; framed portrait with slow push-in",
+  "palette": {
+   "bg": "#0b0906",
+   "bgDeep": "#000000",
+   "text": "#f3d27a",
+   "accent": "#d4af37",
+   "highlight": "#f3d27a",
+   "muted": "#f2e6c8"
+  },
+  "fonts": {
+   "display": "Playfair Display",
+   "body": "Montserrat"
+  },
+  "nameLabel": {
+   "position": "bottom-left",
+   "inSec": 0.25,
+   "outSec": 3.6
+  }
+ },
+ "sections": [
+  {
+   "id": "intro",
+   "title": "Intro hellos",
+   "start": 12.0,
+   "end": 14.32
+  },
+  {
+   "id": "s1",
+   "title": "Part I: What you mean to us",
+   "start": 14.32,
+   "end": 118.68
+  },
+  {
+   "id": "s2",
+   "title": "Part II: Favorite memories",
+   "start": 118.68,
+   "end": 200.24
+  },
+  {
+   "id": "closing",
+   "title": "Part III: Here's to 80",
+   "start": 200.24,
+   "end": 289.5
+  }
+ ],
+ "items": [
+  {
+   "type": "sting",
+   "id": "sting_intro",
+   "src": "tribute_intro_jingle_video_7s.mp4",
+   "start": 0.0,
+   "duration": 7.0,
+   "section": "open"
+  },
+  {
+   "type": "slide",
+   "id": "title",
+   "start": 7.0,
+   "duration": 5.0,
+   "section": "open",
+   "props": {
+    "kind": "stage_title",
+    "variant": "marquee",
+    "kicker": "Celebrating the 80th birthday of",
+    "name_lines": [
+     "Susan",
+     "Berkowitz"
+    ],
+    "subline": "You're the star of the show",
+    "photo": "p134.jpg"
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c02",
+   "video": "v09",
+   "videoId": "8189857",
+   "submitter": "Elisa",
+   "label": "Harvey",
+   "src": "https://tribute-production-encode.b-cdn.net/35/6b9466cb2e41e3993a9d41e4a1d403/IMG_9519.mp4",
+   "trimStart": 0.0,
+   "trimEnd": 2.32,
+   "start": 12.0,
+   "duration": 2.32,
+   "text": "Happy birthday, darling Susan.",
+   "section": "intro",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -24.3,
+    "clipLufs": -26.0,
+    "targetLufs": -16.0,
+    "gainDb": 11.5,
+    "trimDb": 1.5,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "slide",
+   "id": "s1",
+   "start": 14.32,
+   "duration": 4.0,
+   "section": "s1",
+   "props": {
+    "kind": "stage_card",
+    "numeral": "I",
+    "kicker": "Part one",
+    "title": "What you mean to us"
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c04",
+   "video": "v09",
+   "videoId": "8189857",
+   "submitter": "Elisa",
+   "label": "Harvey",
+   "src": "https://tribute-production-encode.b-cdn.net/35/6b9466cb2e41e3993a9d41e4a1d403/IMG_9519.mp4",
+   "trimStart": 2.56,
+   "trimEnd": 29.44,
+   "start": 18.32,
+   "duration": 26.88,
+   "text": "We first met in the summer of nineteen sixty. I was 15, and you were just 14. It was at the corner of Glendale And Bustleton Avenue. I'll never forget it. You were wearing your red short shorts and a black and white tank top. Now sixty six years later and married over sixty years, it's time to wish my beautiful sweet Sue a very happy, happy birthday.",
+   "section": "s1",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -24.3,
+    "clipLufs": -24.9,
+    "targetLufs": -16.0,
+    "gainDb": 10.4,
+    "trimDb": 1.5,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c05",
+   "video": "v23",
+   "videoId": "8171122",
+   "submitter": "",
+   "label": "David",
+   "src": "https://tribute-production-encode.b-cdn.net/87/171b252e4b4decab0bf1c6adc2f9e9/IMG_9271.mp4",
+   "trimStart": 3.44,
+   "trimEnd": 13.68,
+   "start": 45.2,
+   "duration": 10.24,
+   "text": "You are the most caring, loving, nurturing mother one could ask for. So I wanna thank you for bringing me into this world,",
+   "section": "s1",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -21.9,
+    "clipLufs": -23.9,
+    "targetLufs": -16.0,
+    "gainDb": 7.9,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c06",
+   "video": "v33",
+   "videoId": "8161513",
+   "submitter": "Elisa",
+   "label": "Elisa",
+   "src": "https://tribute-production-encode.b-cdn.net/17/02898e30834c04919b6e33648ad693/recording-1792350327900.mp4",
+   "trimStart": 12.12,
+   "trimEnd": 18.96,
+   "start": 55.44,
+   "duration": 6.84,
+   "text": "You were always my rock and caregiver through my hardest days, and you've been my constant confidence through it all.",
+   "section": "s1",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": true,
+   "fit": "full",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -22.6,
+    "clipLufs": -24.2,
+    "targetLufs": -16.0,
+    "gainDb": 8.2,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c07",
+   "video": "v12",
+   "videoId": "8186640",
+   "submitter": "",
+   "label": "Elisa",
+   "src": "https://tribute-production-encode.b-cdn.net/68/51942269be40f8bc57d326d6601916/recording-1794767598987.mp4",
+   "trimStart": 10.4,
+   "trimEnd": 19.24,
+   "start": 62.28,
+   "duration": 8.84,
+   "text": "There's no one that's harder working, more determined, persistent, and dedicated than you are.",
+   "section": "s1",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": false,
+   "fit": "full",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -22.6,
+    "clipLufs": -23.6,
+    "targetLufs": -16.0,
+    "gainDb": 7.6,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c08",
+   "video": "v20",
+   "videoId": "8174131",
+   "submitter": "Jenifer Bowers",
+   "label": "Jen Bowers",
+   "src": "https://tribute-production-encode.b-cdn.net/3c/67e2efd848460cbdeb5eef0e8e16be/IMG_1478.mp4",
+   "trimStart": 1.36,
+   "trimEnd": 19.48,
+   "start": 71.12,
+   "duration": 18.12,
+   "text": "Mom, when I close my eyes and I think of you, I see your beautiful face, your beautiful smile, and you're like a ray of sunshine and warmth that fills my body and soul. I am so blessed to call you my mom.",
+   "section": "s1",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -29.5,
+    "clipLufs": -30.3,
+    "targetLufs": -16.0,
+    "gainDb": 15.8,
+    "trimDb": 1.5,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c09",
+   "video": "v20",
+   "videoId": "8174131",
+   "submitter": "Jenifer Bowers",
+   "label": "Jen Bowers",
+   "src": "https://tribute-production-encode.b-cdn.net/3c/67e2efd848460cbdeb5eef0e8e16be/IMG_1478.mp4",
+   "trimStart": 38.76,
+   "trimEnd": 46.48,
+   "start": 89.24,
+   "duration": 7.72,
+   "text": "My role model, you are so strong both mentally and physically. You're so smart and tech savvy.",
+   "section": "s1",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -29.5,
+    "clipLufs": -30.1,
+    "targetLufs": -16.0,
+    "gainDb": 15.6,
+    "trimDb": 1.5,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c10",
+   "video": "v05",
+   "videoId": "8196532",
+   "submitter": "Lily Bowers",
+   "label": "Lily Bowers",
+   "src": "https://tribute-production-encode.b-cdn.net/2e/00016aab904776826523c0f971e81a/CFE275EB-4AD7-4F4D-AF4E-B3C57C77D092.mp4",
+   "trimStart": 0.08,
+   "trimEnd": 16.24,
+   "start": 96.96,
+   "duration": 16.16,
+   "text": "Happy birthday, mom mom. I hope you have the most amazing day today surrounded by love, and I hope you know how grateful I am to have you as my mom mom. And, also, I hope you know how loved, cared for, and appreciated you are.",
+   "section": "s1",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -28.5,
+    "clipLufs": -27.9,
+    "targetLufs": -16.0,
+    "gainDb": 11.9,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c11",
+   "video": "v19",
+   "videoId": "8174134",
+   "submitter": "Brielle",
+   "label": "Brielle",
+   "src": "https://tribute-production-encode.b-cdn.net/88/4f9895bbc7442987d6a2c5a5b02ae8/IMG_1484.mp4",
+   "trimStart": 7.2,
+   "trimEnd": 12.76,
+   "start": 113.12,
+   "duration": 5.56,
+   "text": "You're the best mom I could ever ask for, and I wouldn't choose anyone in any other kind of universe.",
+   "section": "s1",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -28.1,
+    "clipLufs": -30.3,
+    "targetLufs": -16.0,
+    "gainDb": 14.3,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "slide",
+   "id": "s2",
+   "start": 118.68,
+   "duration": 4.0,
+   "section": "s2",
+   "props": {
+    "kind": "stage_card",
+    "numeral": "II",
+    "kicker": "Part two",
+    "title": "Favorite memories"
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c13",
+   "video": "v09",
+   "videoId": "8189857",
+   "submitter": "Elisa",
+   "label": "Harvey",
+   "src": "https://tribute-production-encode.b-cdn.net/35/6b9466cb2e41e3993a9d41e4a1d403/IMG_9519.mp4",
+   "trimStart": 90.64,
+   "trimEnd": 99.48,
+   "start": 122.68,
+   "duration": 8.84,
+   "text": "You planned David's, Alisa, and Jennifer's bar and bat mitzvahs without much help from me. You were so organized",
+   "section": "s2",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -24.3,
+    "clipLufs": -22.8,
+    "targetLufs": -16.0,
+    "gainDb": 8.3,
+    "trimDb": 1.5,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c14",
+   "video": "v09",
+   "videoId": "8189857",
+   "submitter": "Elisa",
+   "label": "Harvey",
+   "src": "https://tribute-production-encode.b-cdn.net/35/6b9466cb2e41e3993a9d41e4a1d403/IMG_9519.mp4",
+   "trimStart": 111.6,
+   "trimEnd": 124.72,
+   "start": 131.52,
+   "duration": 13.12,
+   "text": "Even after moving to Florida where things didn't work out as I had planned, you were my rock and in spite of adversity, you never complained but remained determined to make things work.",
+   "section": "s2",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -24.3,
+    "clipLufs": -23.4,
+    "targetLufs": -16.0,
+    "gainDb": 8.9,
+    "trimDb": 1.5,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c15",
+   "video": "v23",
+   "videoId": "8171122",
+   "submitter": "",
+   "label": "David",
+   "src": "https://tribute-production-encode.b-cdn.net/87/171b252e4b4decab0bf1c6adc2f9e9/IMG_9271.mp4",
+   "trimStart": 32.72,
+   "trimEnd": 46.12,
+   "start": 144.64,
+   "duration": 13.4,
+   "text": "And then you finally let me leave the nest, and you moved about two miles away, so we're always close. We get to share every Sunday breakfast together, almost every breakfast, which I cherish.",
+   "section": "s2",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -21.9,
+    "clipLufs": -20.9,
+    "targetLufs": -16.0,
+    "gainDb": 4.9,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c16",
+   "video": "v33",
+   "videoId": "8161513",
+   "submitter": "Elisa",
+   "label": "Elisa",
+   "src": "https://tribute-production-encode.b-cdn.net/17/02898e30834c04919b6e33648ad693/recording-1792350327900.mp4",
+   "trimStart": 19.32,
+   "trimEnd": 33.64,
+   "start": 158.04,
+   "duration": 14.32,
+   "text": "Also, our unforgettable travel adventures, I will always hold near and dear to my heart and think about and laugh about, have you seen my daughter? Or trying to sell me for a very few camels when I definitely deserved more.",
+   "section": "s2",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": false,
+   "fit": "full",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -22.6,
+    "clipLufs": -22.3,
+    "targetLufs": -16.0,
+    "gainDb": 6.3,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c17",
+   "video": "v05",
+   "videoId": "8196532",
+   "submitter": "Lily Bowers",
+   "label": "Lily Bowers",
+   "src": "https://tribute-production-encode.b-cdn.net/2e/00016aab904776826523c0f971e81a/CFE275EB-4AD7-4F4D-AF4E-B3C57C77D092.mp4",
+   "trimStart": 16.2,
+   "trimEnd": 22.32,
+   "start": 172.36,
+   "duration": 6.12,
+   "text": "Thank you for always caring for, loving us, and supporting us.",
+   "section": "s2",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -28.5,
+    "clipLufs": -28.2,
+    "targetLufs": -16.0,
+    "gainDb": 12.2,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c18",
+   "video": "v19",
+   "videoId": "8174134",
+   "submitter": "Brielle",
+   "label": "Brielle",
+   "src": "https://tribute-production-encode.b-cdn.net/88/4f9895bbc7442987d6a2c5a5b02ae8/IMG_1484.mp4",
+   "trimStart": 13.8,
+   "trimEnd": 25.56,
+   "start": 178.48,
+   "duration": 11.76,
+   "text": "One of my favorite memories is when I was little, and I would come visit you in Florida. And I would be driving around in the little, like, orange car thing, and then... Or I would be, like, laying on the couch next to you, and you would go, Shayna Puddum.",
+   "section": "s2",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -28.1,
+    "clipLufs": -29.0,
+    "targetLufs": -16.0,
+    "gainDb": 13.0,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c19",
+   "video": "v31",
+   "videoId": "8161766",
+   "submitter": "Elisa",
+   "label": "Elisa",
+   "src": "https://tribute-production-encode.b-cdn.net/f9/d786e7d52f4de4b82336d0da52c976/IMG_0421.mp4",
+   "trimStart": 1.0,
+   "trimEnd": 6.0,
+   "start": 190.24,
+   "duration": 5.0,
+   "text": "",
+   "section": "s2",
+   "visualOnly": true,
+   "muted": true,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -35.5,
+    "clipLufs": -35.6,
+    "targetLufs": -16.0,
+    "gainDb": 0.0,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c20",
+   "video": "v24",
+   "videoId": "8167855",
+   "submitter": "Elisa",
+   "label": "Elisa",
+   "src": "https://tribute-production-encode.b-cdn.net/d8/86091be37942e4b13e2ba0776229e6/video_16012499964900-D5jGMFpT.mp4",
+   "trimStart": 3.0,
+   "trimEnd": 8.0,
+   "start": 195.24,
+   "duration": 5.0,
+   "text": "",
+   "section": "s2",
+   "visualOnly": true,
+   "muted": true,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -10.8,
+    "clipLufs": -10.6,
+    "targetLufs": -16.0,
+    "gainDb": 0.0,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "slide",
+   "id": "s3",
+   "start": 200.24,
+   "duration": 4.0,
+   "section": "closing",
+   "props": {
+    "kind": "stage_card",
+    "numeral": "III",
+    "kicker": "Part three",
+    "title": "Here's to 80"
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c22",
+   "video": "v09",
+   "videoId": "8189857",
+   "submitter": "Elisa",
+   "label": "Harvey",
+   "src": "https://tribute-production-encode.b-cdn.net/35/6b9466cb2e41e3993a9d41e4a1d403/IMG_9519.mp4",
+   "trimStart": 125.0,
+   "trimEnd": 138.68,
+   "start": 204.24,
+   "duration": 13.68,
+   "text": "From my high school cheerleader to the beautiful mother and wife, I say happy, happy birthday as I could have never succeeded without your encouragement and support. You're beautiful inside and out. I love you forever.",
+   "section": "closing",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -24.3,
+    "clipLufs": -24.9,
+    "targetLufs": -16.0,
+    "gainDb": 10.4,
+    "trimDb": 1.5,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c23",
+   "video": "v23",
+   "videoId": "8171122",
+   "submitter": "",
+   "label": "David",
+   "src": "https://tribute-production-encode.b-cdn.net/87/171b252e4b4decab0bf1c6adc2f9e9/IMG_9271.mp4",
+   "trimStart": 54.36,
+   "trimEnd": 59.28,
+   "start": 217.92,
+   "duration": 4.92,
+   "text": "Happy eightieth birthday, and I love you so very much.",
+   "section": "closing",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -21.9,
+    "clipLufs": -25.4,
+    "targetLufs": -16.0,
+    "gainDb": 9.4,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c24",
+   "video": "v33",
+   "videoId": "8161513",
+   "submitter": "Elisa",
+   "label": "Elisa",
+   "src": "https://tribute-production-encode.b-cdn.net/17/02898e30834c04919b6e33648ad693/recording-1792350327900.mp4",
+   "trimStart": 39.72,
+   "trimEnd": 43.96,
+   "start": 222.84,
+   "duration": 4.24,
+   "text": "I'm grateful for your love and support. Happy birthday. I love you.",
+   "section": "closing",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": false,
+   "fit": "full",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -22.6,
+    "clipLufs": -23.6,
+    "targetLufs": -16.0,
+    "gainDb": 7.6,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c25",
+   "video": "v20",
+   "videoId": "8174131",
+   "submitter": "Jenifer Bowers",
+   "label": "Jen Bowers",
+   "src": "https://tribute-production-encode.b-cdn.net/3c/67e2efd848460cbdeb5eef0e8e16be/IMG_1478.mp4",
+   "trimStart": 126.08,
+   "trimEnd": 136.92,
+   "start": 227.08,
+   "duration": 10.84,
+   "text": "I can't wait to celebrate with you, in person in December, and celebrate amazing, wonderful you. I love you, mama.",
+   "section": "closing",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -29.5,
+    "clipLufs": -29.5,
+    "targetLufs": -16.0,
+    "gainDb": 15.0,
+    "trimDb": 1.5,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c26",
+   "video": "v21",
+   "videoId": "8173870",
+   "submitter": "Elisab",
+   "label": "David & Rozi",
+   "src": "https://tribute-production-encode.b-cdn.net/67/a1d8047a3242a88197c6fb6a017429/IMG_9291.mp4",
+   "trimStart": 0.32,
+   "trimEnd": 6.8,
+   "start": 237.92,
+   "duration": 6.48,
+   "text": "Happy eightieth birthday, mom. Susan, we love you so much. Thank you.",
+   "section": "closing",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -17.4,
+    "clipLufs": -17.4,
+    "targetLufs": -16.0,
+    "gainDb": 1.4,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c27",
+   "video": "v05",
+   "videoId": "8196532",
+   "submitter": "Lily Bowers",
+   "label": "Lily Bowers",
+   "src": "https://tribute-production-encode.b-cdn.net/2e/00016aab904776826523c0f971e81a/CFE275EB-4AD7-4F4D-AF4E-B3C57C77D092.mp4",
+   "trimStart": 23.0,
+   "trimEnd": 31.84,
+   "start": 244.4,
+   "duration": 8.84,
+   "text": "And I'm sad I can't be there to celebrate with you today, but I will see you in almost two weeks. Happy birthday. Love you.",
+   "section": "closing",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -28.5,
+    "clipLufs": -29.5,
+    "targetLufs": -16.0,
+    "gainDb": 13.5,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c28",
+   "video": "v19",
+   "videoId": "8174134",
+   "submitter": "Brielle",
+   "label": "Brielle",
+   "src": "https://tribute-production-encode.b-cdn.net/88/4f9895bbc7442987d6a2c5a5b02ae8/IMG_1484.mp4",
+   "trimStart": 35.24,
+   "trimEnd": 38.72,
+   "start": 253.24,
+   "duration": 3.48,
+   "text": "Anyways, happy eightieth birthday. I love you so much.",
+   "section": "closing",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": false,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -28.1,
+    "clipLufs": -29.8,
+    "targetLufs": -16.0,
+    "gainDb": 13.8,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "clip",
+   "id": "c29",
+   "video": "v26",
+   "videoId": "8167249",
+   "submitter": "Karol Berkowitz",
+   "label": "Karol Berkowitz",
+   "src": "https://tribute-production-encode.b-cdn.net/f7/d5dc9e22104b5eb196f5ae7e4cf0ef/IMG_7899.mp4",
+   "trimStart": 2.4,
+   "trimEnd": 21.68,
+   "start": 256.72,
+   "duration": 19.28,
+   "text": "I met you when I was seven years old. My impression of you has not changed. You are still still as beautiful as you were inside and out. Happy birthday, sweet Sue. 80 never looked better.",
+   "section": "closing",
+   "visualOnly": false,
+   "muted": false,
+   "showNameLabel": true,
+   "fit": "blurfill",
+   "crop": null,
+   "audio": {
+    "sourceLufs": -26.0,
+    "clipLufs": -25.9,
+    "targetLufs": -16.0,
+    "gainDb": 9.9,
+    "trimDb": 0,
+    "highpassHz": 70,
+    "limiter": 0.89,
+    "fadeInMs": 50,
+    "fadeOutMs": 140
+   }
+  },
+  {
+   "type": "slide",
+   "id": "end",
+   "start": 276.0,
+   "duration": 3.5,
+   "section": "closing",
+   "props": {
+    "kind": "stage_end",
+    "line1": "Happy 80th birthday",
+    "line2": "We love you, Susan"
+   }
+  },
+  {
+   "type": "sting",
+   "id": "sting_outro",
+   "src": "tribute_outro_jingle_video_10s.mp4",
+   "start": 279.5,
+   "duration": 10.0,
+   "section": "closing"
+  }
+ ],
+ "music": {
+  "tracks": [
+   {
+    "file": "Golden_Days_128k.mp3",
+    "title": "Golden Days"
+   },
+   {
+    "file": "212_full_hello-sunshine_0191.mp3",
+    "title": "Hello Sunshine",
+    "from": "s2"
+   },
+   {
+    "file": "116_full_where-we-go-2_0152.mp3",
+    "title": "Where We Go",
+    "from": "s3"
+   }
+  ],
+  "openLufs": -18,
+  "duckDb": -19,
+  "rampDownSec": 0.6,
+  "rampUpSec": 0.7,
+  "crossfadeSec": 2.5,
+  "masterLimiter": 0.89,
+  "targetLufs": -16,
+  "endAt": null,
+  "resumeAt": null
+ },
+ "unusedSubmissions": [
+  {
+   "video": "v01",
+   "videoId": "8200399",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v02",
+   "videoId": "8199181",
+   "reason": "Silent bonfire clip; editor chose to leave it out"
+  },
+  {
+   "video": "v03",
+   "videoId": "8198393",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v04",
+   "videoId": "8197988",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v06",
+   "videoId": "8196444",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v07",
+   "videoId": "8195334",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v08",
+   "videoId": "8191670",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v10",
+   "videoId": "8189058",
+   "reason": "Party dance-floor clip; editor chose to leave it out"
+  },
+  {
+   "video": "v11",
+   "videoId": "8188601",
+   "reason": "Exact duplicate of v09"
+  },
+  {
+   "video": "v13",
+   "videoId": "8177163",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v14",
+   "videoId": "8176746",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v15",
+   "videoId": "8176635",
+   "reason": "Silent gamelan performance; editor chose to leave it out"
+  },
+  {
+   "video": "v16",
+   "videoId": "8175929",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v17",
+   "videoId": "8175922",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v18",
+   "videoId": "8175174",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v22",
+   "videoId": "8171761",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v25",
+   "videoId": "8167475",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v27",
+   "videoId": "8165745",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v28",
+   "videoId": "8165744",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v29",
+   "videoId": "8165743",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v30",
+   "videoId": "8165724",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v32",
+   "videoId": "8161763",
+   "reason": "Party dance clip; editor chose to leave it out"
+  },
+  {
+   "video": "v34",
+   "videoId": "8161287",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v35",
+   "videoId": "8155087",
+   "reason": "Exact duplicate of v34 (Elise)"
+  },
+  {
+   "video": "v36",
+   "videoId": "8152463",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v37",
+   "videoId": "8147670",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v38",
+   "videoId": "8147652",
+   "reason": "Customer, draft 1 notes: immediate family only"
+  },
+  {
+   "video": "v39",
+   "videoId": "8147556",
+   "reason": "Test recording (\"Testing, 1-2-3\")"
+  }
+ ]
+}

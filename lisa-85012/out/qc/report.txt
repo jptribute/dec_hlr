@@ -1,0 +1,10 @@
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 3:54.08 (target 3:10.00 to 4:00.00)
+PASS  everyone appears: 12 of 12
+NOTE  not used: v09 (8196067) Griffin's second take of the same jelly-bean story; v08 used instead
+NOTE  not used: v01 (8197546) Silent screen recording of JoAnne Papa's written letter; used as the message slide instead
+PASS  no black frames over 0.6 s
+PASS  no unexpected silences over 0.7 s
+PASS  loudness -16.0 LUFS integrated (target -16)
+PASS  true peak -0.7 dBFS (at most -0.3, so the AAC encode doesn't clip)
+PASS  every speaker audible: clip medians -19.2 to -14.9 LUFS

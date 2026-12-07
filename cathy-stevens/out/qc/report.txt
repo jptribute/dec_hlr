@@ -1,0 +1,8 @@
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 3:53.60 (target 3:30.00 to 4:00.00)
+PASS  everyone appears: 11 of 11
+PASS  no black frames over 0.6 s
+PASS  no unexpected silences over 0.7 s
+PASS  loudness -16.1 LUFS integrated (target -16)
+PASS  true peak -0.9 dBFS (at most -0.3, so the AAC encode doesn't clip)
+PASS  every speaker audible: clip medians -18.8 to -13.1 LUFS

@@ -1,0 +1,162 @@
+{
+ "canvas": [
+  1920,
+  1080
+ ],
+ "pieces": [
+  {
+   "n": 1,
+   "file": "kits/bethany-sunset/01.png",
+   "width": 816,
+   "height": 627,
+   "box": {
+    "left": 1287,
+    "top": 554,
+    "width": 664,
+    "height": 509
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.46,
+   "fullBleed": false
+  },
+  {
+   "n": 2,
+   "file": "kits/bethany-sunset/02.png",
+   "width": 1376,
+   "height": 334,
+   "box": {
+    "left": -421,
+    "top": 724,
+    "width": 1823,
+    "height": 442
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.65,
+   "fullBleed": false
+  },
+  {
+   "n": 3,
+   "file": "kits/bethany-sunset/03.png",
+   "width": 900,
+   "height": 466,
+   "box": {
+    "left": 0,
+    "top": 10,
+    "width": 436,
+    "height": 225
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.38,
+   "fullBleed": false
+  },
+  {
+   "n": 4,
+   "file": "kits/bethany-sunset/04.png",
+   "width": 451,
+   "height": 339,
+   "box": {
+    "left": 1550,
+    "top": 48,
+    "width": 331,
+    "height": 249
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.16,
+   "fullBleed": false
+  },
+  {
+   "n": 5,
+   "file": "kits/bethany-sunset/05.png",
+   "width": 835,
+   "height": 406,
+   "box": {
+    "left": 841,
+    "top": 10,
+    "width": 237,
+    "height": 115
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.32,
+   "fullBleed": false
+  },
+  {
+   "n": 6,
+   "file": "kits/bethany-sunset/06.png",
+   "width": 988,
+   "height": 465,
+   "box": {
+    "left": 1593,
+    "top": 241,
+    "width": 768,
+    "height": 361
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.82,
+   "fullBleed": false
+  },
+  {
+   "n": 7,
+   "file": "kits/bethany-sunset/07.png",
+   "width": 256,
+   "height": 254,
+   "box": {
+    "left": -26,
+    "top": 328,
+    "width": 199,
+    "height": 197
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.83,
+   "fullBleed": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "BETHANY SUNSET",
+   "left": 420,
+   "top": 293,
+   "width": 1081,
+   "height": 430,
+   "inGroup": false,
+   "fontFamily": "Londrina Solid",
+   "fontSizePx": 245,
+   "color": "#000000"
+  },
+  {
+   "text": "A Video Tribute",
+   "left": 538,
+   "top": 184,
+   "width": 844,
+   "height": 49,
+   "inGroup": false,
+   "fontFamily": "Garet",
+   "fontSizePx": 47,
+   "color": "#000000"
+  }
+ ],
+ "label": "Bethany Sunset",
+ "slug": "bethany-sunset",
+ "brief": "Light warm coastal art: a soft sunset sky wash from peach (#f6c7a1) to golden (#e8b04b), a low band of dune grass and a weathered wooden dune fence along the bottom edge, two or three soft gull silhouettes high on the right. Upscale, painterly, relaxed; keep the center open.",
+ "canvaDesignId": "DAHcrtpbbdc"
+}

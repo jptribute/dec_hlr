@@ -1,0 +1,116 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat,46,&H00FFFFFF,&H00FFFFFF,&H50000000,&H50000000,0,0,0,0,100,100,0.5,0,3,14,0,2,80,80,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:16.11,0:00:18.19,Cap,,0,0,0,,Happy birthday, darling Susan.
+Dialogue: 0,0:00:18.67,0:00:21.47,Cap,,0,0,0,,We first met in the summer of 1960.
+Dialogue: 0,0:00:21.71,0:00:24.51,Cap,,0,0,0,,I was 15, and you were just 14.
+Dialogue: 0,0:00:24.75,0:00:27.02,Cap,,0,0,0,,It was at the corner of Glendale and
+Dialogue: 0,0:00:26.99,0:00:28.35,Cap,,0,0,0,,Bustleton Avenue.
+Dialogue: 0,0:00:28.77,0:00:30.09,Cap,,0,0,0,,I'll never forget it.
+Dialogue: 0,0:00:30.05,0:00:33.84,Cap,,0,0,0,,You were wearing your red short shorts and a
+Dialogue: 0,0:00:33.81,0:00:35.66,Cap,,0,0,0,,black and white tank top.
+Dialogue: 0,0:00:35.98,0:00:39.28,Cap,,0,0,0,,Now sixty-six years later and married over
+Dialogue: 0,0:00:39.26,0:00:42.09,Cap,,0,0,0,,sixty years, it's time to wish my beautiful
+Dialogue: 0,0:00:42.06,0:00:45.33,Cap,,0,0,0,,sweet Sue a very happy, happy birthday.
+Dialogue: 0,0:00:45.55,0:00:49.23,Cap,,0,0,0,,You are the most caring, loving, nurturing
+Dialogue: 0,0:00:49.95,0:00:52.03,Cap,,0,0,0,,mother one could ask for.
+Dialogue: 0,0:00:52.03,0:00:54.54,Cap,,0,0,0,,So I wanna thank you for bringing me into
+Dialogue: 0,0:00:54.51,0:00:55.55,Cap,,0,0,0,,this world,
+Dialogue: 0,0:00:55.83,0:00:57.94,Cap,,0,0,0,,You were always my rock and caregiver
+Dialogue: 0,0:00:57.91,0:01:00.09,Cap,,0,0,0,,through my hardest days, and you've been my
+Dialogue: 0,0:01:00.07,0:01:02.38,Cap,,0,0,0,,constant confidante through it all.
+Dialogue: 0,0:01:02.63,0:01:03.43,Cap,,0,0,0,,Mom,
+Dialogue: 0,0:01:03.91,0:01:06.50,Cap,,0,0,0,,when I close my eyes and I think of you, I
+Dialogue: 0,0:01:06.47,0:01:08.74,Cap,,0,0,0,,see your beautiful face, your beautiful
+Dialogue: 0,0:01:08.71,0:01:09.51,Cap,,0,0,0,,smile,
+Dialogue: 0,0:01:10.79,0:01:13.75,Cap,,0,0,0,,and you're like a ray of sunshine
+Dialogue: 0,0:01:14.50,0:01:17.53,Cap,,0,0,0,,and warmth that fills my body and soul.
+Dialogue: 0,0:01:18.09,0:01:20.49,Cap,,0,0,0,,I am so blessed to call you my mom.
+Dialogue: 0,0:01:20.75,0:01:21.98,Cap,,0,0,0,,Happy birthday, Mom Mom.
+Dialogue: 0,0:01:21.95,0:01:24.46,Cap,,0,0,0,,I hope you have the most amazing day today
+Dialogue: 0,0:01:24.43,0:01:25.95,Cap,,0,0,0,,surrounded by love,
+Dialogue: 0,0:01:26.27,0:01:29.02,Cap,,0,0,0,,and I hope you know how grateful I am to
+Dialogue: 0,0:01:28.99,0:01:30.86,Cap,,0,0,0,,have you as my Mom Mom.
+Dialogue: 0,0:01:30.83,0:01:33.79,Cap,,0,0,0,,And, also, I hope you know how loved,
+Dialogue: 0,0:01:34.26,0:01:36.66,Cap,,0,0,0,,cared for, and appreciated you are.
+Dialogue: 0,0:01:36.91,0:01:38.86,Cap,,0,0,0,,You're the best mom I could ever ask for,
+Dialogue: 0,0:01:38.83,0:01:41.10,Cap,,0,0,0,,and I wouldn't choose anyone in any other
+Dialogue: 0,0:01:41.07,0:01:42.27,Cap,,0,0,0,,kind of universe.
+Dialogue: 0,0:01:42.47,0:01:44.98,Cap,,0,0,0,,There's no one that's harder working, more
+Dialogue: 0,0:01:44.95,0:01:45.75,Cap,,0,0,0,,determined,
+Dialogue: 0,0:01:46.34,0:01:47.14,Cap,,0,0,0,,persistent,
+Dialogue: 0,0:01:47.86,0:01:48.66,Cap,,0,0,0,,and
+Dialogue: 0,0:01:49.39,0:01:51.16,Cap,,0,0,0,,dedicated than you are.
+Dialogue: 0,0:01:51.34,0:01:54.50,Cap,,0,0,0,,My role model, you are so strong both
+Dialogue: 0,0:01:54.47,0:01:55.91,Cap,,0,0,0,,mentally and physically.
+Dialogue: 0,0:01:56.63,0:01:58.79,Cap,,0,0,0,,You're so smart and tech savvy.
+Dialogue: 0,0:02:03.05,0:02:05.77,Cap,,0,0,0,,You planned David's, Elisa's and Jennifer's
+Dialogue: 0,0:02:05.77,0:02:08.60,Cap,,0,0,0,,bar and bat mitzvahs without much help from
+Dialogue: 0,0:02:08.57,0:02:09.37,Cap,,0,0,0,,me.
+Dialogue: 0,0:02:10.12,0:02:11.63,Cap,,0,0,0,,You were so organized.
+Dialogue: 0,0:02:11.89,0:02:14.80,Cap,,0,0,0,,Even after moving to Florida where things
+Dialogue: 0,0:02:14.77,0:02:17.04,Cap,,0,0,0,,didn't work out as I had planned, you were
+Dialogue: 0,0:02:17.01,0:02:19.57,Cap,,0,0,0,,my rock and in spite of adversity,
+Dialogue: 0,0:02:20.13,0:02:23.17,Cap,,0,0,0,,you never complained but remained determined
+Dialogue: 0,0:02:23.17,0:02:24.77,Cap,,0,0,0,,to make things work.
+Dialogue: 0,0:02:24.99,0:02:27.95,Cap,,0,0,0,,And then you finally let me leave the nest,
+Dialogue: 0,0:02:27.95,0:02:30.46,Cap,,0,0,0,,and you moved about two miles away, so we're
+Dialogue: 0,0:02:30.43,0:02:32.67,Cap,,0,0,0,,always close. We get to share
+Dialogue: 0,0:02:33.16,0:02:35.83,Cap,,0,0,0,,every Sunday breakfast together, almost
+Dialogue: 0,0:02:35.80,0:02:38.21,Cap,,0,0,0,,every breakfast, which I cherish.
+Dialogue: 0,0:02:38.43,0:02:41.01,Cap,,0,0,0,,Also, our unforgettable travel adventures, I
+Dialogue: 0,0:02:40.98,0:02:43.09,Cap,,0,0,0,,will always hold near and dear to my heart
+Dialogue: 0,0:02:43.06,0:02:45.94,Cap,,0,0,0,,and think about and laugh about, have you
+Dialogue: 0,0:02:45.91,0:02:48.90,Cap,,0,0,0,,seen my daughter? Or trying to sell me for a
+Dialogue: 0,0:02:48.87,0:02:51.70,Cap,,0,0,0,,very few camels when I definitely deserved
+Dialogue: 0,0:02:51.67,0:02:52.47,Cap,,0,0,0,,more.
+Dialogue: 0,0:02:52.73,0:02:54.42,Cap,,0,0,0,,Thank you for always
+Dialogue: 0,0:02:55.13,0:02:58.58,Cap,,0,0,0,,caring for, loving us, and supporting us.
+Dialogue: 0,0:02:58.64,0:03:00.51,Cap,,0,0,0,,One of my favorite memories is when I was
+Dialogue: 0,0:03:00.48,0:03:02.43,Cap,,0,0,0,,little, and I would come visit you in
+Dialogue: 0,0:03:02.40,0:03:04.35,Cap,,0,0,0,,Florida. And I would be driving around in
+Dialogue: 0,0:03:04.32,0:03:06.19,Cap,,0,0,0,,the little, like, orange car thing, and
+Dialogue: 0,0:03:06.16,0:03:08.11,Cap,,0,0,0,,then... Or I would be, like, laying on the
+Dialogue: 0,0:03:08.08,0:03:09.79,Cap,,0,0,0,,couch next to you, and you would go, Shayna
+Dialogue: 0,0:03:09.76,0:03:10.44,Cap,,0,0,0,,Punim.
+Dialogue: 0,0:03:14.60,0:03:16.72,Cap,,0,0,0,,From my high school cheerleader to the
+Dialogue: 0,0:03:16.69,0:03:19.20,Cap,,0,0,0,,beautiful mother and wife, I say happy,
+Dialogue: 0,0:03:19.17,0:03:21.67,Cap,,0,0,0,,happy birthday as I could have never
+Dialogue: 0,0:03:21.64,0:03:23.51,Cap,,0,0,0,,succeeded without your encouragement and
+Dialogue: 0,0:03:23.48,0:03:26.72,Cap,,0,0,0,,support. You're beautiful inside and out.
+Dialogue: 0,0:03:26.69,0:03:28.04,Cap,,0,0,0,,I love you forever.
+Dialogue: 0,0:03:28.22,0:03:31.93,Cap,,0,0,0,,Happy eightieth birthday, and I love you so
+Dialogue: 0,0:03:31.90,0:03:32.94,Cap,,0,0,0,,very much.
+Dialogue: 0,0:03:33.20,0:03:35.15,Cap,,0,0,0,,I'm grateful for your love and support.
+Dialogue: 0,0:03:35.12,0:03:37.20,Cap,,0,0,0,,Happy birthday. I love you.
+Dialogue: 0,0:03:37.45,0:03:40.09,Cap,,0,0,0,,I can't wait to celebrate with you,
+Dialogue: 0,0:03:40.50,0:03:42.50,Cap,,0,0,0,,in person in December,
+Dialogue: 0,0:03:43.77,0:03:46.42,Cap,,0,0,0,,and celebrate amazing, wonderful you.
+Dialogue: 0,0:03:46.57,0:03:48.02,Cap,,0,0,0,,I love you, mama.
+Dialogue: 0,0:03:48.27,0:03:50.19,Cap,,0,0,0,,80 isn't just a number.
+Dialogue: 0,0:03:50.26,0:03:53.49,Cap,,0,0,0,,It's eight decades of kindness, strength,
+Dialogue: 0,0:03:53.46,0:03:55.81,Cap,,0,0,0,,wisdom, and a truly incredible sense of
+Dialogue: 0,0:03:55.78,0:03:56.58,Cap,,0,0,0,,humor.
+Dialogue: 0,0:03:56.87,0:03:59.22,Cap,,0,0,0,,And I'm sad I can't be there to celebrate
+Dialogue: 0,0:03:59.19,0:04:02.18,Cap,,0,0,0,,with you today, but I will see you in almost
+Dialogue: 0,0:04:02.15,0:04:04.34,Cap,,0,0,0,,two weeks. Happy birthday.
+Dialogue: 0,0:04:04.31,0:04:05.43,Cap,,0,0,0,,Love you.
+Dialogue: 0,0:04:05.70,0:04:07.49,Cap,,0,0,0,,Anyways, happy eightieth birthday.
+Dialogue: 0,0:04:07.46,0:04:08.90,Cap,,0,0,0,,I love you so much.
+Dialogue: 0,0:04:09.15,0:04:11.95,Cap,,0,0,0,,I met you when I was seven years old.
+Dialogue: 0,0:04:12.59,0:04:15.71,Cap,,0,0,0,,My impression of you has not changed.
+Dialogue: 0,0:04:16.75,0:04:21.07,Cap,,0,0,0,,You are still still as beautiful as you were
+Dialogue: 0,0:04:21.07,0:04:21.87,Cap,,0,0,0,,inside
+Dialogue: 0,0:04:22.51,0:04:23.63,Cap,,0,0,0,,and out.
+Dialogue: 0,0:04:24.19,0:04:26.27,Cap,,0,0,0,,Happy birthday, sweet Sue.
+Dialogue: 0,0:04:26.27,0:04:28.19,Cap,,0,0,0,,80 never looked better.

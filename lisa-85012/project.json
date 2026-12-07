@@ -1,0 +1,301 @@
+{
+  "targetSec": 215,
+  "toleranceSec": 25,
+  "names": {
+    "v01": "JoAnne Papa",
+    "v11": "Dad",
+    "v13": "Sophia Buckner",
+    "v14": "Mark"
+  },
+  "sections": {
+    "intro": "Intro hellos",
+    "s1": "Part I: The difference you make",
+    "s2": "Part II: The stories we tell",
+    "closing": "Part III: Here's to fifty more"
+  },
+  "edl": [
+    [
+      "sting",
+      "intro"
+    ],
+    [
+      "slide",
+      "title",
+      5.0
+    ],
+    [
+      "section",
+      "intro"
+    ],
+    [
+      "clip",
+      "v04",
+      0.96,
+      5.14
+    ],
+    [
+      "clip",
+      "v05",
+      3.84,
+      9.86
+    ],
+    [
+      "clip",
+      "v13",
+      43.03,
+      49.05
+    ],
+    [
+      "clip",
+      "v12",
+      10.0,
+      12.66
+    ],
+    [
+      "section",
+      "s1"
+    ],
+    [
+      "slide",
+      "s1",
+      4.0
+    ],
+    [
+      "clip",
+      "v17",
+      21.23,
+      38.0
+    ],
+    [
+      "clip",
+      "v16",
+      6.8,
+      15.7
+    ],
+    [
+      "clip",
+      "v12",
+      13.46,
+      20.12
+    ],
+    [
+      "clip",
+      "v14",
+      26.13,
+      36.0
+    ],
+    [
+      "clip",
+      "v15",
+      23.3,
+      27.86
+    ],
+    [
+      "clip",
+      "v10",
+      11.36,
+      23.29
+    ],
+    [
+      "clip",
+      "v07",
+      22.52,
+      28.54
+    ],
+    [
+      "clip",
+      "v07",
+      56.31,
+      58.41
+    ],
+    [
+      "slide",
+      "message",
+      7.0
+    ],
+    [
+      "section",
+      "s2"
+    ],
+    [
+      "slide",
+      "s2",
+      4.0
+    ],
+    [
+      "clip",
+      "v07",
+      4.8,
+      20.3
+    ],
+    [
+      "clip",
+      "v07",
+      30.02,
+      33.4
+    ],
+    [
+      "clip",
+      "v06",
+      15.64,
+      21.82
+    ],
+    [
+      "clip",
+      "v08",
+      10.48,
+      13.22
+    ],
+    [
+      "clip",
+      "v08",
+      21.64,
+      30.39
+    ],
+    [
+      "clip",
+      "v11",
+      77.56,
+      93.92
+    ],
+    [
+      "section",
+      "closing"
+    ],
+    [
+      "slide",
+      "s3",
+      5.0
+    ],
+    [
+      "clip",
+      "v02",
+      25.55,
+      31.14
+    ],
+    [
+      "clip",
+      "v03",
+      80.47,
+      87.66
+    ],
+    [
+      "clip",
+      "v07",
+      67.25,
+      77.17
+    ],
+    [
+      "clip",
+      "v11",
+      111.41,
+      117.54
+    ],
+    [
+      "clip",
+      "v16",
+      36.07,
+      47.95
+    ],
+    [
+      "slide",
+      "end",
+      3.5
+    ],
+    [
+      "sting",
+      "outro"
+    ]
+  ],
+  "slides": {
+    "title": {
+      "kind": "title",
+      "kicker": "Lisa's Golden Era",
+      "name_lines": [
+        "Lisa"
+      ],
+      "subline": "50 & Fabulous",
+      "art": "artA.png"
+    },
+    "s1": {
+      "kind": "section",
+      "numeral": "I",
+      "kicker": "Part one",
+      "title": "The difference|you make",
+      "art": "artA.png"
+    },
+    "s2": {
+      "kind": "section",
+      "numeral": "II",
+      "kicker": "Part two",
+      "title": "The stories|we tell",
+      "art": "artA.png"
+    },
+    "s3": {
+      "kind": "section",
+      "numeral": "III",
+      "kicker": "Part three",
+      "title": "Here's to|fifty more",
+      "photos": [
+        "p02.jpg",
+        "p03.jpg"
+      ],
+      "art": "artA.png"
+    },
+    "message": {
+      "kind": "message",
+      "kicker": "CASA Board of Directors",
+      "signature": "JoAnne Papa",
+      "text": "She is the executive director|I have always wished for CASA.|I am so happy our paths have crossed;|your friendship has been a blessing to me.",
+      "art": "artA.png"
+    },
+    "end": {
+      "kind": "end",
+      "line1": "Happy 50th, Lisa",
+      "line2": "With love from all of us",
+      "art": "artA.png"
+    }
+  },
+  "music": [
+    {
+      "file": "212_full_hello-sunshine_0191.mp3",
+      "title": "Hello Sunshine"
+    },
+    {
+      "file": "184_full_good-people_0151.mp3",
+      "title": "Good People",
+      "from": "s2"
+    }
+  ],
+  "design": {
+    "mode": "dark",
+    "direction": "Golden Era marquee (Canva A, DAHcggX9slo): black field with the cover's hot-pink, teal and violet brush strokes and gold glitter in opposite corners; gold Quicksand bold caps with a soft glow, a hot-pink Parisienne script 'Lisa' wiping across them, gold sparkle rules and twinkles; faint pink script watermark on section cards",
+    "palette": {
+      "bg": "#141015",
+      "bgDeep": "#050406",
+      "text": "#fbe7c2",
+      "accent": "#ef2f93",
+      "highlight": "#f7c45a",
+      "muted": "#f2a7cb"
+    },
+    "fonts": {
+      "display": "Quicksand",
+      "body": "Quicksand",
+      "script": "Parisienne"
+    }
+  },
+  "gainTrim": {
+    "v03": 3.0,
+    "v16": 3.0,
+    "v13": 5.0
+  },
+  "unused": {
+    "v09": "Griffin's second take of the same jelly-bean story; v08 used instead",
+    "v01": "Silent screen recording of JoAnne Papa's written letter; used as the message slide instead"
+  },
+  "noLabel": [
+    "v02",
+    "v04",
+    "v12"
+  ]
+}

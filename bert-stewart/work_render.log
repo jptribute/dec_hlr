@@ -1,0 +1,51 @@
+rendered title 150 5.6s
+ProtocolError: Protocol error (Page.bringToFront): Target closed. https://www.remotion.dev/docs/target-closed
+    at CDPSession._onClosed (file:///home/jonnatan/hlr/bert-stewart/remotion/node_modules/@remotion/renderer/dist/esm/index.mjs:1209:36)
+    at #onClose (file:///home/jonnatan/hlr/bert-stewart/remotion/node_modules/@remotion/renderer/dist/esm/index.mjs:1123:15)
+    at WebSocket.<anonymous> (file:///home/jonnatan/hlr/bert-stewart/remotion/node_modules/@remotion/renderer/dist/esm/index.mjs:3188:22)
+    at callListener (/home/jonnatan/hlr/bert-stewart/remotion/node_modules/ws/lib/event-target.js:290:14)
+    at WebSocket.onClose (/home/jonnatan/hlr/bert-stewart/remotion/node_modules/ws/lib/event-target.js:220:9)
+    at WebSocket.emit (node:events:517:28)
+    at WebSocket.emitClose (/home/jonnatan/hlr/bert-stewart/remotion/node_modules/ws/lib/websocket.js:265:10)
+    at Socket.socketOnClose (/home/jonnatan/hlr/bert-stewart/remotion/node_modules/ws/lib/websocket.js:1291:15)
+    at Socket.emit (node:events:517:28)
+    at TCP.<anonymous> (node:net:351:12) {
+  code: undefined,
+  originalMessage: ''
+}
+rendered s1 113 4.3s
+rendered s2 113 4.2s
+rendered s3 113 4.2s
+rendered s4 113 4.3s
+rendered s5 150 5.6s
+rendered end 100 3.7s
+rendered message 75 3.1s
+rendered label_v07 100 5.3s
+rendered label_v05 84 4.6s
+rendered label_v14 100 5.6s
+rendered label_v19 100 5.7s
+rendered label_v40 100 5.3s
+rendered label_v35 100 5.5s
+rendered label_v04 100 5.3s
+rendered label_v06 100 5.2s
+rendered label_v34 100 5.4s
+rendered label_v41 100 5.4s
+rendered label_v25 100 5.5s
+rendered label_v28 100 5.5s
+rendered label_v33 100 5.4s
+rendered label_v11 100 5.5s
+rendered label_v23 100 5.4s
+rendered label_v36 100 5.5s
+rendered label_v15 100 5.4s
+rendered label_v24 100 5.5s
+rendered label_v37 92 5.2s
+rendered label_v42 100 5.4s
+rendered label_v18 100 5.5s
+rendered label_v32 100 5.4s
+rendered label_v17 100 5.6s
+rendered label_v16 100 5.5s
+rendered label_v03 100 5.6s
+rendered label_v30 100 5.5s
+rendered label_v20 100 5.5s
+rendered label_v29 100 5.4s
+rendered label_v26 100 5.4s

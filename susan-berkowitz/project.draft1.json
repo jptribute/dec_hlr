@@ -1,0 +1,399 @@
+{
+ "targetSec": 345,
+ "toleranceSec": 15,
+ "names": {
+  "v25": "David Adler",
+  "v34": "Elise",
+  "v21": "Elisa"
+ },
+ "noLabel": [
+  "v09",
+  "v06",
+  "v07",
+  "v08",
+  "v12",
+  "v16",
+  "v23",
+  "v27",
+  "v28",
+  "v29"
+ ],
+ "sections": {
+  "intro": "Intro hellos",
+  "s1": "Part I: What you mean to us",
+  "s2": "Part II: Favorite memories",
+  "closing": "Part III: Here's to 80"
+ },
+ "edl": [
+  [
+   "sting",
+   "intro"
+  ],
+  [
+   "slide",
+   "title",
+   5.0
+  ],
+  [
+   "section",
+   "intro"
+  ],
+  [
+   "clip",
+   "v28",
+   0.0,
+   2.5
+  ],
+  [
+   "clip",
+   "v29",
+   0.2,
+   0.9
+  ],
+  [
+   "clip",
+   "v17",
+   0.4,
+   5.4
+  ],
+  [
+   "clip",
+   "v14",
+   1.4,
+   4.3
+  ],
+  [
+   "clip",
+   "v04",
+   0.3,
+   5.4
+  ],
+  [
+   "clip",
+   "v06",
+   1.9,
+   7.7
+  ],
+  [
+   "clip",
+   "v22",
+   5.5,
+   8.45
+  ],
+  [
+   "clip",
+   "v27",
+   0.9,
+   5.6
+  ],
+  [
+   "clip",
+   "v26",
+   17.5,
+   21.4
+  ],
+  [
+   "section",
+   "s1"
+  ],
+  [
+   "slide",
+   "s1",
+   4.0
+  ],
+  [
+   "clip",
+   "v09",
+   0.1,
+   29.1
+  ],
+  [
+   "clip",
+   "v16",
+   11.2,
+   19.4
+  ],
+  [
+   "clip",
+   "v38",
+   7.3,
+   16.3
+  ],
+  [
+   "clip",
+   "v18",
+   20.9,
+   30.4
+  ],
+  [
+   "clip",
+   "v12",
+   10.5,
+   19.2
+  ],
+  [
+   "clip",
+   "v20",
+   38.9,
+   46.2
+  ],
+  [
+   "clip",
+   "v13",
+   19.3,
+   26.3
+  ],
+  [
+   "clip",
+   "v23",
+   3.5,
+   13.4
+  ],
+  [
+   "clip",
+   "v09",
+   111.7,
+   124.4
+  ],
+  [
+   "clip",
+   "v33",
+   12.3,
+   18.6
+  ],
+  [
+   "section",
+   "s2"
+  ],
+  [
+   "slide",
+   "s2",
+   4.0
+  ],
+  [
+   "clip",
+   "v07",
+   6.7,
+   11.6
+  ],
+  [
+   "clip",
+   "v07",
+   21.3,
+   27.2
+  ],
+  [
+   "clip",
+   "v09",
+   90.8,
+   99.3
+  ],
+  [
+   "clip",
+   "v01",
+   17.1,
+   22.0
+  ],
+  [
+   "clip",
+   "v23",
+   39.0,
+   45.9
+  ],
+  [
+   "clip",
+   "v19",
+   13.7,
+   25.5
+  ],
+  [
+   "clip",
+   "v33",
+   19.5,
+   33.3
+  ],
+  [
+   "clip",
+   "v36",
+   22.7,
+   32.6
+  ],
+  [
+   "clip",
+   "v25",
+   18.2,
+   26.0
+  ],
+  [
+   "clip",
+   "v08",
+   25.8,
+   30.2
+  ],
+  [
+   "broll",
+   "v31",
+   1.0,
+   6.0
+  ],
+  [
+   "clip",
+   "v34",
+   13.6,
+   26.9
+  ],
+  [
+   "broll",
+   "v24",
+   3.0,
+   8.0
+  ],
+  [
+   "section",
+   "closing"
+  ],
+  [
+   "slide",
+   "s3",
+   4.0
+  ],
+  [
+   "clip",
+   "v30",
+   81.7,
+   84.7
+  ],
+  [
+   "clip",
+   "v03",
+   10.8,
+   18.4
+  ],
+  [
+   "clip",
+   "v37",
+   46.7,
+   52.5
+  ],
+  [
+   "clip",
+   "v21",
+   0.4,
+   6.5
+  ],
+  [
+   "clip",
+   "v05",
+   0.2,
+   10.2
+  ],
+  [
+   "clip",
+   "v20",
+   126.2,
+   136.6
+  ],
+  [
+   "clip",
+   "v33",
+   39.8,
+   43.7
+  ],
+  [
+   "clip",
+   "v09",
+   125.1,
+   138.4
+  ],
+  [
+   "slide",
+   "end",
+   3.5
+  ],
+  [
+   "sting",
+   "outro"
+  ]
+ ],
+ "slides": {
+  "title": {
+   "kind": "stage_title",
+   "variant": "marquee",
+   "kicker": "Celebrating the 80th birthday of",
+   "name_lines": [
+    "Susan",
+    "Berkowitz"
+   ],
+   "subline": "You're the star of the show",
+   "photo": "p134.jpg"
+  },
+  "s1": {
+   "kind": "stage_card",
+   "numeral": "I",
+   "kicker": "Part one",
+   "title": "What you mean to us"
+  },
+  "s2": {
+   "kind": "stage_card",
+   "numeral": "II",
+   "kicker": "Part two",
+   "title": "Favorite memories"
+  },
+  "s3": {
+   "kind": "stage_card",
+   "numeral": "III",
+   "kicker": "Part three",
+   "title": "Here's to 80"
+  },
+  "end": {
+   "kind": "stage_end",
+   "line1": "Happy 80th birthday",
+   "line2": "We love you, Susan"
+  }
+ },
+ "music": [
+  {
+   "file": "Golden_Days_128k.mp3",
+   "title": "Golden Days"
+  },
+  {
+   "file": "212_full_hello-sunshine_0191.mp3",
+   "title": "Hello Sunshine",
+   "from": "s2"
+  },
+  {
+   "file": "116_full_where-we-go-2_0152.mp3",
+   "title": "Where We Go",
+   "from": "s3"
+  }
+ ],
+ "design": {
+  "mode": "dark",
+  "direction": "Opening night marquee (Canva connector A, DAHcrGY71Yc; rebuilt in code): black stage, gold light-bulb marquee frame with chasing bulbs, soft gold spotlight beams and drifting sparkles, the concierge's gold (#F3D27A) Playfair Display name with Montserrat tracked caps; framed portrait with slow push-in",
+  "palette": {
+   "bg": "#0b0906",
+   "bgDeep": "#000000",
+   "text": "#f3d27a",
+   "accent": "#d4af37",
+   "highlight": "#f3d27a",
+   "muted": "#f2e6c8"
+  },
+  "fonts": {
+   "display": "Playfair Display",
+   "body": "Montserrat"
+  }
+ },
+ "gainTrim": {
+  "v20": 1.5,
+  "v09": 1.5
+ },
+ "unused": {
+  "v02": "Silent bonfire clip; editor chose to leave it out",
+  "v10": "Party dance-floor clip; editor chose to leave it out",
+  "v11": "Exact duplicate of v09",
+  "v15": "Silent gamelan performance; editor chose to leave it out",
+  "v32": "Party dance clip; editor chose to leave it out",
+  "v35": "Exact duplicate of v34 (Elise)",
+  "v39": "Test recording (\"Testing, 1-2-3\")"
+ }
+}

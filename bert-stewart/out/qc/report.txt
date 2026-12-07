@@ -1,0 +1,15 @@
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 11:29.20 (target 10:30.00 to 11:30.00)
+PASS  everyone appears: 26 of 26
+NOTE  not used: v08 (8205804) Exact duplicate of v07 (Sam Pisani)
+NOTE  not used: v09 (8203651) Exact duplicate of v05 (DD's Ladies), uploaded under katie higgins
+NOTE  not used: v10 (8203650) Exact duplicate of v04 (Lisa Charon), uploaded under katie higgins
+NOTE  not used: v12 (8203014) Exact duplicate of v11 (Katie Higgins)
+NOTE  not used: v31 (8189507) Samantha Leon already appears five times; strongest lines taken from her other takes
+NOTE  not used: v38 (8188410) Subset of v37 (Elizabeth Mansfield)
+NOTE  not used: v39 (8188406) Subset of v37 (Elizabeth Mansfield)
+PASS  no black frames over 0.6 s
+PASS  no unexpected silences over 0.7 s
+PASS  loudness -16.0 LUFS integrated (target -16)
+PASS  true peak -0.9 dBFS (at most -0.3, so the AAC encode doesn't clip)
+PASS  every speaker audible: clip medians -19.8 to -14.9 LUFS

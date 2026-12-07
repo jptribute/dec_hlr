@@ -1,0 +1,647 @@
+{
+  "targetSec": 470,
+  "toleranceSec": 40,
+  "names": {
+    "v01": "Danielle",
+    "v03": "Cheryl",
+    "v04": "Patience",
+    "v05": "Todd",
+    "v06": "Stephane",
+    "v07": "Jenny",
+    "v08": "Guillaume",
+    "v09": "Kevin",
+    "v10": "Jennifer",
+    "v11": "Celia",
+    "v12": "Tuan",
+    "v13": "Randy",
+    "v14": "Dirk",
+    "v15": "Scott",
+    "v16": "Mindy",
+    "v17": "Todd",
+    "v18": "Biju",
+    "v19": "Amanda",
+    "v21": "Hasina",
+    "v22": "Arielle",
+    "v23": "Kim",
+    "v24": "Janis",
+    "v25": "Stephanie",
+    "v26": "Sergiy",
+    "v02": "Unnamed colleague"
+  },
+  "sections": {
+    "intro": "Intro hellos",
+    "s1": "Part I: What you've meant to us",
+    "s2": "Part II: Behind the work",
+    "closing": "Part III: Here's to the next chapter"
+  },
+  "edl": [
+    [
+      "sting",
+      "intro"
+    ],
+    [
+      "slide",
+      "title",
+      5.0
+    ],
+    [
+      "section",
+      "intro"
+    ],
+    [
+      "clip",
+      "v13",
+      2.56,
+      6.08
+    ],
+    [
+      "clip",
+      "v26",
+      0.8,
+      6.98
+    ],
+    [
+      "clip",
+      "v18",
+      1.04,
+      8.16
+    ],
+    [
+      "clip",
+      "v23",
+      1.2,
+      4.18
+    ],
+    [
+      "clip",
+      "v17",
+      0.88,
+      3.7
+    ],
+    [
+      "clip",
+      "v19",
+      1.36,
+      6.26
+    ],
+    [
+      "clip",
+      "v03",
+      2.96,
+      4.74
+    ],
+    [
+      "clip",
+      "v24",
+      0.4,
+      2.58
+    ],
+    [
+      "clip",
+      "v22",
+      0.48,
+      4.72
+    ],
+    [
+      "visual",
+      "v04",
+      0.6,
+      3.6
+    ],
+    [
+      "clip",
+      "v14",
+      1.68,
+      4.98
+    ],
+    [
+      "clip",
+      "v09",
+      0.88,
+      5.6
+    ],
+    [
+      "clip",
+      "v02",
+      0.96,
+      6.9
+    ],
+    [
+      "clip",
+      "v21",
+      4.48,
+      8.42
+    ],
+    [
+      "clip",
+      "v16",
+      5.44,
+      10.26
+    ],
+    [
+      "clip",
+      "v06",
+      13.27,
+      16.09
+    ],
+    [
+      "clip",
+      "v12",
+      45.97,
+      48.39
+    ],
+    [
+      "clip",
+      "v10",
+      31.06,
+      34.44
+    ],
+    [
+      "clip",
+      "v08",
+      134.5,
+      136.03
+    ],
+    [
+      "clip",
+      "v15",
+      7.52,
+      13.38
+    ],
+    [
+      "section",
+      "s1"
+    ],
+    [
+      "slide",
+      "s1",
+      4.0
+    ],
+    [
+      "clip",
+      "v25",
+      2.88,
+      11.86
+    ],
+    [
+      "clip",
+      "v26",
+      8.96,
+      15.06
+    ],
+    [
+      "slide",
+      "n_lori",
+      6.0
+    ],
+    [
+      "clip",
+      "v15",
+      21.57,
+      32.41
+    ],
+    [
+      "clip",
+      "v12",
+      1.6,
+      10.34
+    ],
+    [
+      "clip",
+      "v12",
+      36.57,
+      45.75
+    ],
+    [
+      "clip",
+      "v09",
+      7.36,
+      11.46
+    ],
+    [
+      "clip",
+      "v05",
+      22.75,
+      33.99
+    ],
+    [
+      "clip",
+      "v02",
+      21.8,
+      26.86
+    ],
+    [
+      "slide",
+      "n_alex",
+      6.0
+    ],
+    [
+      "clip",
+      "v15",
+      36.09,
+      38.67
+    ],
+    [
+      "clip",
+      "v19",
+      57.25,
+      61.59
+    ],
+    [
+      "clip",
+      "v23",
+      12.48,
+      21.7
+    ],
+    [
+      "clip",
+      "v23",
+      23.36,
+      26.11
+    ],
+    [
+      "slide",
+      "n_barb",
+      6.0
+    ],
+    [
+      "clip",
+      "v22",
+      12.0,
+      24.67
+    ],
+    [
+      "clip",
+      "v16",
+      76.47,
+      87.76
+    ],
+    [
+      "clip",
+      "v16",
+      92.3,
+      94.09
+    ],
+    [
+      "slide",
+      "n_van",
+      6.0
+    ],
+    [
+      "section",
+      "s2"
+    ],
+    [
+      "slide",
+      "s2",
+      4.0
+    ],
+    [
+      "clip",
+      "v13",
+      13.1,
+      20.07
+    ],
+    [
+      "clip",
+      "v13",
+      25.52,
+      29.06
+    ],
+    [
+      "clip",
+      "v01",
+      14.21,
+      20.07
+    ],
+    [
+      "clip",
+      "v01",
+      51.95,
+      56.3
+    ],
+    [
+      "slide",
+      "n_chantal",
+      6.0
+    ],
+    [
+      "clip",
+      "v16",
+      10.56,
+      27.18
+    ],
+    [
+      "clip",
+      "v08",
+      19.29,
+      37.38
+    ],
+    [
+      "slide",
+      "n_tracy",
+      6.0
+    ],
+    [
+      "clip",
+      "v07",
+      37.28,
+      49.77
+    ],
+    [
+      "clip",
+      "v13",
+      88.84,
+      100.83
+    ],
+    [
+      "slide",
+      "message",
+      7.0
+    ],
+    [
+      "section",
+      "closing"
+    ],
+    [
+      "slide",
+      "s3",
+      13.0
+    ],
+    [
+      "clip",
+      "v03",
+      24.64,
+      32.23
+    ],
+    [
+      "slide",
+      "n_sstork",
+      6.0
+    ],
+    [
+      "clip",
+      "v11",
+      14.74,
+      26.2
+    ],
+    [
+      "slide",
+      "n_george",
+      6.0
+    ],
+    [
+      "clip",
+      "v21",
+      13.78,
+      16.1
+    ],
+    [
+      "clip",
+      "v14",
+      5.92,
+      10.42
+    ],
+    [
+      "clip",
+      "v06",
+      7.92,
+      12.08
+    ],
+    [
+      "slide",
+      "n_treese",
+      6.0
+    ],
+    [
+      "slide",
+      "n_liz",
+      6.0
+    ],
+    [
+      "clip",
+      "v10",
+      19.12,
+      27.14
+    ],
+    [
+      "slide",
+      "n_lynne",
+      6.0
+    ],
+    [
+      "clip",
+      "v08",
+      105.11,
+      112.09
+    ],
+    [
+      "slide",
+      "n_tsmith",
+      6.0
+    ],
+    [
+      "clip",
+      "v25",
+      23.14,
+      25.71
+    ],
+    [
+      "clip",
+      "v01",
+      78.78,
+      88.95
+    ],
+    [
+      "clip",
+      "v01",
+      98.89,
+      102.03
+    ],
+    [
+      "slide",
+      "end",
+      3.5
+    ],
+    [
+      "sting",
+      "outro"
+    ]
+  ],
+  "slides": {
+    "title": {
+      "kind": "title",
+      "kicker": "Celebrating the retirement of",
+      "name_lines": [
+        "Michele",
+        "Frieday"
+      ],
+      "subline": "From your Graymont family",
+      "photo": "for_intro.png",
+      "photoZoom": 1.0,
+      "photoOrigin": "50% 30%",
+      "art": "art/toast_title.svg"
+    },
+    "s1": {
+      "kind": "section",
+      "numeral": "I",
+      "kicker": "Part one",
+      "title": "What you've meant to us",
+      "art": "art/toast_title.svg"
+    },
+    "s2": {
+      "kind": "section",
+      "numeral": "II",
+      "kicker": "Part two",
+      "title": "Behind the work",
+      "art": "art/toast_title.svg"
+    },
+    "s3": {
+      "kind": "section",
+      "numeral": "III",
+      "kicker": "Part three",
+      "title": "Here's to the next chapter",
+      "photos": [
+        "p09.jpg",
+        "p04.jpg",
+        "p06.jpg",
+        "p03.jpg",
+        "p08.jpg"
+      ]
+    },
+    "message": {
+      "kind": "message",
+      "kicker": "A note from Kelly",
+      "text": "No tears, no regrets, only lots of memories filled with laughter (ok, some tears) and good times! You have truly been the glue that keeps us together.",
+      "art": "art/toast_title.svg"
+    },
+    "end": {
+      "kind": "end",
+      "line1": "Cheers, Michele",
+      "line2": "Happy retirement",
+      "art": "art/toast_title.svg"
+    },
+    "n_barb": {
+      "kind": "message",
+      "kicker": "From Barb, Annette & Wendy",
+      "text": "We are grateful for the support and knowledge you provided throughout the years. Each of us will truly miss you!",
+      "art": "art/toast_title.svg"
+    },
+    "n_alex": {
+      "kind": "message",
+      "kicker": "A note from Alex",
+      "text": "Thank you for being such a wonderful mentor over the past two years. Wishing you a happy retirement!",
+      "art": "art/toast_title.svg"
+    },
+    "n_lori": {
+      "kind": "message",
+      "kicker": "A note from Lori",
+      "text": "Your impact on me went far beyond your title. Thank you for believing in me and trusting me to do my job.",
+      "art": "art/toast_title.svg"
+    },
+    "n_tracy": {
+      "kind": "message",
+      "kicker": "A note from Tracy",
+      "text": "Even though we didn't work together directly, it was always a pleasure crossing paths. Wishing you a healthy and adventurous next chapter.",
+      "art": "art/toast_title.svg"
+    },
+    "n_liz": {
+      "kind": "message",
+      "kicker": "A note from Liz",
+      "text": "Congratulations! Enjoy your retirement. Wishing you all the best!",
+      "art": "art/toast_title.svg"
+    },
+    "n_van": {
+      "kind": "message",
+      "kicker": "A note from Van",
+      "text": "You have guided us over the years with a clear goal and to always look ahead. Your laughter and tears will be missed.",
+      "art": "art/toast_title.svg"
+    },
+    "n_treese": {
+      "kind": "message",
+      "kicker": "A note from Teresa Reese",
+      "text": "Happy retirement! You've earned every minute of what's ahead. You will be missed!",
+      "art": "art/toast_title.svg"
+    },
+    "n_george": {
+      "kind": "message",
+      "kicker": "A note from George",
+      "text": "Congrats on your retirement, Michele. Enjoy your well-earned time off. Enjoy your next chapter.",
+      "art": "art/toast_title.svg"
+    },
+    "n_sstork": {
+      "kind": "message",
+      "kicker": "A note from Stephanie Stork",
+      "text": "I've enjoyed working with you; you will be missed. Relax, sleep in, and enjoy all that life offers.",
+      "art": "art/toast_title.svg"
+    },
+    "n_tsmith": {
+      "kind": "message",
+      "kicker": "A note from Teresa Smith",
+      "text": "It has been such a pleasure to work with you. Wishing you many years of happy, healthy and joyful retirement! Cheers!",
+      "art": "art/toast_title.svg"
+    },
+    "n_chantal": {
+      "kind": "message",
+      "kicker": "A note from Chantal",
+      "text": "I've appreciated having you not only as a colleague, but also as a friend. You're definitely going to be missed!",
+      "art": "art/toast_title.svg"
+    },
+    "n_lynne": {
+      "kind": "message",
+      "kicker": "A note from Lynne",
+      "text": "Wishing you happiness, new experiences, and many memorable adventures in the years ahead.",
+      "art": "art/toast_title.svg"
+    }
+  },
+  "music": [
+    {
+      "file": "Silver_Lakes_128k.mp3",
+      "title": "Silver Lakes",
+      "skipSec": 2.8
+    },
+    {
+      "file": "Last_Horizon_128k.mp3",
+      "title": "Last Horizon",
+      "from": "n_lori"
+    },
+    {
+      "file": "Open_Highway_128k.mp3",
+      "title": "Open Highway",
+      "from": "s2"
+    },
+    {
+      "file": "Water_Lily_128k.mp3",
+      "title": "Water Lily",
+      "from": "s3"
+    }
+  ],
+  "design": {
+    "mode": "light",
+    "direction": "A toast: warm ivory/champagne field (#fbf6ee) with berry (#9e2b3a) and blush (#e8a7b5) from Michele's pink fascinator and red hat, brass line-drawn clinking coupes and sparkles (drawn SVG; Canva AI quota was in cooldown, Canva comp DAHcjSPJr2I informed the layout spread), Bodoni Moda + Jost; letter-rise name, slow push on the portrait",
+    "palette": {
+      "bg": "#fbf6ee",
+      "bgDeep": "#efe3d2",
+      "text": "#5a1a26",
+      "accent": "#b8924f",
+      "highlight": "#9e2b3a",
+      "muted": "#8a6f6a"
+    },
+    "fonts": {
+      "display": "Bodoni Moda",
+      "body": "Jost"
+    }
+  },
+  "gainTrim": {
+    "v18": 6.5,
+    "v17": 3.0,
+    "v22": 2.5,
+    "v16": 1.5
+  },
+  "unused": {
+    "v20": "Amanda's earlier, shorter take; v19 is the full version"
+  },
+  "noLabel": [
+    "v02"
+  ]
+}

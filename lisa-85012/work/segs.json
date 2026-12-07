@@ -1,0 +1,219 @@
+[
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/00_sting_intro.mkv",
+  "type": "sting",
+  "id": "sting_intro",
+  "section": "open",
+  "dur": 7.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/01_title.mkv",
+  "type": "slide",
+  "id": "title",
+  "section": "open",
+  "dur": 5.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/02_c02.mkv",
+  "type": "speech",
+  "id": "c02",
+  "section": "intro",
+  "dur": 4.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/03_c03.mkv",
+  "type": "speech",
+  "id": "c03",
+  "section": "intro",
+  "dur": 6.48
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/04_c04.mkv",
+  "type": "speech",
+  "id": "c04",
+  "section": "intro",
+  "dur": 6.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/05_c05.mkv",
+  "type": "speech",
+  "id": "c05",
+  "section": "intro",
+  "dur": 3.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/06_s1.mkv",
+  "type": "slide",
+  "id": "s1",
+  "section": "s1",
+  "dur": 4.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/07_c07.mkv",
+  "type": "speech",
+  "id": "c07",
+  "section": "s1",
+  "dur": 17.12
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/08_c08.mkv",
+  "type": "speech",
+  "id": "c08",
+  "section": "s1",
+  "dur": 9.44
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/09_c09.mkv",
+  "type": "speech",
+  "id": "c09",
+  "section": "s1",
+  "dur": 6.92
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/10_c10.mkv",
+  "type": "speech",
+  "id": "c10",
+  "section": "s1",
+  "dur": 10.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/11_c11.mkv",
+  "type": "speech",
+  "id": "c11",
+  "section": "s1",
+  "dur": 4.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/12_c12.mkv",
+  "type": "speech",
+  "id": "c12",
+  "section": "s1",
+  "dur": 12.4
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/13_c13.mkv",
+  "type": "speech",
+  "id": "c13",
+  "section": "s1",
+  "dur": 6.6
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/14_c14.mkv",
+  "type": "speech",
+  "id": "c14",
+  "section": "s1",
+  "dur": 2.68
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/15_message.mkv",
+  "type": "slide",
+  "id": "message",
+  "section": "s1",
+  "dur": 7.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/16_s2.mkv",
+  "type": "slide",
+  "id": "s2",
+  "section": "s2",
+  "dur": 4.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/17_c17.mkv",
+  "type": "speech",
+  "id": "c17",
+  "section": "s2",
+  "dur": 16.04
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/18_c18.mkv",
+  "type": "speech",
+  "id": "c18",
+  "section": "s2",
+  "dur": 3.92
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/19_c19.mkv",
+  "type": "speech",
+  "id": "c19",
+  "section": "s2",
+  "dur": 6.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/20_c20.mkv",
+  "type": "speech",
+  "id": "c20",
+  "section": "s2",
+  "dur": 3.28
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/21_c21.mkv",
+  "type": "speech",
+  "id": "c21",
+  "section": "s2",
+  "dur": 9.08
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/22_c22.mkv",
+  "type": "speech",
+  "id": "c22",
+  "section": "s2",
+  "dur": 16.32
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/23_s3.mkv",
+  "type": "slide",
+  "id": "s3",
+  "section": "closing",
+  "dur": 5.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/24_c24.mkv",
+  "type": "speech",
+  "id": "c24",
+  "section": "closing",
+  "dur": 5.48
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/25_c25.mkv",
+  "type": "speech",
+  "id": "c25",
+  "section": "closing",
+  "dur": 7.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/26_c26.mkv",
+  "type": "speech",
+  "id": "c26",
+  "section": "closing",
+  "dur": 10.48
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/27_c27.mkv",
+  "type": "speech",
+  "id": "c27",
+  "section": "closing",
+  "dur": 6.64
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/28_c28.mkv",
+  "type": "speech",
+  "id": "c28",
+  "section": "closing",
+  "dur": 12.4
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/29_end.mkv",
+  "type": "slide",
+  "id": "end",
+  "section": "closing",
+  "dur": 3.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/lisa-85012/work/30_sting_outro.mkv",
+  "type": "sting",
+  "id": "sting_outro",
+  "section": "closing",
+  "dur": 10.0
+ }
+]

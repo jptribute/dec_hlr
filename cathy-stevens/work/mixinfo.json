@@ -1,0 +1,269 @@
+{
+ "segments": [
+  {
+   "id": "sting_intro",
+   "type": "sting",
+   "section": "open",
+   "a": 0.0,
+   "b": 7.0
+  },
+  {
+   "id": "title",
+   "type": "slide",
+   "section": "open",
+   "a": 7.0,
+   "b": 13.0
+  },
+  {
+   "id": "c02",
+   "type": "speech",
+   "section": "intro",
+   "a": 13.0,
+   "b": 17.96
+  },
+  {
+   "id": "c03",
+   "type": "speech",
+   "section": "intro",
+   "a": 17.96,
+   "b": 19.720000000000002
+  },
+  {
+   "id": "c04",
+   "type": "speech",
+   "section": "intro",
+   "a": 19.720000000000002,
+   "b": 25.720000000000002
+  },
+  {
+   "id": "c05",
+   "type": "speech",
+   "section": "intro",
+   "a": 25.720000000000002,
+   "b": 33.160000000000004
+  },
+  {
+   "id": "c06",
+   "type": "speech",
+   "section": "intro",
+   "a": 33.160000000000004,
+   "b": 38.080000000000005
+  },
+  {
+   "id": "s1",
+   "type": "slide",
+   "section": "s1",
+   "a": 38.080000000000005,
+   "b": 42.60000000000001
+  },
+  {
+   "id": "c08",
+   "type": "speech",
+   "section": "s1",
+   "a": 42.60000000000001,
+   "b": 51.80000000000001
+  },
+  {
+   "id": "c09",
+   "type": "speech",
+   "section": "s1",
+   "a": 51.80000000000001,
+   "b": 60.48000000000001
+  },
+  {
+   "id": "c10",
+   "type": "speech",
+   "section": "s1",
+   "a": 60.48000000000001,
+   "b": 67.52000000000001
+  },
+  {
+   "id": "c11",
+   "type": "speech",
+   "section": "s1",
+   "a": 67.52000000000001,
+   "b": 79.32000000000001
+  },
+  {
+   "id": "c12",
+   "type": "speech",
+   "section": "s1",
+   "a": 79.32000000000001,
+   "b": 90.04
+  },
+  {
+   "id": "s2",
+   "type": "slide",
+   "section": "s2",
+   "a": 90.04,
+   "b": 94.56
+  },
+  {
+   "id": "c14",
+   "type": "speech",
+   "section": "s2",
+   "a": 94.56,
+   "b": 108.48
+  },
+  {
+   "id": "c15",
+   "type": "speech",
+   "section": "s2",
+   "a": 108.48,
+   "b": 117.08
+  },
+  {
+   "id": "c16",
+   "type": "speech",
+   "section": "s2",
+   "a": 117.08,
+   "b": 124.8
+  },
+  {
+   "id": "c17",
+   "type": "visual",
+   "section": "s2",
+   "a": 124.8,
+   "b": 128.32
+  },
+  {
+   "id": "c18",
+   "type": "visual",
+   "section": "s2",
+   "a": 128.32,
+   "b": 131.32
+  },
+  {
+   "id": "c19",
+   "type": "visual",
+   "section": "s2",
+   "a": 131.32,
+   "b": 133.84
+  },
+  {
+   "id": "c20",
+   "type": "visual",
+   "section": "s2",
+   "a": 133.84,
+   "b": 136.36
+  },
+  {
+   "id": "c21",
+   "type": "visual",
+   "section": "s2",
+   "a": 136.36,
+   "b": 141.32000000000002
+  },
+  {
+   "id": "c22",
+   "type": "speech",
+   "section": "s2",
+   "a": 141.32000000000002,
+   "b": 145.48000000000002
+  },
+  {
+   "id": "s3",
+   "type": "slide",
+   "section": "closing",
+   "a": 145.48000000000002,
+   "b": 150.48000000000002
+  },
+  {
+   "id": "c24",
+   "type": "speech",
+   "section": "closing",
+   "a": 150.48000000000002,
+   "b": 155.88000000000002
+  },
+  {
+   "id": "c25",
+   "type": "speech",
+   "section": "closing",
+   "a": 155.88000000000002,
+   "b": 160.08
+  },
+  {
+   "id": "c26",
+   "type": "speech",
+   "section": "closing",
+   "a": 160.08,
+   "b": 169.12
+  },
+  {
+   "id": "c27",
+   "type": "speech",
+   "section": "closing",
+   "a": 169.12,
+   "b": 179.20000000000002
+  },
+  {
+   "id": "c28",
+   "type": "speech",
+   "section": "closing",
+   "a": 179.20000000000002,
+   "b": 182.16000000000003
+  },
+  {
+   "id": "c29",
+   "type": "speech",
+   "section": "closing",
+   "a": 182.16000000000003,
+   "b": 184.56000000000003
+  },
+  {
+   "id": "c30",
+   "type": "visual",
+   "section": "closing",
+   "a": 184.56000000000003,
+   "b": 195.56000000000003
+  },
+  {
+   "id": "c31",
+   "type": "speech",
+   "section": "closing",
+   "a": 195.56000000000003,
+   "b": 204.84000000000003
+  },
+  {
+   "id": "c32",
+   "type": "speech",
+   "section": "closing",
+   "a": 204.84000000000003,
+   "b": 219.08000000000004
+  },
+  {
+   "id": "end",
+   "type": "slide",
+   "section": "closing",
+   "a": 219.08000000000004,
+   "b": 223.60000000000005
+  },
+  {
+   "id": "sting_outro",
+   "type": "sting",
+   "section": "closing",
+   "a": 223.60000000000005,
+   "b": 233.60000000000005
+  }
+ ],
+ "music": [
+  {
+   "file": "212_full_hello-sunshine_0191.mp3",
+   "title": "Hello Sunshine",
+   "start": 7.0,
+   "end": 92.54,
+   "gainDb": -8.7
+  },
+  {
+   "file": "184_full_good-people_0151.mp3",
+   "title": "Good People",
+   "from": "s2",
+   "start": 90.04,
+   "end": 233.6,
+   "gainDb": -8.4
+  }
+ ],
+ "masterGainDb": 0.0,
+ "start": 7.0,
+ "end": 223.60000000000005
+}

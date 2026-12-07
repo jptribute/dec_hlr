@@ -1,0 +1,16 @@
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 9:37.88 (target 8:40.00 to 10:00.00)
+FAIL  everyone appears: 68 of 73, missing ['Sam Tavelman', 'Larry Herman', 'Alex', 'Sf', 'SF']
+NOTE  not used: v50 (8198284) Sam Tavelman (son): excluded by the creator's brief
+NOTE  not used: v74 (8189828) Alex (son): excluded by the creator's brief
+NOTE  not used: v43 (8198733) Unnamed duplicate of v12 Brian OConnor (same video and words)
+NOTE  not used: v58 (8197350) Larry Herman test recording ('Test. Test.'); his full video v57 is used
+NOTE  not used: v76 (8188585) Sf: 3 s silent creek B-roll; editor chose to leave out
+NOTE  not used: v77 (8188583) SF: 0.7 s silent treetop B-roll; editor chose to leave out
+PASS  no black frames over 0.6 s
+FAIL  no unexpected silences over 0.7 s: [(7.00527, 9.22448)]
+PASS  loudness -15.7 LUFS integrated (target -16)
+PASS  true peak -0.5 dBFS (at most -0.3, so the AAC encode doesn't clip)
+FAIL  every speaker audible: clip medians -21.6 to -12.7 LUFS; quiet: ['Ronan Hoskins at 1:48.60 (-21.6); add a gainTrim for v28', 'Michael Axaneta at 3:35.64 (-20.1); add a gainTrim for v47']
+
+QC FAILED (3)

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+ <g fill="none" stroke="#b8924f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+  <!-- two clinking coupes, top right -->
+  <g transform="translate(1640 70) rotate(-14)">
+   <path d="M0 0 C 10 70, 130 70, 140 0 Z"/><path d="M70 62 L70 170"/><path d="M30 176 C 50 168, 90 168, 110 176"/>
+   <path d="M18 18 C 50 30, 95 30, 124 18" stroke="#e8a7b5"/>
+  </g>
+  <g transform="translate(1770 96) rotate(16)">
+   <path d="M0 0 C 10 70, 130 70, 140 0 Z"/><path d="M70 62 L70 170"/><path d="M30 176 C 50 168, 90 168, 110 176"/>
+   <path d="M18 18 C 50 30, 95 30, 124 18" stroke="#e8a7b5"/>
+  </g>
+  <!-- sparkles -->
+  <g stroke="#b8924f" stroke-width="2.5">
+   <path d="M1760 40 L1760 70 M1745 55 L1775 55"/>
+   <path d="M1700 30 L1700 46 M1692 38 L1708 38"/>
+   <path d="M1830 60 L1830 80 M1820 70 L1840 70"/>
+   <path d="M1600 250 L1600 268 M1591 259 L1609 259"/>
+  </g>
+  <!-- bubbles -->
+  <g stroke="#e8a7b5" stroke-width="2"><circle cx="1735" cy="20" r="5"/><circle cx="1790" cy="14" r="4"/><circle cx="1765" cy="0" r="3"/></g>
+  <!-- fine berry corner line, bottom left -->
+  <path d="M60 1020 L60 860 M60 1020 L220 1020" stroke="#9e2b3a" stroke-width="2"/>
+  <path d="M84 996 L84 900 M84 996 L180 996" stroke="#e8a7b5" stroke-width="1.5"/>
+ </g>
+</svg>

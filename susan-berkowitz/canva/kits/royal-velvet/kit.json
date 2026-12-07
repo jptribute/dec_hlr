@@ -1,0 +1,156 @@
+{
+ "canvas": [
+  1920,
+  1080
+ ],
+ "pieces": [
+  {
+   "n": 1,
+   "file": "kits/royal-velvet/01.png",
+   "width": 1376,
+   "height": 768,
+   "box": {
+    "left": 0,
+    "top": 0,
+    "width": 1932,
+    "height": 1101
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.0,
+   "fullBleed": true
+  },
+  {
+   "n": 2,
+   "file": "kits/royal-velvet/02.png",
+   "width": 1376,
+   "height": 646,
+   "box": {
+    "left": 309,
+    "top": -298,
+    "width": 1664,
+    "height": 780
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.3,
+   "fullBleed": false
+  },
+  {
+   "n": 3,
+   "file": "kits/royal-velvet/03.png",
+   "width": 1376,
+   "height": 766,
+   "box": {
+    "left": 2,
+    "top": 794,
+    "width": 1566,
+    "height": 871
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.3,
+   "fullBleed": false
+  },
+  {
+   "n": 4,
+   "file": "kits/royal-velvet/04.png",
+   "width": 1106,
+   "height": 822,
+   "box": {
+    "left": -354,
+    "top": -42,
+    "width": 1372,
+    "height": 1018
+   },
+   "rotation": 90.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.75,
+   "fullBleed": false
+  },
+  {
+   "n": 5,
+   "file": "kits/royal-velvet/05.png",
+   "width": 764,
+   "height": 1138,
+   "box": null,
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": true,
+   "transparentShare": 0.0,
+   "fullBleed": false
+  },
+  {
+   "n": 6,
+   "file": "kits/royal-velvet/06.png",
+   "width": 139,
+   "height": 175,
+   "box": null,
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": true,
+   "transparentShare": 0.6,
+   "fullBleed": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "AN 80TH BIRTHDAY CELEBRATION",
+   "left": 869,
+   "top": 360,
+   "width": 913,
+   "height": 393,
+   "inGroup": false,
+   "fontFamily": "League Spartan",
+   "fontSizePx": 131,
+   "color": null
+  },
+  {
+   "text": "A VIDEO TRIBUTE",
+   "left": 99,
+   "top": 2,
+   "width": 821,
+   "height": 82,
+   "inGroup": true,
+   "fontFamily": "League Spartan",
+   "fontSizePx": 47,
+   "color": "#F2C04F"
+  },
+  {
+   "text": "A LIFE WELL LIVED",
+   "left": 838,
+   "top": 749,
+   "width": 974,
+   "height": 62,
+   "inGroup": false,
+   "fontFamily": "League Spartan",
+   "fontSizePx": 46,
+   "color": "#FFFFFF"
+  },
+  {
+   "text": "WITH LOVE & CELEBRATION",
+   "left": 907,
+   "top": 828,
+   "width": 836,
+   "height": 53,
+   "inGroup": false,
+   "fontFamily": "Garet Bold",
+   "fontSizePx": 39,
+   "color": null
+  }
+ ],
+ "label": "Royal Velvet",
+ "slug": "royal-velvet",
+ "brief": "Theatrical stage art for an 80th birthday: deep royal-blue (#1F3A8A) velvet stage curtains drawn open at the left and right edges with metallic gold (#D4AF37) fringe and tassels, a soft warm golden spotlight pool on a dark stage floor in the center, a few gold sparkles. Rich, refined, glamorous; no balloons, no text.",
+ "canvaDesignId": "DAHcrd9Pet8"
+}

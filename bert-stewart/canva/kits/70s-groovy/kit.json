@@ -1,0 +1,220 @@
+{
+ "canvas": [
+  1920,
+  1080
+ ],
+ "pieces": [
+  {
+   "n": 1,
+   "file": "kits/70s-groovy/01.png",
+   "width": 1376,
+   "height": 768,
+   "box": {
+    "left": 0,
+    "top": 0,
+    "width": 1920,
+    "height": 1080
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.0,
+   "fullBleed": true
+  },
+  {
+   "n": 2,
+   "file": "kits/70s-groovy/02.png",
+   "width": 350,
+   "height": 332,
+   "box": {
+    "left": 38,
+    "top": 306,
+    "width": 232,
+    "height": 220
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.64,
+   "fullBleed": false
+  },
+  {
+   "n": 3,
+   "file": "kits/70s-groovy/03.png",
+   "width": 360,
+   "height": 354,
+   "box": {
+    "left": 1627,
+    "top": 293,
+    "width": 268,
+    "height": 264
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.7,
+   "fullBleed": false
+  },
+  {
+   "n": 4,
+   "file": "kits/70s-groovy/04.png",
+   "width": 311,
+   "height": 400,
+   "box": {
+    "left": -19,
+    "top": 842,
+    "width": 209,
+    "height": 270
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.8,
+   "fullBleed": false
+  },
+  {
+   "n": 5,
+   "file": "kits/70s-groovy/05.png",
+   "width": 430,
+   "height": 498,
+   "box": {
+    "left": 172,
+    "top": 499,
+    "width": 291,
+    "height": 337
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.46,
+   "fullBleed": false
+  },
+  {
+   "n": 6,
+   "file": "kits/70s-groovy/06.png",
+   "width": 623,
+   "height": 488,
+   "box": {
+    "left": 493,
+    "top": 506,
+    "width": 435,
+    "height": 340
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.64,
+   "fullBleed": false
+  },
+  {
+   "n": 7,
+   "file": "kits/70s-groovy/07.png",
+   "width": 441,
+   "height": 436,
+   "box": {
+    "left": 966,
+    "top": 494,
+    "width": 332,
+    "height": 328
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.27,
+   "fullBleed": false
+  },
+  {
+   "n": 8,
+   "file": "kits/70s-groovy/08.png",
+   "width": 544,
+   "height": 530,
+   "box": {
+    "left": 1386,
+    "top": 465,
+    "width": 390,
+    "height": 380
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.65,
+   "fullBleed": false
+  },
+  {
+   "n": 9,
+   "file": "kits/70s-groovy/09.png",
+   "width": 386,
+   "height": 333,
+   "box": {
+    "left": 1695,
+    "top": -15,
+    "width": 302,
+    "height": 260
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.72,
+   "fullBleed": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "Video Tribute",
+   "left": 0,
+   "top": -5,
+   "width": 56,
+   "height": 21,
+   "inGroup": true,
+   "fontFamily": "Poppins",
+   "fontSizePx": 22,
+   "color": "#000000"
+  },
+  {
+   "text": "A Warm Retro Journey Through the '70s",
+   "left": 0,
+   "top": -5,
+   "width": 118,
+   "height": 21,
+   "inGroup": true,
+   "fontFamily": "Poppins",
+   "fontSizePx": 22,
+   "color": "#000000"
+  },
+  {
+   "text": "Peace, Love & Groovy Vibes",
+   "left": 0,
+   "top": -5,
+   "width": 93,
+   "height": 21,
+   "inGroup": true,
+   "fontFamily": "Poppins",
+   "fontSizePx": 22,
+   "color": "#000000"
+  },
+  {
+   "text": "70s Groovy Tribute",
+   "left": 118,
+   "top": 300,
+   "width": 1685,
+   "height": 179,
+   "inGroup": false,
+   "fontFamily": "Lucidity Condensed",
+   "fontSizePx": 204,
+   "color": "#10305A"
+  }
+ ],
+ "label": "70s Groovy",
+ "slug": "70s-groovy",
+ "brief": "Warm 1970s album-cover art: bold curved stacked rainbow stripes in mustard #E0A526, burnt orange #C8562A, rust #8F3B1B and chocolate brown #4A2C1F sweeping in from the bottom-left corner, a half sunburst with rays rising behind them, one small flat mountain silhouette; warm cream #F4E4C6 field; playful retro, no clutter, no words.",
+ "canvaDesignId": "DAHdAKQdNRc"
+}

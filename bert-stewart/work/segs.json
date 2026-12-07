@@ -1,0 +1,478 @@
+[
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/00_sting_intro.mkv",
+  "type": "sting",
+  "id": "sting_intro",
+  "section": "open",
+  "dur": 7.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/01_title.mkv",
+  "type": "slide",
+  "id": "title",
+  "section": "open",
+  "dur": 6.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/02_c02.mkv",
+  "type": "speech",
+  "id": "c02",
+  "section": "open",
+  "dur": 5.92
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/03_c03.mkv",
+  "type": "speech",
+  "id": "c03",
+  "section": "open",
+  "dur": 3.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/04_c04.mkv",
+  "type": "speech",
+  "id": "c04",
+  "section": "open",
+  "dur": 5.04
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/05_c05.mkv",
+  "type": "speech",
+  "id": "c05",
+  "section": "open",
+  "dur": 9.48
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/06_c06.mkv",
+  "type": "speech",
+  "id": "c06",
+  "section": "open",
+  "dur": 10.12
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/07_c07.mkv",
+  "type": "speech",
+  "id": "c07",
+  "section": "open",
+  "dur": 9.08
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/08_c08.mkv",
+  "type": "speech",
+  "id": "c08",
+  "section": "open",
+  "dur": 7.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/09_c09.mkv",
+  "type": "speech",
+  "id": "c09",
+  "section": "open",
+  "dur": 5.76
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/10_c10.mkv",
+  "type": "speech",
+  "id": "c10",
+  "section": "open",
+  "dur": 7.16
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/11_c11.mkv",
+  "type": "speech",
+  "id": "c11",
+  "section": "open",
+  "dur": 8.56
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/12_c12.mkv",
+  "type": "speech",
+  "id": "c12",
+  "section": "open",
+  "dur": 5.04
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/13_s1.mkv",
+  "type": "slide",
+  "id": "s1",
+  "section": "s1",
+  "dur": 4.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/14_c14.mkv",
+  "type": "speech",
+  "id": "c14",
+  "section": "s1",
+  "dur": 11.28
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/15_c15.mkv",
+  "type": "speech",
+  "id": "c15",
+  "section": "s1",
+  "dur": 11.88
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/16_c16.mkv",
+  "type": "speech",
+  "id": "c16",
+  "section": "s1",
+  "dur": 5.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/17_c17.mkv",
+  "type": "speech",
+  "id": "c17",
+  "section": "s1",
+  "dur": 14.4
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/18_c18.mkv",
+  "type": "speech",
+  "id": "c18",
+  "section": "s1",
+  "dur": 9.76
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/19_c19.mkv",
+  "type": "speech",
+  "id": "c19",
+  "section": "s1",
+  "dur": 12.88
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/20_c20.mkv",
+  "type": "speech",
+  "id": "c20",
+  "section": "s1",
+  "dur": 10.44
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/21_c21.mkv",
+  "type": "speech",
+  "id": "c21",
+  "section": "s1",
+  "dur": 22.12
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/22_c22.mkv",
+  "type": "speech",
+  "id": "c22",
+  "section": "s1",
+  "dur": 11.92
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/23_c23.mkv",
+  "type": "speech",
+  "id": "c23",
+  "section": "s1",
+  "dur": 13.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/24_s2.mkv",
+  "type": "slide",
+  "id": "s2",
+  "section": "s2",
+  "dur": 4.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/25_c25.mkv",
+  "type": "speech",
+  "id": "c25",
+  "section": "s2",
+  "dur": 21.16
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/26_c26.mkv",
+  "type": "speech",
+  "id": "c26",
+  "section": "s2",
+  "dur": 4.32
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/27_c27.mkv",
+  "type": "speech",
+  "id": "c27",
+  "section": "s2",
+  "dur": 3.84
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/28_c28.mkv",
+  "type": "speech",
+  "id": "c28",
+  "section": "s2",
+  "dur": 18.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/29_c29.mkv",
+  "type": "speech",
+  "id": "c29",
+  "section": "s2",
+  "dur": 16.08
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/30_c30.mkv",
+  "type": "visual",
+  "id": "c30",
+  "section": "s2",
+  "dur": 3.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/31_c31.mkv",
+  "type": "speech",
+  "id": "c31",
+  "section": "s2",
+  "dur": 6.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/32_c32.mkv",
+  "type": "speech",
+  "id": "c32",
+  "section": "s2",
+  "dur": 19.64
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/33_c33.mkv",
+  "type": "speech",
+  "id": "c33",
+  "section": "s2",
+  "dur": 10.92
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/34_c34.mkv",
+  "type": "speech",
+  "id": "c34",
+  "section": "s2",
+  "dur": 11.6
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/35_s3.mkv",
+  "type": "slide",
+  "id": "s3",
+  "section": "s3",
+  "dur": 4.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/36_c36.mkv",
+  "type": "speech",
+  "id": "c36",
+  "section": "s3",
+  "dur": 19.84
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/37_c37.mkv",
+  "type": "speech",
+  "id": "c37",
+  "section": "s3",
+  "dur": 8.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/38_c38.mkv",
+  "type": "speech",
+  "id": "c38",
+  "section": "s3",
+  "dur": 7.96
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/39_c39.mkv",
+  "type": "speech",
+  "id": "c39",
+  "section": "s3",
+  "dur": 10.72
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/40_c40.mkv",
+  "type": "speech",
+  "id": "c40",
+  "section": "s3",
+  "dur": 7.96
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/41_c41.mkv",
+  "type": "speech",
+  "id": "c41",
+  "section": "s3",
+  "dur": 21.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/42_c42.mkv",
+  "type": "speech",
+  "id": "c42",
+  "section": "s3",
+  "dur": 10.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/43_c43.mkv",
+  "type": "speech",
+  "id": "c43",
+  "section": "s3",
+  "dur": 14.16
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/44_c44.mkv",
+  "type": "speech",
+  "id": "c44",
+  "section": "s3",
+  "dur": 10.84
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/45_c45.mkv",
+  "type": "speech",
+  "id": "c45",
+  "section": "s3",
+  "dur": 17.2
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/46_s4.mkv",
+  "type": "slide",
+  "id": "s4",
+  "section": "s4",
+  "dur": 4.52
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/47_c47.mkv",
+  "type": "speech",
+  "id": "c47",
+  "section": "s4",
+  "dur": 16.48
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/48_c48.mkv",
+  "type": "speech",
+  "id": "c48",
+  "section": "s4",
+  "dur": 4.92
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/49_c49.mkv",
+  "type": "speech",
+  "id": "c49",
+  "section": "s4",
+  "dur": 12.8
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/50_c50.mkv",
+  "type": "speech",
+  "id": "c50",
+  "section": "s4",
+  "dur": 13.28
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/51_c51.mkv",
+  "type": "speech",
+  "id": "c51",
+  "section": "s4",
+  "dur": 9.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/52_c52.mkv",
+  "type": "speech",
+  "id": "c52",
+  "section": "s4",
+  "dur": 11.64
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/53_c53.mkv",
+  "type": "speech",
+  "id": "c53",
+  "section": "s4",
+  "dur": 5.88
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/54_c54.mkv",
+  "type": "speech",
+  "id": "c54",
+  "section": "s4",
+  "dur": 5.4
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/55_c55.mkv",
+  "type": "speech",
+  "id": "c55",
+  "section": "s4",
+  "dur": 5.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/56_s5.mkv",
+  "type": "slide",
+  "id": "s5",
+  "section": "closing",
+  "dur": 6.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/57_c57.mkv",
+  "type": "visual",
+  "id": "c57",
+  "section": "closing",
+  "dur": 4.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/58_c58.mkv",
+  "type": "visual",
+  "id": "c58",
+  "section": "closing",
+  "dur": 3.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/59_c59.mkv",
+  "type": "speech",
+  "id": "c59",
+  "section": "closing",
+  "dur": 19.44
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/60_c60.mkv",
+  "type": "speech",
+  "id": "c60",
+  "section": "closing",
+  "dur": 14.24
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/61_c61.mkv",
+  "type": "speech",
+  "id": "c61",
+  "section": "closing",
+  "dur": 14.28
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/62_c62.mkv",
+  "type": "speech",
+  "id": "c62",
+  "section": "closing",
+  "dur": 3.56
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/63_c63.mkv",
+  "type": "speech",
+  "id": "c63",
+  "section": "closing",
+  "dur": 21.36
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/64_end.mkv",
+  "type": "slide",
+  "id": "end",
+  "section": "closing",
+  "dur": 4.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/65_message.mkv",
+  "type": "slide",
+  "id": "message",
+  "section": "button",
+  "dur": 3.0
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/66_c66.mkv",
+  "type": "speech",
+  "id": "c66",
+  "section": "button",
+  "dur": 26.68
+ },
+ {
+  "file": "/home/jonnatan/hlr/bert-stewart/work/67_sting_outro.mkv",
+  "type": "sting",
+  "id": "sting_outro",
+  "section": "button",
+  "dur": 10.0
+ }
+]

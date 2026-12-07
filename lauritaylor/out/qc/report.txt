@@ -1,0 +1,9 @@
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 6:56.08 (target 6:00.00 to 7:00.00)
+PASS  everyone appears: 24 of 24
+NOTE  not used: v07 (8196681) Exact duplicate of v05 (T.C. Sanders, 'selfless')
+PASS  no black frames over 0.6 s
+PASS  no unexpected silences over 0.7 s
+PASS  loudness -16.1 LUFS integrated (target -16)
+PASS  true peak -0.8 dBFS (at most -0.3, so the AAC encode doesn't clip)
+PASS  every speaker audible: clip medians -19.6 to -15.8 LUFS
