@@ -1,0 +1,119 @@
+{
+ "canvas": [
+  1920,
+  1080
+ ],
+ "pieces": [
+  {
+   "n": 1,
+   "file": "kits/soul-record-sleeve/01.png",
+   "width": 976,
+   "height": 985,
+   "box": {
+    "left": 54,
+    "top": -184,
+    "width": 1435,
+    "height": 1450
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.31,
+   "fullBleed": false
+  },
+  {
+   "n": 2,
+   "file": "kits/soul-record-sleeve/02.png",
+   "width": 316,
+   "height": 328,
+   "box": {
+    "left": 1671,
+    "top": 384,
+    "width": 212,
+    "height": 220
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.68,
+   "fullBleed": false
+  },
+  {
+   "n": 3,
+   "file": "kits/soul-record-sleeve/03.png",
+   "width": 423,
+   "height": 447,
+   "box": {
+    "left": 2,
+    "top": 381,
+    "width": 298,
+    "height": 316
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.63,
+   "fullBleed": false
+  },
+  {
+   "n": 4,
+   "file": "kits/soul-record-sleeve/04.png",
+   "width": 880,
+   "height": 877,
+   "box": {
+    "left": -350,
+    "top": 130,
+    "width": 817,
+    "height": 813
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.19,
+   "fullBleed": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "MUSIC LESSON",
+   "left": 554,
+   "top": 257,
+   "width": 1070,
+   "height": 354,
+   "inGroup": false,
+   "fontFamily": "Monoton",
+   "fontSizePx": 172,
+   "color": "#000000"
+  },
+  {
+   "text": "A journey through sound and emotions",
+   "left": 554,
+   "top": 661,
+   "width": 789,
+   "height": 177,
+   "inGroup": false,
+   "fontFamily": "Harlow Solid",
+   "fontSizePx": 93,
+   "color": "#000000"
+  },
+  {
+   "text": "Presented by: Daniel Gallego Date: 16 April 2040",
+   "left": 1332,
+   "top": 883,
+   "width": 441,
+   "height": 83,
+   "inGroup": false,
+   "fontFamily": "Open Sans Bold",
+   "fontSizePx": 31,
+   "color": "#000000"
+  }
+ ],
+ "label": "Soul Record Sleeve",
+ "slug": "soul-record-sleeve",
+ "brief": "1970s soul album cover art: flowing concentric retro groove stripes in royal blue (#1B3FA8), sky blue (#6FB7F2), cream (#FBF0D9) and warm orange (#F28A2E), a black vinyl record with a blue label, small retro starbursts; deep royal blue field; flat retro illustration, no people, no clocks.",
+ "canvaDesignId": "DAHd_AiZ56g"
+}

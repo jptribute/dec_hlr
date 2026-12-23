@@ -30,11 +30,12 @@
     "startDraft": false
    },
    "ctaDismissals": {
+    "how_heard_survey": true,
     "ornament_promo_banner": true,
     "creator_submissions_grid_interaction_hint": true
    },
    "slideoutStates": {
-    "invitations_view": "individual"
+    "invitations_view": "main"
    },
    "invitationDrafts": {
     "csv": {
@@ -79,7 +80,7 @@
  "highlight_reel_video_url": "",
  "final_video_url": "",
  "creator": "elissa577",
- "collected_at": "2026-11-25T13:16:03.380Z",
+ "collected_at": "2026-12-15T19:00:44.373Z",
  "videos": [
   {
    "id": "8195892",
@@ -42034,6 +42035,40 @@
    ],
    "key": "v24",
    "file": "videos/v24.mp4"
+  },
+  {
+   "id": "8199289",
+   "name": "Judy",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/2c/8721e83b944fc68303896e8d31edbe/IMG_7474.mp4",
+   "duration": "113.08",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v25",
+   "file": "videos/v25.mp4"
+  },
+  {
+   "id": "8217178",
+   "name": "Elissa Batshaw Clair",
+   "accepted": true,
+   "active": true,
+   "flagged": false,
+   "is_intro": false,
+   "video_url": "https://tribute-production-encode.b-cdn.net/53/3caae2138742f687ed16132e0787b8/IMG_5809.mp4",
+   "duration": "47.12",
+   "description": "",
+   "video_url_medium_res": "",
+   "video_url_low_res": "",
+   "captions_checked": false,
+   "captions": [],
+   "key": "v26",
+   "file": "videos/v26.mp4"
   }
  ],
  "photos": [
@@ -42051,7 +42086,7 @@
   }
  ],
  "schema": {
-  "version": 33,
+  "version": 35,
   "overlays": [
    {
     "id": 1,
@@ -43292,6 +43327,108 @@
     "startFromSound": 0,
     "durationInFrames": 3070,
     "mediaSrcDuration": 101.093878
+   },
+   {
+    "id": 2620837776377009,
+    "row": 0,
+    "src": "https://www.tribute.co/karen-batshaw-37938/videos/3d2a8c9729de478d8709f5596010823b/download/",
+    "top": 0,
+    "from": 67577,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "slide-left"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/1b/5dbf9f97b6455f9f4d327e439bdfe3/IMG_7474_0.jpg",
+    "mediaId": "3d2a8c9729de478d8709f5596010823b",
+    "rotation": 0,
+    "uploader": "Judy",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/karen-batshaw-37938/videos/3d2a8c9729de478d8709f5596010823b/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 3392,
+    "mediaSrcDuration": 113.08
+   },
+   {
+    "id": 2596488256154034,
+    "row": 1,
+    "src": "https://tribute-prod-editor-music.tribute.co/212_full_hello-sunshine_0191.mp3",
+    "top": 0,
+    "from": 67577,
+    "left": 0,
+    "type": "sound",
+    "width": 1920,
+    "height": 100,
+    "styles": {
+     "volume": 1,
+     "opacity": 1
+    },
+    "content": "Hello Sunshine",
+    "rotation": 0,
+    "isDragging": false,
+    "startFromSound": 0,
+    "durationInFrames": 3392,
+    "mediaSrcDuration": 190.119184
+   },
+   {
+    "id": 3904046711123673,
+    "row": 0,
+    "src": "https://www.tribute.co/karen-batshaw-37938/videos/01d49a9f09284be898e8d70687d78251/download/",
+    "top": 0,
+    "from": 70969,
+    "left": 0,
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "styles": {
+     "volume": 1,
+     "zIndex": 100,
+     "opacity": 1,
+     "animation": {
+      "exit": "none",
+      "enter": "none"
+     },
+     "objectFit": "contain"
+    },
+    "content": "https://tribute-production-encode.b-cdn.net/92/47e6089b7b40b683694c765158dee7/IMG_5809_0.jpg",
+    "mediaId": "01d49a9f09284be898e8d70687d78251",
+    "rotation": 0,
+    "uploader": "Elissa Batshaw Clair",
+    "isDragging": false,
+    "thumbnailSrc": "https://www.tribute.co/karen-batshaw-37938/videos/01d49a9f09284be898e8d70687d78251/download/?f=lq",
+    "videoStartTime": 0,
+    "durationInFrames": 1414,
+    "mediaSrcDuration": 47.12
+   },
+   {
+    "id": 4362424778561208,
+    "row": 1,
+    "src": "https://tribute-prod-editor-music.tribute.co/212_full_hello-sunshine_0191.mp3",
+    "top": 0,
+    "from": 70969,
+    "left": 0,
+    "type": "sound",
+    "width": 1920,
+    "height": 100,
+    "styles": {
+     "volume": 1,
+     "opacity": 1
+    },
+    "content": "Hello Sunshine",
+    "rotation": 0,
+    "isDragging": false,
+    "startFromSound": 3392,
+    "durationInFrames": 1414,
+    "mediaSrcDuration": 190.119184
    }
   ],
   "nameBadge": {
@@ -43337,8 +43474,9 @@
   "playlist": []
  },
  "hlr_job": {
-  "status": "Assigned",
+  "status": "First draft",
   "needed_by": "",
+  "brief": null,
   "project_notes": "",
   "internal_notes": "",
   "review_url": "",

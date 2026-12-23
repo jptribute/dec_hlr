@@ -1,0 +1,12 @@
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 2:10.36 (target 2:09.00 to 2:25.00)
+FAIL  everyone appears: 11 of 15, missing ['Nicky Dotson', 'Davon McClung', 'Kimberly', 'Kimberly']
+NOTE  not used: v05 (8219055) Customer asked to take it out (draft 1, 1:39)
+NOTE  not used: v06 (8218330) Customer: Davon rerecorded with his wife (v01 replaces it)
+NOTE  not used: v08 (8217572) Customer: replaced by Kimberly's updated video (v19)
+NOTE  not used: v18 (8220222) Kimberly's first retake; the later retake v19 is used
+PASS  no black frames over 0.6 s
+PASS  no unexpected silences over 0.7 s
+PASS  loudness -16.3 LUFS integrated (target -16)
+PASS  true peak -0.8 dBFS (at most -0.3, so the AAC encode doesn't clip)
+PASS  every speaker audible: clip medians -19.1 to -15.2 LUFS

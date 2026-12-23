@@ -1,0 +1,199 @@
+{
+ "segments": [
+  {
+   "id": "sting_intro",
+   "type": "sting",
+   "section": "open",
+   "a": 0.0,
+   "b": 7.0
+  },
+  {
+   "id": "title",
+   "type": "slide",
+   "section": "open",
+   "a": 7.0,
+   "b": 11.4
+  },
+  {
+   "id": "c02",
+   "type": "speech",
+   "section": "intro",
+   "a": 11.4,
+   "b": 15.120000000000001
+  },
+  {
+   "id": "c03",
+   "type": "speech",
+   "section": "intro",
+   "a": 15.120000000000001,
+   "b": 18.64
+  },
+  {
+   "id": "c04",
+   "type": "speech",
+   "section": "intro",
+   "a": 18.64,
+   "b": 24.880000000000003
+  },
+  {
+   "id": "s1",
+   "type": "slide",
+   "section": "s1",
+   "a": 24.880000000000003,
+   "b": 27.28
+  },
+  {
+   "id": "c06",
+   "type": "speech",
+   "section": "s1",
+   "a": 27.28,
+   "b": 32.8
+  },
+  {
+   "id": "c07",
+   "type": "speech",
+   "section": "s1",
+   "a": 32.8,
+   "b": 36.68
+  },
+  {
+   "id": "c08",
+   "type": "speech",
+   "section": "s1",
+   "a": 36.68,
+   "b": 44.44
+  },
+  {
+   "id": "c09",
+   "type": "speech",
+   "section": "s1",
+   "a": 44.44,
+   "b": 49.64
+  },
+  {
+   "id": "c10",
+   "type": "speech",
+   "section": "s1",
+   "a": 49.64,
+   "b": 55.92
+  },
+  {
+   "id": "c11",
+   "type": "speech",
+   "section": "s1",
+   "a": 55.92,
+   "b": 62.400000000000006
+  },
+  {
+   "id": "note",
+   "type": "slide",
+   "section": "s1",
+   "a": 62.400000000000006,
+   "b": 69.4
+  },
+  {
+   "id": "s2",
+   "type": "slide",
+   "section": "s2",
+   "a": 69.4,
+   "b": 71.80000000000001
+  },
+  {
+   "id": "c14",
+   "type": "speech",
+   "section": "s2",
+   "a": 71.80000000000001,
+   "b": 80.24000000000001
+  },
+  {
+   "id": "c15",
+   "type": "speech",
+   "section": "s2",
+   "a": 80.24000000000001,
+   "b": 86.04
+  },
+  {
+   "id": "c16",
+   "type": "speech",
+   "section": "s2",
+   "a": 86.04,
+   "b": 94.04
+  },
+  {
+   "id": "c17",
+   "type": "speech",
+   "section": "s2",
+   "a": 94.04,
+   "b": 96.68
+  },
+  {
+   "id": "c18",
+   "type": "speech",
+   "section": "s2",
+   "a": 96.68,
+   "b": 99.92
+  },
+  {
+   "id": "c19",
+   "type": "speech",
+   "section": "closing",
+   "a": 99.92,
+   "b": 104.8
+  },
+  {
+   "id": "c20",
+   "type": "speech",
+   "section": "closing",
+   "a": 104.8,
+   "b": 111.6
+  },
+  {
+   "id": "c21",
+   "type": "speech",
+   "section": "closing",
+   "a": 111.6,
+   "b": 113.52
+  },
+  {
+   "id": "c22",
+   "type": "speech",
+   "section": "closing",
+   "a": 113.52,
+   "b": 116.75999999999999
+  },
+  {
+   "id": "end",
+   "type": "slide",
+   "section": "closing",
+   "a": 116.75999999999999,
+   "b": 120.35999999999999
+  },
+  {
+   "id": "sting_outro",
+   "type": "sting",
+   "section": "closing",
+   "a": 120.35999999999999,
+   "b": 130.35999999999999
+  }
+ ],
+ "music": [
+  {
+   "file": "6ec70f9f71dd4d6f9b182e776939ce70.mp3",
+   "title": "Diana Ross - I'm Coming Out",
+   "start": 7.0,
+   "end": 71.9,
+   "gainDb": -6.6
+  },
+  {
+   "file": "c22a9e35afaf4103bad4a6b9e12512ec.mp3",
+   "title": "McFadden & Whitehead - Ain't No Stoppin' Us Now",
+   "from": "s2",
+   "start": 69.4,
+   "end": 130.36,
+   "gainDb": -4.0
+  }
+ ],
+ "masterGainDb": 0.0,
+ "start": 7.0,
+ "end": 120.35999999999999
+}

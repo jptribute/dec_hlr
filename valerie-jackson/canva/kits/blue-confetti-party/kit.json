@@ -1,0 +1,72 @@
+{
+ "canvas": [
+  1920,
+  1080
+ ],
+ "pieces": [
+  {
+   "n": 1,
+   "file": "kits/blue-confetti-party/01.png",
+   "width": 500,
+   "height": 1010,
+   "box": {
+    "left": 1519,
+    "top": 455,
+    "width": 404,
+    "height": 817
+   },
+   "rotation": 0.0,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.47,
+   "fullBleed": false
+  },
+  {
+   "n": 2,
+   "file": "kits/blue-confetti-party/02.png",
+   "width": 407,
+   "height": 558,
+   "box": {
+    "left": 12,
+    "top": 29,
+    "width": 290,
+    "height": 399
+   },
+   "rotation": 65.3,
+   "flipX": false,
+   "flipY": false,
+   "inGroup": false,
+   "transparentShare": 0.73,
+   "fullBleed": false
+  }
+ ],
+ "texts": [
+  {
+   "text": "A Celebration to Remember",
+   "left": 326,
+   "top": 236,
+   "width": 1280,
+   "height": 114,
+   "inGroup": false,
+   "fontFamily": "Aharoni CLM Bold",
+   "fontSizePx": 99,
+   "color": "#325BA1"
+  },
+  {
+   "text": "A Video Tribute",
+   "left": 326,
+   "top": 381,
+   "width": 1236,
+   "height": 41,
+   "inGroup": false,
+   "fontFamily": "Bricolage Grotesque Light",
+   "fontSizePx": 31,
+   "color": "#000000"
+  }
+ ],
+ "label": "Blue Confetti Party",
+ "slug": "blue-confetti-party",
+ "brief": "Falling paper confetti and curled streamers in cobalt blue (#1D4ED8), sky blue (#7CC4F8), white and silver, and a cluster of glossy royal blue and pearl balloons; light powder blue field (#EAF4FE); festive and tasteful, decorations at the edges only, no people, no clocks, no words.",
+ "canvaDesignId": "DAHd_Iw256c"
+}

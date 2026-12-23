@@ -1,0 +1,366 @@
+{
+  "targetSec": 400,
+  "toleranceSec": 20,
+  "names": {
+    "v02": "Ben",
+    "v03": "Bryan Clair",
+    "v04": "Gary Kahen",
+    "v05": "Amy",
+    "v06": "Anya",
+    "v07": "Emanuel",
+    "v08": "Michael",
+    "v09": "Emma",
+    "v10": "Scott",
+    "v11": "Julian",
+    "v12": "Elissa Clair",
+    "v13": "Peter",
+    "v14": "Marty Hamed",
+    "v15": "Sophia",
+    "v16": "Harry & Ellen",
+    "v17": "Joel",
+    "v18": "Rita",
+    "v19": "Kelli",
+    "v20": "Drew",
+    "v22": "Laura",
+    "v23": "Debby",
+    "v24": "Gia"
+  },
+  "sections": {
+    "intro": "Intro hellos",
+    "s1": "Chapter I: What you mean to us",
+    "s2": "Chapter II: Stories we treasure",
+    "closing": "Chapter III: Here's to the next chapter"
+  },
+  "edl": [
+    [
+      "sting",
+      "intro"
+    ],
+    [
+      "slide",
+      "title",
+      5.0
+    ],
+    [
+      "section",
+      "intro"
+    ],
+    [
+      "clip",
+      "v03",
+      0.24,
+      4.1
+    ],
+    [
+      "clip",
+      "v10",
+      0.56,
+      2.26
+    ],
+    [
+      "clip",
+      "v13",
+      1.12,
+      4.66
+    ],
+    [
+      "clip",
+      "v09",
+      0.8,
+      2.8
+    ],
+    [
+      "clip",
+      "v14",
+      2.0,
+      5.78
+    ],
+    [
+      "clip",
+      "v17",
+      1.36,
+      4.74
+    ],
+    [
+      "clip",
+      "v06",
+      13.52,
+      26.84
+    ],
+    [
+      "section",
+      "s1"
+    ],
+    [
+      "slide",
+      "s1",
+      4.0
+    ],
+    [
+      "clip",
+      "v20",
+      3.6,
+      16.68
+    ],
+    [
+      "clip",
+      "v05",
+      3.84,
+      22.23
+    ],
+    [
+      "clip",
+      "v04",
+      18.98,
+      32.2
+    ],
+    [
+      "clip",
+      "v06",
+      96.51,
+      114.88
+    ],
+    [
+      "clip",
+      "v20",
+      61.2,
+      86.17
+    ],
+    [
+      "clip",
+      "v12",
+      1.28,
+      14.1
+    ],
+    [
+      "clip",
+      "v18",
+      23.77,
+      32.52
+    ],
+    [
+      "clip",
+      "v04",
+      117.77,
+      131.63
+    ],
+    [
+      "section",
+      "s2"
+    ],
+    [
+      "slide",
+      "s2",
+      4.0
+    ],
+    [
+      "clip",
+      "v08",
+      36.45,
+      46.45
+    ],
+    [
+      "clip",
+      "v08",
+      101.5,
+      134.35
+    ],
+    [
+      "clip",
+      "v16",
+      1.84,
+      16.41
+    ],
+    [
+      "clip",
+      "v13",
+      11.52,
+      23.91
+    ],
+    [
+      "clip",
+      "v02",
+      6.48,
+      21.32
+    ],
+    [
+      "clip",
+      "v15",
+      2.8,
+      15.59
+    ],
+    [
+      "clip",
+      "v22",
+      51.42,
+      60.92
+    ],
+    [
+      "slide",
+      "montage",
+      9.0
+    ],
+    [
+      "section",
+      "closing"
+    ],
+    [
+      "slide",
+      "s3",
+      4.0
+    ],
+    [
+      "manual",
+      "v23",
+      4.5,
+      26.5
+    ],
+    [
+      "clip",
+      "v18",
+      42.05,
+      49.19
+    ],
+    [
+      "clip",
+      "v07",
+      71.14,
+      79.31
+    ],
+    [
+      "clip",
+      "v19",
+      106.28,
+      111.49
+    ],
+    [
+      "clip",
+      "v11",
+      55.79,
+      61.01
+    ],
+    [
+      "clip",
+      "v24",
+      31.44,
+      35.38
+    ],
+    [
+      "clip",
+      "v20",
+      124.61,
+      132.63
+    ],
+    [
+      "clip",
+      "v08",
+      262.1,
+      281.47
+    ],
+    [
+      "slide",
+      "end",
+      3.5
+    ],
+    [
+      "sting",
+      "outro"
+    ]
+  ],
+  "slides": {
+    "title": {
+      "kind": "title",
+      "kicker": "Celebrating 80 years of",
+      "name_lines": [
+        "Karen",
+        "Batshaw"
+      ],
+      "subline": "With love from family and friends",
+      "photo": "cover.png",
+      "ornament": true,
+      "art": "greek_key.png"
+    },
+    "s1": {
+      "kind": "section",
+      "numeral": "I",
+      "kicker": "Chapter one",
+      "title": "What you mean to us",
+      "art": "greek_key.png"
+    },
+    "s2": {
+      "kind": "section",
+      "numeral": "II",
+      "kicker": "Chapter two",
+      "title": "Stories we treasure",
+      "art": "greek_key.png"
+    },
+    "montage": {
+      "kind": "montage",
+      "photos": [
+        "p01.jpg",
+        "p02.jpg",
+        "p03.jpg"
+      ]
+    },
+    "s3": {
+      "kind": "section",
+      "numeral": "III",
+      "kicker": "Chapter three",
+      "title": "Here's to the next chapter",
+      "art": "greek_key.png"
+    },
+    "end": {
+      "kind": "end",
+      "line1": "Happy 80th birthday",
+      "line2": "We love you, Karen",
+      "art": "greek_key.png"
+    }
+  },
+  "music": [
+    {
+      "file": "57_full_human-evolution_0178.mp3",
+      "title": "Human Evolution"
+    },
+    {
+      "file": "Silver_Lakes_128k.mp3",
+      "title": "Silver Lakes",
+      "from": "s2",
+      "skipSec": 2.7
+    },
+    {
+      "file": "Water_Lily_128k.mp3",
+      "title": "Water Lily",
+      "from": "montage"
+    }
+  ],
+  "musicOff": [
+    "v23"
+  ],
+  "design": {
+    "mode": "light",
+    "direction": "Aegean laurel (Canva A, DAHb7dw_S5Y): warm marble-cream field inside a thin Aegean-blue Greek key border, Aegean-blue Cormorant Garamond name, gold-olive laurel sprig and rules, small spaced Montserrat caps; her Greek-author caricature framed on the title; slow sunlit push, letter-rise reveals",
+    "palette": {
+      "bg": "#f4ede1",
+      "bgDeep": "#e7dcc8",
+      "text": "#1f3a6e",
+      "accent": "#a88a4a",
+      "highlight": "#2f528c",
+      "muted": "#6d7486"
+    },
+    "fonts": {
+      "display": "Cormorant Garamond",
+      "body": "Montserrat"
+    }
+  },
+  "gainTrim": {
+    "v20": 3.5,
+    "v23": 5.0,
+    "v24": 3.0,
+    "v14": 3.0,
+    "v06": 3.0
+  },
+  "unused": {
+    "v01": "Silent animated card (caricature, 'Hey Karen! You are loved! Happy Birthday!') with no submitter name or audio",
+    "v21": "Laura's first take; her second take (v22) says the same, tighter"
+  }
+}

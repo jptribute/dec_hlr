@@ -1,6 +1,6 @@
 {
-  "targetSec": 400,
-  "toleranceSec": 20,
+  "targetSec": 900,
+  "toleranceSec": 45,
   "names": {
     "v02": "Ben",
     "v03": "Bryan Clair",
@@ -12,7 +12,7 @@
     "v09": "Emma",
     "v10": "Scott",
     "v11": "Julian",
-    "v12": "Elissa Clair",
+    "v12": "Elissa Batshaw Clair",
     "v13": "Peter",
     "v14": "Marty Hamed",
     "v15": "Sophia",
@@ -23,13 +23,17 @@
     "v20": "Drew",
     "v22": "Laura",
     "v23": "Debby",
-    "v24": "Gia"
+    "v24": "Gia",
+    "v25": "Judy",
+    "v26": "Elissa Batshaw Clair"
   },
   "sections": {
     "intro": "Intro hellos",
     "s1": "Chapter I: What you mean to us",
-    "s2": "Chapter II: Stories we treasure",
-    "closing": "Chapter III: Here's to the next chapter"
+    "s2": "Chapter II: Friends for life",
+    "s3": "Chapter III: The author we admire",
+    "s4": "Chapter IV: Stories we treasure",
+    "closing": "Chapter V: Here's to the next chapter"
   },
   "edl": [
     [
@@ -67,7 +71,7 @@
       "clip",
       "v09",
       0.8,
-      2.8
+      7.46
     ],
     [
       "clip",
@@ -112,7 +116,19 @@
       "clip",
       "v04",
       18.98,
-      32.2
+      44.04
+    ],
+    [
+      "clip",
+      "v10",
+      14.79,
+      27.54
+    ],
+    [
+      "clip",
+      "v05",
+      80.5,
+      99.7
     ],
     [
       "clip",
@@ -128,21 +144,15 @@
     ],
     [
       "clip",
-      "v12",
-      1.28,
-      14.1
+      "v05",
+      200.78,
+      215.03
     ],
     [
       "clip",
-      "v18",
-      23.77,
-      32.52
-    ],
-    [
-      "clip",
-      "v04",
-      117.77,
-      131.63
+      "v26",
+      3.52,
+      45.76
     ],
     [
       "section",
@@ -155,15 +165,35 @@
     ],
     [
       "clip",
-      "v08",
-      36.45,
-      46.45
+      "v18",
+      1.04,
+      10.98
     ],
     [
       "clip",
-      "v08",
-      101.5,
-      134.35
+      "v25",
+      1.04,
+      29.68
+    ],
+    [
+      "clip",
+      "v22",
+      3.76,
+      18.45
+    ],
+    [
+      "clip",
+      "v22",
+      43.19,
+      60.92,
+      {
+        "frame": [
+          0.5,
+          0.45,
+          0.82,
+          0.5625
+        ]
+      }
     ],
     [
       "clip",
@@ -173,9 +203,125 @@
     ],
     [
       "clip",
+      "v25",
+      40.32,
+      78.83
+    ],
+    [
+      "clip",
       "v13",
-      11.52,
-      23.91
+      5.12,
+      35.52
+    ],
+    [
+      "clip",
+      "v19",
+      9.2,
+      21.3
+    ],
+    [
+      "clip",
+      "v19",
+      60.23,
+      73.41
+    ],
+    [
+      "clip",
+      "v25",
+      90.72,
+      105.7
+    ],
+    [
+      "section",
+      "s3"
+    ],
+    [
+      "slide",
+      "s3",
+      4.0
+    ],
+    [
+      "clip",
+      "v12",
+      1.28,
+      14.1
+    ],
+    [
+      "clip",
+      "v04",
+      107.39,
+      131.63
+    ],
+    [
+      "clip",
+      "v18",
+      11.36,
+      32.52
+    ],
+    [
+      "clip",
+      "v12",
+      31.66,
+      44.55
+    ],
+    [
+      "clip",
+      "v24",
+      25.16,
+      31.44
+    ],
+    [
+      "clip",
+      "v15",
+      22.62,
+      38.77
+    ],
+    [
+      "clip",
+      "v14",
+      34.9,
+      49.41
+    ],
+    [
+      "section",
+      "s4"
+    ],
+    [
+      "slide",
+      "s4",
+      4.0
+    ],
+    [
+      "clip",
+      "v08",
+      36.45,
+      46.45
+    ],
+    [
+      "clip",
+      "v08",
+      55.15,
+      66.02,
+      {
+        "frame": [
+          0.5,
+          0.45,
+          0.82,
+          0.5625
+        ]
+      }
+    ],
+    [
+      "clip",
+      "v08",
+      101.5,
+      134.35
+    ],
+    [
+      "clip",
+      "v15",
+      2.8,
+      21.77
     ],
     [
       "clip",
@@ -185,15 +331,61 @@
     ],
     [
       "clip",
-      "v15",
-      2.8,
-      15.59
+      "v11",
+      18.52,
+      39.65
     ],
     [
       "clip",
-      "v22",
-      51.42,
-      60.92
+      "v07",
+      25.94,
+      50.73
+    ],
+    [
+      "clip",
+      "v08",
+      155.41,
+      160.4
+    ],
+    [
+      "clip",
+      "v08",
+      182.88,
+      198.82,
+      {
+        "frame": [
+          0.5,
+          0.45,
+          0.82,
+          0.5625
+        ]
+      }
+    ],
+    [
+      "clip",
+      "v08",
+      203.36,
+      216.69
+    ],
+    [
+      "clip",
+      "v08",
+      233.06,
+      245.87,
+      {
+        "frame": [
+          0.5,
+          0.45,
+          0.82,
+          0.5625
+        ]
+      }
+    ],
+    [
+      "clip",
+      "v08",
+      254.57,
+      260.43
     ],
     [
       "slide",
@@ -206,7 +398,7 @@
     ],
     [
       "slide",
-      "s3",
+      "s5",
       4.0
     ],
     [
@@ -214,6 +406,12 @@
       "v23",
       4.5,
       26.5
+    ],
+    [
+      "clip",
+      "v20",
+      95.93,
+      118.74
     ],
     [
       "clip",
@@ -229,9 +427,9 @@
     ],
     [
       "clip",
-      "v19",
-      106.28,
-      111.49
+      "v25",
+      106.56,
+      112.02
     ],
     [
       "clip",
@@ -241,9 +439,27 @@
     ],
     [
       "clip",
+      "v09",
+      70.0,
+      81.53
+    ],
+    [
+      "clip",
+      "v14",
+      53.3,
+      56.84
+    ],
+    [
+      "clip",
       "v24",
       31.44,
       35.38
+    ],
+    [
+      "clip",
+      "v05",
+      311.89,
+      323.91
     ],
     [
       "clip",
@@ -291,7 +507,7 @@
       "kind": "section",
       "numeral": "II",
       "kicker": "Chapter two",
-      "title": "Stories we treasure",
+      "title": "Friends for life",
       "art": "greek_key.png"
     },
     "montage": {
@@ -306,13 +522,27 @@
       "kind": "section",
       "numeral": "III",
       "kicker": "Chapter three",
-      "title": "Here's to the next chapter",
+      "title": "The author we admire",
       "art": "greek_key.png"
     },
     "end": {
       "kind": "end",
       "line1": "Happy 80th birthday",
       "line2": "We love you, Karen",
+      "art": "greek_key.png"
+    },
+    "s4": {
+      "kind": "section",
+      "numeral": "IV",
+      "kicker": "Chapter four",
+      "title": "Stories we treasure",
+      "art": "greek_key.png"
+    },
+    "s5": {
+      "kind": "section",
+      "numeral": "V",
+      "kicker": "Chapter five",
+      "title": "Here's to the next chapter",
       "art": "greek_key.png"
     }
   },
@@ -322,15 +552,46 @@
       "title": "Human Evolution"
     },
     {
+      "file": "Open_Highway_128k.mp3",
+      "title": "Open Highway",
+      "from": "c16"
+    },
+    {
       "file": "Silver_Lakes_128k.mp3",
       "title": "Silver Lakes",
       "from": "s2",
       "skipSec": 2.7
     },
     {
+      "file": "184_full_good-people_0151.mp3",
+      "title": "Good People",
+      "from": "c26"
+    },
+    {
+      "file": "116_full_where-we-go-2_0152.mp3",
+      "title": "Where We Go",
+      "from": "s3"
+    },
+    {
+      "file": "212_full_hello-sunshine_0191.mp3",
+      "title": "Hello Sunshine",
+      "from": "s4"
+    },
+    {
+      "file": "Desert_Sky_128k.mp3",
+      "title": "Desert Sky",
+      "from": "c46",
+      "skipSec": 0.7
+    },
+    {
       "file": "Water_Lily_128k.mp3",
       "title": "Water Lily",
       "from": "montage"
+    },
+    {
+      "file": "Golden_Days_128k.mp3",
+      "title": "Golden Days",
+      "from": "c54"
     }
   ],
   "musicOff": [
@@ -362,5 +623,8 @@
   "unused": {
     "v01": "Silent animated card (caricature, 'Hey Karen! You are loved! Happy Birthday!') with no submitter name or audio",
     "v21": "Laura's first take; her second take (v22) says the same, tighter"
-  }
+  },
+  "noLabel": [
+    "v12"
+  ]
 }

@@ -1,0 +1,57 @@
+{
+ "targetSec": 137, "toleranceSec": 8,
+ "names": {"v01": "Davon and Endia", "v19": "Kimberly"},
+ "gainTrim": {"v04": 2.5, "v01": 2.0},
+ "fadeOutMs": {"v01": 60, "v04": 50, "v19": 50},
+ "noLabel": ["v03", "v04", "v13", "v14"],
+ "unused": {
+  "v05": "Customer asked to take it out (draft 1, 1:39)",
+  "v06": "Customer: Davon rerecorded with his wife (v01 replaces it)",
+  "v08": "Customer: replaced by Kimberly's updated video (v19)",
+  "v18": "Kimberly's first retake; the later retake v19 is used"},
+ "sections": {"intro": "Intro hellos", "s1": "What you mean to us", "s2": "The next chapter", "closing": "With love"},
+ "edl": [
+  ["sting","intro"],
+  ["slide","title",4.4],
+  ["section","intro"],
+  ["clip","v04",22.8,26.3],
+  ["clip","v17",0.24,3.6],
+  ["clip","v01",0.4,5.9],
+  ["section","s1"],
+  ["slide","s1",2.4],
+  ["clip","v10",29.14,34.6],
+  ["clip","v02",19.3,22.6],
+  ["clip","v12",6.08,13.6],
+  ["clip","v15",8.66,14.1],
+  ["clip","v11",9.28,15.4],
+  ["clip","v16",12.08,18.0],
+  ["slide","note",7.0],
+  ["section","s2"],
+  ["slide","s2",2.4],
+  ["clip","v19",28.5,36.6],
+  ["clip","v09",7.92,13.5],
+  ["clip","v01",6.56,13.5],
+  ["clip","v13",12.42,14.7],
+  ["clip","v14",20.6,23.5],
+  ["section","closing"],
+  ["clip","v03",21.77,26.1],
+  ["clip","v07",4.8,11.0],
+  ["clip","v11",36.8,38.6],
+  ["clip","v04",74.5,77.5],
+  ["slide","end",3.6],
+  ["sting","outro"]
+ ],
+ "slides": {
+  "title": {"kind":"title","kicker":"Happy Retirement","name_lines":["Valerie","Jackson"],"subline":"With love from all of us","photo":"cover.png"},
+  "s1": {"kind":"section","title":"What you|mean to us"},
+  "note": {"kind":"note","lines":["Sister, you’ve been a rock in the family and I thank God for every day for you. I love you. Enjoy your retirement."],"from":"Love, Tony and Anne","photo":"p48.jpg"},
+  "s2": {"kind":"section","title":"The next chapter"},
+  "end": {"kind":"note","lines":[],"from":"We love you, Val!","photo":"p01.jpg","big":true}
+ },
+ "music": [
+  {"file":"6ec70f9f71dd4d6f9b182e776939ce70.mp3","title":"Diana Ross - I'm Coming Out"},
+  {"file":"c22a9e35afaf4103bad4a6b9e12512ec.mp3","title":"McFadden & Whitehead - Ain't No Stoppin' Us Now","from":"s2"}
+ ],
+ "design": {"variant":"confetti","mode":"light","direction":"Blue confetti party (Canva API kit DAHd_Iw256c, rebuilt in code): powder-blue field, falling cobalt, sky and white confetti, glossy blue and pearl balloon clusters floating up; royal-blue Yellowtail script name with Nunito; Val's dancing portrait in a tilted white frame, bouncy pop-in",
+  "palette":{"bg":"#F2F9FF","bgDeep":"#CFE8FC","text":"#1B45B8","accent":"#2468CC","highlight":"#7CC4F8","muted":"#33517F"},"fonts":{"display":"Yellowtail","body":"Nunito"}}
+}

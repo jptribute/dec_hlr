@@ -1,10 +1,10 @@
 PASS  format h264 1920x1080 25/1 / aac 48000 Hz
-PASS  length 6:41.92 (target 6:20.00 to 7:00.00)
-FAIL  everyone appears: 22 of 23, missing ['Laura']
+PASS  length 15:23.84 (target 14:15.00 to 15:45.00)
+PASS  everyone appears: 24 of 24
 NOTE  not used: v01 (8195892) Silent animated card (caricature, 'Hey Karen! You are loved! Happy Birthday!') with no submitter name or audio
 NOTE  not used: v21 (8142515) Laura's first take; her second take (v22) says the same, tighter
 PASS  no black frames over 0.6 s
 PASS  no unexpected silences over 0.7 s
-PASS  loudness -15.7 LUFS integrated (target -16)
-PASS  true peak -0.8 dBFS (at most -0.3, so the AAC encode doesn't clip)
-FAIL  every speaker audible: clip medians -20.3 to -15.5 LUFS; quiet: ['Marty Hamed at 0:24.80 (-20.3); add a gainTrim for v14']
+PASS  loudness -15.8 LUFS integrated (target -16)
+PASS  true peak -0.6 dBFS (at most -0.3, so the AAC encode doesn't clip)
+PASS  every speaker audible: clip medians -20.0 to -13.6 LUFS

@@ -1,0 +1,53 @@
+{
+  "_comment": "The editorial decisions for one reel. Copy to <work>/project.json and fill in from the transcripts (words.py). Clip times are approximate; timeline.py snaps them to word boundaries. Re-run timeline.py after every change.",
+  "targetSec": 240,
+  "toleranceSec": 15,
+  "names": {"v02": "Alex Rivera", "v03": "Sam", "v04": "Jordan Lee"},
+  "sections": {
+    "intro": "Intro hellos",
+    "s1": "Part I: What you've meant to us",
+    "s2": "Part II: Favorite memories",
+    "closing": "Part III: Here's to the next chapter"
+  },
+  "edl": [
+    ["sting", "intro"],
+    ["slide", "title", 5.0],
+    ["section", "intro"],
+    ["clip", "v03", 0.72, 3.30],
+    ["clip", "v02", 4.88, 11.22],
+    ["section", "s1"],
+    ["slide", "s1", 4.0],
+    ["clip", "v04", 25.18, 38.60],
+    ["section", "s2"],
+    ["slide", "s2", 4.0],
+    ["clip", "v02", 52.09, 60.91],
+    ["slide", "message", 7.0],
+    ["section", "closing"],
+    ["slide", "s3", 5.0],
+    ["clip", "v04", 121.48, 130.54],
+    ["slide", "end", 3.5],
+    ["sting", "outro"]
+  ],
+  "slides": {
+    "title": {"kind": "title", "kicker": "Celebrating the retirement of", "name_lines": ["First", "Last"], "subline": "With gratitude from all of us", "photo": "cover.png"},
+    "s1": {"kind": "section", "numeral": "I", "kicker": "Part one", "title": "What you've meant to us"},
+    "s2": {"kind": "section", "numeral": "II", "kicker": "Part two", "title": "Favorite memories"},
+    "s3": {"kind": "section", "numeral": "III", "kicker": "Part three", "title": "Here's to the next chapter", "photos": ["p02.jpg", "p01.jpg"]},
+    "message": {"kind": "message", "kicker": "A note for you", "text": "It has been a joy working with you. You have left an amazing legacy."},
+    "end": {"kind": "end", "line1": "Congratulations", "line2": "Happy retirement"},
+    "_title_from_canva_or_the_full_tribute": {"kind": "title", "src": "src/title.mp4", "srcStart": 0}
+  },
+  "music": [
+    {"file": "Golden_Days_128k.mp3", "title": "Golden Days"},
+    {"file": "Open_Highway_128k.mp3", "title": "Open Highway", "from": "s2"}
+  ],
+  "design": {
+    "_comment": "Placeholder only: read the vibe and browse Canva first (references/creative-direction.md). mode is light or dark; a slide can add \"art\": \"<transparent png in src/photos>\".",
+    "mode": "dark",
+    "direction": "Deep forest green, cream and terracotta; Playfair Display + Montserrat; slow cinematic push, soft warm light, letter-staggered reveals",
+    "palette": {"bg": "#11251c", "bgDeep": "#0a1812", "text": "#f3ead8", "accent": "#c8734f", "highlight": "#d9b26f", "muted": "#a9b5a8"},
+    "fonts": {"display": "Playfair Display", "body": "Montserrat"}
+  },
+  "gainTrim": {"v02": 1.5},
+  "unused": {"v01": "Silent animated card with no submitter name or captions"}
+}

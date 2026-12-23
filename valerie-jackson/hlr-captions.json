@@ -1,0 +1,3625 @@
+{
+ "8220086": {
+  "video_url": "https://tribute-production-encode.b-cdn.net/3c/8434a690bd4c55a791b15cd070161d/IMG_2774.mp4",
+  "captions": [
+   {
+    "text": "Congratulations, grandma, on your",
+    "startMs": 560,
+    "endMs": 3220,
+    "timestampMs": null,
+    "confidence": 0.9804077175,
+    "words": [
+     {
+      "word": "Congratulations,",
+      "startMs": 560,
+      "endMs": 1060,
+      "confidence": 0.9572754
+     },
+     {
+      "word": "grandma,",
+      "startMs": 1680,
+      "endMs": 2180,
+      "confidence": 0.96435547
+     },
+     {
+      "word": "on",
+      "startMs": 2560,
+      "endMs": 2720,
+      "confidence": 1.0
+     },
+     {
+      "word": "your",
+      "startMs": 2720,
+      "endMs": 3220,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "retirement.",
+    "startMs": 3280,
+    "endMs": 3780,
+    "timestampMs": null,
+    "confidence": 0.99902344,
+    "words": [
+     {
+      "word": "retirement.",
+      "startMs": 3280,
+      "endMs": 3780,
+      "confidence": 0.99902344
+     }
+    ]
+   },
+   {
+    "text": "We are so happy for you.",
+    "startMs": 4000,
+    "endMs": 6260,
+    "timestampMs": null,
+    "confidence": 0.9978841166666667,
+    "words": [
+     {
+      "word": "We",
+      "startMs": 4000,
+      "endMs": 4240,
+      "confidence": 1.0
+     },
+     {
+      "word": "are",
+      "startMs": 4240,
+      "endMs": 4640,
+      "confidence": 0.9873047
+     },
+     {
+      "word": "so",
+      "startMs": 4640,
+      "endMs": 5120,
+      "confidence": 1.0
+     },
+     {
+      "word": "happy",
+      "startMs": 5120,
+      "endMs": 5520,
+      "confidence": 1.0
+     },
+     {
+      "word": "for",
+      "startMs": 5520,
+      "endMs": 5760,
+      "confidence": 1.0
+     },
+     {
+      "word": "you.",
+      "startMs": 5760,
+      "endMs": 6260,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "It's time to travel now, so come",
+    "startMs": 6480,
+    "endMs": 8240,
+    "timestampMs": null,
+    "confidence": 0.9745744914285714,
+    "words": [
+     {
+      "word": "It's",
+      "startMs": 6480,
+      "endMs": 6720,
+      "confidence": 0.9995117
+     },
+     {
+      "word": "time",
+      "startMs": 6720,
+      "endMs": 6960,
+      "confidence": 1.0
+     },
+     {
+      "word": "to",
+      "startMs": 6960,
+      "endMs": 7120,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "travel",
+      "startMs": 7120,
+      "endMs": 7520,
+      "confidence": 1.0
+     },
+     {
+      "word": "now,",
+      "startMs": 7520,
+      "endMs": 7760,
+      "confidence": 0.826416
+     },
+     {
+      "word": "so",
+      "startMs": 7760,
+      "endMs": 8080,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "come",
+      "startMs": 8080,
+      "endMs": 8240,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "on down here to Houston.",
+    "startMs": 8240,
+    "endMs": 9360,
+    "timestampMs": null,
+    "confidence": 0.9770507820000001,
+    "words": [
+     {
+      "word": "on",
+      "startMs": 8240,
+      "endMs": 8400,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "down",
+      "startMs": 8400,
+      "endMs": 8560,
+      "confidence": 1.0
+     },
+     {
+      "word": "here",
+      "startMs": 8560,
+      "endMs": 8800,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "to",
+      "startMs": 8800,
+      "endMs": 8880,
+      "confidence": 0.99316406
+     },
+     {
+      "word": "Houston.",
+      "startMs": 8880,
+      "endMs": 9360,
+      "confidence": 0.89404297
+     }
+    ]
+   },
+   {
+    "text": "Come see your grandkids.",
+    "startMs": 9360,
+    "endMs": 10500,
+    "timestampMs": null,
+    "confidence": 0.99068196,
+    "words": [
+     {
+      "word": "Come",
+      "startMs": 9360,
+      "endMs": 9600,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "see",
+      "startMs": 9600,
+      "endMs": 9760,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "your",
+      "startMs": 9760,
+      "endMs": 10000,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "grandkids.",
+      "startMs": 10000,
+      "endMs": 10500,
+      "confidence": 0.96761066
+     }
+    ]
+   },
+   {
+    "text": "Absolutely.",
+    "startMs": 10960,
+    "endMs": 11440,
+    "timestampMs": null,
+    "confidence": 0.68066406,
+    "words": [
+     {
+      "word": "Absolutely.",
+      "startMs": 10960,
+      "endMs": 11440,
+      "confidence": 0.68066406
+     }
+    ]
+   },
+   {
+    "text": "Grandma, we love you.",
+    "startMs": 11440,
+    "endMs": 13060,
+    "timestampMs": null,
+    "confidence": 0.998128245,
+    "words": [
+     {
+      "word": "Grandma,",
+      "startMs": 11440,
+      "endMs": 11940,
+      "confidence": 0.9944661
+     },
+     {
+      "word": "we",
+      "startMs": 12000,
+      "endMs": 12240,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "love",
+      "startMs": 12240,
+      "endMs": 12560,
+      "confidence": 1.0
+     },
+     {
+      "word": "you.",
+      "startMs": 12560,
+      "endMs": 13060,
+      "confidence": 0.99902344
+     }
+    ]
+   },
+   {
+    "text": "Congratulations, and you will always and",
+    "startMs": 13335,
+    "endMs": 15975,
+    "timestampMs": null,
+    "confidence": 0.9298502566666667,
+    "words": [
+     {
+      "word": "Congratulations,",
+      "startMs": 13335,
+      "endMs": 13835,
+      "confidence": 0.7583008
+     },
+     {
+      "word": "and",
+      "startMs": 14295,
+      "endMs": 14695,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "you",
+      "startMs": 14695,
+      "endMs": 14935,
+      "confidence": 1.0
+     },
+     {
+      "word": "will",
+      "startMs": 14935,
+      "endMs": 15255,
+      "confidence": 0.9838867
+     },
+     {
+      "word": "always",
+      "startMs": 15255,
+      "endMs": 15735,
+      "confidence": 1.0
+     },
+     {
+      "word": "and",
+      "startMs": 15735,
+      "endMs": 15975,
+      "confidence": 0.8378906
+     }
+    ]
+   },
+   {
+    "text": "will continue to always be a light",
+    "startMs": 15975,
+    "endMs": 18075,
+    "timestampMs": null,
+    "confidence": 0.9939313642857143,
+    "words": [
+     {
+      "word": "will",
+      "startMs": 15975,
+      "endMs": 16215,
+      "confidence": 0.96435547
+     },
+     {
+      "word": "continue",
+      "startMs": 16215,
+      "endMs": 16535,
+      "confidence": 1.0
+     },
+     {
+      "word": "to",
+      "startMs": 16535,
+      "endMs": 16695,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "always",
+      "startMs": 16695,
+      "endMs": 17015,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "be",
+      "startMs": 17015,
+      "endMs": 17415,
+      "confidence": 1.0
+     },
+     {
+      "word": "a",
+      "startMs": 17415,
+      "endMs": 17575,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "light",
+      "startMs": 17575,
+      "endMs": 18075,
+      "confidence": 0.99902344
+     }
+    ]
+   },
+   {
+    "text": "to the mount.",
+    "startMs": 18135,
+    "endMs": 19115,
+    "timestampMs": null,
+    "confidence": 0.9236653566666666,
+    "words": [
+     {
+      "word": "to",
+      "startMs": 18135,
+      "endMs": 18375,
+      "confidence": 1.0
+     },
+     {
+      "word": "the",
+      "startMs": 18375,
+      "endMs": 18615,
+      "confidence": 0.97998047
+     },
+     {
+      "word": "mount.",
+      "startMs": 18615,
+      "endMs": 19115,
+      "confidence": 0.7910156
+     }
+    ]
+   },
+   {
+    "text": "And always remember, when you take care",
+    "startMs": 19255,
+    "endMs": 21655,
+    "timestampMs": null,
+    "confidence": 0.9807477685714286,
+    "words": [
+     {
+      "word": "And",
+      "startMs": 19255,
+      "endMs": 19575,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "always",
+      "startMs": 19575,
+      "endMs": 19975,
+      "confidence": 0.97998047
+     },
+     {
+      "word": "remember,",
+      "startMs": 19975,
+      "endMs": 20475,
+      "confidence": 0.88623047
+     },
+     {
+      "word": "when",
+      "startMs": 20855,
+      "endMs": 21095,
+      "confidence": 1.0
+     },
+     {
+      "word": "you",
+      "startMs": 21095,
+      "endMs": 21255,
+      "confidence": 1.0
+     },
+     {
+      "word": "take",
+      "startMs": 21255,
+      "endMs": 21415,
+      "confidence": 1.0
+     },
+     {
+      "word": "care",
+      "startMs": 21415,
+      "endMs": 21655,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "of God's business, he will always take",
+    "startMs": 21655,
+    "endMs": 23495,
+    "timestampMs": null,
+    "confidence": 0.98018973,
+    "words": [
+     {
+      "word": "of",
+      "startMs": 21655,
+      "endMs": 21735,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "God's",
+      "startMs": 21735,
+      "endMs": 22055,
+      "confidence": 0.89697266
+     },
+     {
+      "word": "business,",
+      "startMs": 22055,
+      "endMs": 22535,
+      "confidence": 0.99853516
+     },
+     {
+      "word": "he",
+      "startMs": 22535,
+      "endMs": 22775,
+      "confidence": 0.9707031
+     },
+     {
+      "word": "will",
+      "startMs": 22775,
+      "endMs": 22935,
+      "confidence": 1.0
+     },
+     {
+      "word": "always",
+      "startMs": 22935,
+      "endMs": 23255,
+      "confidence": 1.0
+     },
+     {
+      "word": "take",
+      "startMs": 23255,
+      "endMs": 23495,
+      "confidence": 0.99902344
+     }
+    ]
+   },
+   {
+    "text": "care of your business.",
+    "startMs": 23495,
+    "endMs": 24635,
+    "timestampMs": null,
+    "confidence": 0.9987793,
+    "words": [
+     {
+      "word": "care",
+      "startMs": 23495,
+      "endMs": 23735,
+      "confidence": 1.0
+     },
+     {
+      "word": "of",
+      "startMs": 23735,
+      "endMs": 23815,
+      "confidence": 0.9951172
+     },
+     {
+      "word": "your",
+      "startMs": 23815,
+      "endMs": 24135,
+      "confidence": 1.0
+     },
+     {
+      "word": "business.",
+      "startMs": 24135,
+      "endMs": 24635,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "We love you.",
+    "startMs": 24775,
+    "endMs": 25835,
+    "timestampMs": null,
+    "confidence": 0.81380208,
+    "words": [
+     {
+      "word": "We",
+      "startMs": 24775,
+      "endMs": 25015,
+      "confidence": 0.7294922
+     },
+     {
+      "word": "love",
+      "startMs": 25015,
+      "endMs": 25335,
+      "confidence": 0.9160156
+     },
+     {
+      "word": "you.",
+      "startMs": 25335,
+      "endMs": 25835,
+      "confidence": 0.79589844
+     }
+    ]
+   },
+   {
+    "text": "We love you.",
+    "startMs": 25895,
+    "endMs": 26795,
+    "timestampMs": null,
+    "confidence": 0.9355468866666667,
+    "words": [
+     {
+      "word": "We",
+      "startMs": 25895,
+      "endMs": 26055,
+      "confidence": 0.8154297
+     },
+     {
+      "word": "love",
+      "startMs": 26055,
+      "endMs": 26295,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "you.",
+      "startMs": 26295,
+      "endMs": 26795,
+      "confidence": 0.99316406
+     }
+    ]
+   }
+  ]
+ },
+ "8219923": {
+  "video_url": "https://tribute-production-encode.b-cdn.net/e9/0bdbd388d243e9b9f18e0f10fdba3c/IMG_8139.mp4",
+  "captions": [
+   {
+    "text": "Congratulations, grandma bow, on your",
+    "startMs": 1360,
+    "endMs": 3360,
+    "timestampMs": null,
+    "confidence": 0.86486816,
+    "words": [
+     {
+      "word": "Congratulations,",
+      "startMs": 1360,
+      "endMs": 1860,
+      "confidence": 0.9699707
+     },
+     {
+      "word": "grandma",
+      "startMs": 2240,
+      "endMs": 2640,
+      "confidence": 0.7182617
+     },
+     {
+      "word": "bow,",
+      "startMs": 2640,
+      "endMs": 2960,
+      "confidence": 0.63708496
+     },
+     {
+      "word": "on",
+      "startMs": 2960,
+      "endMs": 3120,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "your",
+      "startMs": 3120,
+      "endMs": 3360,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "retirement.",
+    "startMs": 3360,
+    "endMs": 3860,
+    "timestampMs": null,
+    "confidence": 1.0,
+    "words": [
+     {
+      "word": "retirement.",
+      "startMs": 3360,
+      "endMs": 3860,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "I am so grateful to have been",
+    "startMs": 5040,
+    "endMs": 6800,
+    "timestampMs": null,
+    "confidence": 1.0,
+    "words": [
+     {
+      "word": "I",
+      "startMs": 5040,
+      "endMs": 5200,
+      "confidence": 1.0
+     },
+     {
+      "word": "am",
+      "startMs": 5200,
+      "endMs": 5440,
+      "confidence": 1.0
+     },
+     {
+      "word": "so",
+      "startMs": 5440,
+      "endMs": 5680,
+      "confidence": 1.0
+     },
+     {
+      "word": "grateful",
+      "startMs": 5680,
+      "endMs": 6080,
+      "confidence": 1.0
+     },
+     {
+      "word": "to",
+      "startMs": 6080,
+      "endMs": 6160,
+      "confidence": 1.0
+     },
+     {
+      "word": "have",
+      "startMs": 6160,
+      "endMs": 6400,
+      "confidence": 1.0
+     },
+     {
+      "word": "been",
+      "startMs": 6400,
+      "endMs": 6800,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "a recipient of your love and your",
+    "startMs": 6800,
+    "endMs": 8800,
+    "timestampMs": null,
+    "confidence": 0.9947684142857144,
+    "words": [
+     {
+      "word": "a",
+      "startMs": 6800,
+      "endMs": 7200,
+      "confidence": 1.0
+     },
+     {
+      "word": "recipient",
+      "startMs": 7200,
+      "endMs": 7700,
+      "confidence": 1.0
+     },
+     {
+      "word": "of",
+      "startMs": 7840,
+      "endMs": 8000,
+      "confidence": 1.0
+     },
+     {
+      "word": "your",
+      "startMs": 8000,
+      "endMs": 8160,
+      "confidence": 1.0
+     },
+     {
+      "word": "love",
+      "startMs": 8160,
+      "endMs": 8400,
+      "confidence": 1.0
+     },
+     {
+      "word": "and",
+      "startMs": 8400,
+      "endMs": 8560,
+      "confidence": 0.9633789
+     },
+     {
+      "word": "your",
+      "startMs": 8560,
+      "endMs": 8800,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "service.",
+    "startMs": 8800,
+    "endMs": 9300,
+    "timestampMs": null,
+    "confidence": 0.9995117,
+    "words": [
+     {
+      "word": "service.",
+      "startMs": 8800,
+      "endMs": 9300,
+      "confidence": 0.9995117
+     }
+    ]
+   },
+   {
+    "text": "You went from miss bow to grandma",
+    "startMs": 9840,
+    "endMs": 11840,
+    "timestampMs": null,
+    "confidence": 0.9813755628571429,
+    "words": [
+     {
+      "word": "You",
+      "startMs": 9840,
+      "endMs": 10080,
+      "confidence": 0.9951172
+     },
+     {
+      "word": "went",
+      "startMs": 10080,
+      "endMs": 10320,
+      "confidence": 1.0
+     },
+     {
+      "word": "from",
+      "startMs": 10320,
+      "endMs": 10720,
+      "confidence": 1.0
+     },
+     {
+      "word": "miss",
+      "startMs": 10720,
+      "endMs": 11040,
+      "confidence": 0.9902344
+     },
+     {
+      "word": "bow",
+      "startMs": 11040,
+      "endMs": 11280,
+      "confidence": 0.89208984
+     },
+     {
+      "word": "to",
+      "startMs": 11280,
+      "endMs": 11440,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "grandma",
+      "startMs": 11440,
+      "endMs": 11840,
+      "confidence": 0.99609375
+     }
+    ]
+   },
+   {
+    "text": "bow, and I went from Kiki to",
+    "startMs": 11840,
+    "endMs": 13760,
+    "timestampMs": null,
+    "confidence": 0.9668317485714286,
+    "words": [
+     {
+      "word": "bow,",
+      "startMs": 11840,
+      "endMs": 12080,
+      "confidence": 0.9279785
+     },
+     {
+      "word": "and",
+      "startMs": 12080,
+      "endMs": 12320,
+      "confidence": 1.0
+     },
+     {
+      "word": "I",
+      "startMs": 12320,
+      "endMs": 12480,
+      "confidence": 1.0
+     },
+     {
+      "word": "went",
+      "startMs": 12480,
+      "endMs": 12720,
+      "confidence": 1.0
+     },
+     {
+      "word": "from",
+      "startMs": 12720,
+      "endMs": 13040,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "Kiki",
+      "startMs": 13040,
+      "endMs": 13520,
+      "confidence": 0.8408203
+     },
+     {
+      "word": "to",
+      "startMs": 13520,
+      "endMs": 13760,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "Kiana.",
+    "startMs": 13760,
+    "endMs": 14260,
+    "timestampMs": null,
+    "confidence": 0.9523112,
+    "words": [
+     {
+      "word": "Kiana.",
+      "startMs": 13760,
+      "endMs": 14260,
+      "confidence": 0.9523112
+     }
+    ]
+   },
+   {
+    "text": "I know those name changes seem simple,",
+    "startMs": 14755,
+    "endMs": 16755,
+    "timestampMs": null,
+    "confidence": 0.9835379542857143,
+    "words": [
+     {
+      "word": "I",
+      "startMs": 14755,
+      "endMs": 14915,
+      "confidence": 1.0
+     },
+     {
+      "word": "know",
+      "startMs": 14915,
+      "endMs": 14995,
+      "confidence": 1.0
+     },
+     {
+      "word": "those",
+      "startMs": 14995,
+      "endMs": 15315,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "name",
+      "startMs": 15315,
+      "endMs": 15555,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "changes",
+      "startMs": 15555,
+      "endMs": 15955,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "seem",
+      "startMs": 15955,
+      "endMs": 16275,
+      "confidence": 0.8959961
+     },
+     {
+      "word": "simple,",
+      "startMs": 16275,
+      "endMs": 16755,
+      "confidence": 0.9926758
+     }
+    ]
+   },
+   {
+    "text": "but it just meant that, I wasn't",
+    "startMs": 16755,
+    "endMs": 19795,
+    "timestampMs": null,
+    "confidence": 0.9989536842857143,
+    "words": [
+     {
+      "word": "but",
+      "startMs": 16755,
+      "endMs": 16995,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "it",
+      "startMs": 16995,
+      "endMs": 17155,
+      "confidence": 1.0
+     },
+     {
+      "word": "just",
+      "startMs": 17155,
+      "endMs": 17315,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "meant",
+      "startMs": 17315,
+      "endMs": 17815,
+      "confidence": 1.0
+     },
+     {
+      "word": "that,",
+      "startMs": 18195,
+      "endMs": 18595,
+      "confidence": 0.99560547
+     },
+     {
+      "word": "I",
+      "startMs": 19315,
+      "endMs": 19475,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "wasn't",
+      "startMs": 19475,
+      "endMs": 19795,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "just another youth at the Mount, but",
+    "startMs": 19795,
+    "endMs": 21395,
+    "timestampMs": null,
+    "confidence": 0.9604841014285714,
+    "words": [
+     {
+      "word": "just",
+      "startMs": 19795,
+      "endMs": 20035,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "another",
+      "startMs": 20035,
+      "endMs": 20435,
+      "confidence": 1.0
+     },
+     {
+      "word": "youth",
+      "startMs": 20435,
+      "endMs": 20675,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "at",
+      "startMs": 20675,
+      "endMs": 20755,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "the",
+      "startMs": 20755,
+      "endMs": 20915,
+      "confidence": 0.96533203
+     },
+     {
+      "word": "Mount,",
+      "startMs": 20915,
+      "endMs": 21155,
+      "confidence": 0.7619629
+     },
+     {
+      "word": "but",
+      "startMs": 21155,
+      "endMs": 21395,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "I was your grandchild.",
+    "startMs": 21395,
+    "endMs": 22615,
+    "timestampMs": null,
+    "confidence": 0.98738606,
+    "words": [
+     {
+      "word": "I",
+      "startMs": 21395,
+      "endMs": 21475,
+      "confidence": 1.0
+     },
+     {
+      "word": "was",
+      "startMs": 21475,
+      "endMs": 21795,
+      "confidence": 1.0
+     },
+     {
+      "word": "your",
+      "startMs": 21795,
+      "endMs": 22115,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "grandchild.",
+      "startMs": 22115,
+      "endMs": 22615,
+      "confidence": 0.9505208
+     }
+    ]
+   },
+   {
+    "text": "And I appreciate you for welcoming me",
+    "startMs": 23086,
+    "endMs": 25006,
+    "timestampMs": null,
+    "confidence": 0.9995814742857142,
+    "words": [
+     {
+      "word": "And",
+      "startMs": 23086,
+      "endMs": 23246,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "I",
+      "startMs": 23246,
+      "endMs": 23486,
+      "confidence": 1.0
+     },
+     {
+      "word": "appreciate",
+      "startMs": 23486,
+      "endMs": 23806,
+      "confidence": 1.0
+     },
+     {
+      "word": "you",
+      "startMs": 23806,
+      "endMs": 24126,
+      "confidence": 1.0
+     },
+     {
+      "word": "for",
+      "startMs": 24126,
+      "endMs": 24366,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "welcoming",
+      "startMs": 24366,
+      "endMs": 24766,
+      "confidence": 1.0
+     },
+     {
+      "word": "me",
+      "startMs": 24766,
+      "endMs": 25006,
+      "confidence": 0.99902344
+     }
+    ]
+   },
+   {
+    "text": "with open arms and welcoming my kids",
+    "startMs": 25006,
+    "endMs": 27506,
+    "timestampMs": null,
+    "confidence": 0.9908621628571428,
+    "words": [
+     {
+      "word": "with",
+      "startMs": 25006,
+      "endMs": 25326,
+      "confidence": 1.0
+     },
+     {
+      "word": "open",
+      "startMs": 25326,
+      "endMs": 25646,
+      "confidence": 1.0
+     },
+     {
+      "word": "arms",
+      "startMs": 25646,
+      "endMs": 25966,
+      "confidence": 1.0
+     },
+     {
+      "word": "and",
+      "startMs": 25966,
+      "endMs": 26206,
+      "confidence": 0.9370117
+     },
+     {
+      "word": "welcoming",
+      "startMs": 26206,
+      "endMs": 26706,
+      "confidence": 1.0
+     },
+     {
+      "word": "my",
+      "startMs": 26846,
+      "endMs": 27006,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "kids",
+      "startMs": 27006,
+      "endMs": 27506,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "and that they have the privilege of",
+    "startMs": 27566,
+    "endMs": 28926,
+    "timestampMs": null,
+    "confidence": 0.9474748914285714,
+    "words": [
+     {
+      "word": "and",
+      "startMs": 27566,
+      "endMs": 27726,
+      "confidence": 0.6459961
+     },
+     {
+      "word": "that",
+      "startMs": 27726,
+      "endMs": 27966,
+      "confidence": 1.0
+     },
+     {
+      "word": "they",
+      "startMs": 27966,
+      "endMs": 28126,
+      "confidence": 1.0
+     },
+     {
+      "word": "have",
+      "startMs": 28126,
+      "endMs": 28286,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "the",
+      "startMs": 28286,
+      "endMs": 28366,
+      "confidence": 0.9873047
+     },
+     {
+      "word": "privilege",
+      "startMs": 28366,
+      "endMs": 28846,
+      "confidence": 1.0
+     },
+     {
+      "word": "of",
+      "startMs": 28846,
+      "endMs": 28926,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "knowing you as grandma bow.",
+    "startMs": 28926,
+    "endMs": 30126,
+    "timestampMs": null,
+    "confidence": 0.9136718760000001,
+    "words": [
+     {
+      "word": "knowing",
+      "startMs": 28926,
+      "endMs": 29166,
+      "confidence": 1.0
+     },
+     {
+      "word": "you",
+      "startMs": 29166,
+      "endMs": 29326,
+      "confidence": 0.99316406
+     },
+     {
+      "word": "as",
+      "startMs": 29326,
+      "endMs": 29486,
+      "confidence": 0.9951172
+     },
+     {
+      "word": "grandma",
+      "startMs": 29486,
+      "endMs": 29886,
+      "confidence": 0.77441406
+     },
+     {
+      "word": "bow.",
+      "startMs": 29886,
+      "endMs": 30126,
+      "confidence": 0.80566406
+     }
+    ]
+   },
+   {
+    "text": "We love you, and congratulations again.",
+    "startMs": 30126,
+    "endMs": 31986,
+    "timestampMs": null,
+    "confidence": 0.9832763683333333,
+    "words": [
+     {
+      "word": "We",
+      "startMs": 30126,
+      "endMs": 30286,
+      "confidence": 1.0
+     },
+     {
+      "word": "love",
+      "startMs": 30286,
+      "endMs": 30446,
+      "confidence": 1.0
+     },
+     {
+      "word": "you,",
+      "startMs": 30446,
+      "endMs": 30606,
+      "confidence": 0.91259766
+     },
+     {
+      "word": "and",
+      "startMs": 30606,
+      "endMs": 30766,
+      "confidence": 1.0
+     },
+     {
+      "word": "congratulations",
+      "startMs": 30766,
+      "endMs": 31266,
+      "confidence": 1.0
+     },
+     {
+      "word": "again.",
+      "startMs": 31486,
+      "endMs": 31986,
+      "confidence": 0.98706055
+     }
+    ]
+   }
+  ]
+ },
+ "8219890": {
+  "video_url": "https://tribute-production-encode.b-cdn.net/f4/4cdb33c1f842debc33b70a0d4a8e0b/IMG_0512.mp4",
+  "captions": [
+   {
+    "text": "Congratulations, grandma.",
+    "startMs": 4320,
+    "endMs": 6180,
+    "timestampMs": null,
+    "confidence": 0.83081055,
+    "words": [
+     {
+      "word": "Congratulations,",
+      "startMs": 4320,
+      "endMs": 4820,
+      "confidence": 0.7451172
+     },
+     {
+      "word": "grandma.",
+      "startMs": 5680,
+      "endMs": 6180,
+      "confidence": 0.9165039
+     }
+    ]
+   },
+   {
+    "text": "Congratulations, grandma, on this",
+    "startMs": 8800,
+    "endMs": 10880,
+    "timestampMs": null,
+    "confidence": 0.9118041925,
+    "words": [
+     {
+      "word": "Congratulations,",
+      "startMs": 8800,
+      "endMs": 9300,
+      "confidence": 0.87646484
+     },
+     {
+      "word": "grandma,",
+      "startMs": 9840,
+      "endMs": 10320,
+      "confidence": 0.8234863
+     },
+     {
+      "word": "on",
+      "startMs": 10320,
+      "endMs": 10560,
+      "confidence": 0.9819336
+     },
+     {
+      "word": "this",
+      "startMs": 10560,
+      "endMs": 10880,
+      "confidence": 0.96533203
+     }
+    ]
+   },
+   {
+    "text": "wonderful,",
+    "startMs": 10880,
+    "endMs": 11380,
+    "timestampMs": null,
+    "confidence": 0.85595703,
+    "words": [
+     {
+      "word": "wonderful,",
+      "startMs": 10880,
+      "endMs": 11380,
+      "confidence": 0.85595703
+     }
+    ]
+   },
+   {
+    "text": "accomplishment or journey that she put in,",
+    "startMs": 12495,
+    "endMs": 15715,
+    "timestampMs": null,
+    "confidence": 0.7313058014285714,
+    "words": [
+     {
+      "word": "accomplishment",
+      "startMs": 12495,
+      "endMs": 12995,
+      "confidence": 0.6401367
+     },
+     {
+      "word": "or",
+      "startMs": 13775,
+      "endMs": 14015,
+      "confidence": 0.42041016
+     },
+     {
+      "word": "journey",
+      "startMs": 14015,
+      "endMs": 14415,
+      "confidence": 0.37475586
+     },
+     {
+      "word": "that",
+      "startMs": 14415,
+      "endMs": 14655,
+      "confidence": 0.9941406
+     },
+     {
+      "word": "she",
+      "startMs": 14655,
+      "endMs": 14895,
+      "confidence": 0.7480469
+     },
+     {
+      "word": "put",
+      "startMs": 14895,
+      "endMs": 15215,
+      "confidence": 0.99121094
+     },
+     {
+      "word": "in,",
+      "startMs": 15215,
+      "endMs": 15715,
+      "confidence": 0.95043945
+     }
+    ]
+   },
+   {
+    "text": "serving,",
+    "startMs": 16655,
+    "endMs": 17155,
+    "timestampMs": null,
+    "confidence": 0.80810547,
+    "words": [
+     {
+      "word": "serving,",
+      "startMs": 16655,
+      "endMs": 17155,
+      "confidence": 0.80810547
+     }
+    ]
+   },
+   {
+    "text": "Mount Pisgah, the setting for the award.",
+    "startMs": 18495,
+    "endMs": 20515,
+    "timestampMs": null,
+    "confidence": 0.7123674600000001,
+    "words": [
+     {
+      "word": "Mount",
+      "startMs": 18495,
+      "endMs": 18815,
+      "confidence": 0.40966797
+     },
+     {
+      "word": "Pisgah,",
+      "startMs": 18815,
+      "endMs": 19295,
+      "confidence": 0.6911621
+     },
+     {
+      "word": "the",
+      "startMs": 19295,
+      "endMs": 19375,
+      "confidence": 0.47851562
+     },
+     {
+      "word": "setting",
+      "startMs": 19375,
+      "endMs": 19615,
+      "confidence": 0.64697266
+     },
+     {
+      "word": "for",
+      "startMs": 19615,
+      "endMs": 19855,
+      "confidence": 0.9892578
+     },
+     {
+      "word": "the",
+      "startMs": 19855,
+      "endMs": 20015,
+      "confidence": 0.9394531
+     },
+     {
+      "word": "award.",
+      "startMs": 20015,
+      "endMs": 20515,
+      "confidence": 0.83154297
+     }
+    ]
+   },
+   {
+    "text": "It doesn't go unappreciated.",
+    "startMs": 21775,
+    "endMs": 22995,
+    "timestampMs": null,
+    "confidence": 0.9787353575,
+    "words": [
+     {
+      "word": "It",
+      "startMs": 21775,
+      "endMs": 21935,
+      "confidence": 0.97314453
+     },
+     {
+      "word": "doesn't",
+      "startMs": 21935,
+      "endMs": 22255,
+      "confidence": 1.0
+     },
+     {
+      "word": "go",
+      "startMs": 22255,
+      "endMs": 22495,
+      "confidence": 1.0
+     },
+     {
+      "word": "unappreciated.",
+      "startMs": 22495,
+      "endMs": 22995,
+      "confidence": 0.9417969
+     }
+    ]
+   },
+   {
+    "text": "So we just wanna say we love",
+    "startMs": 23535,
+    "endMs": 25615,
+    "timestampMs": null,
+    "confidence": 0.9520786857142857,
+    "words": [
+     {
+      "word": "So",
+      "startMs": 23535,
+      "endMs": 24035,
+      "confidence": 0.9741211
+     },
+     {
+      "word": "we",
+      "startMs": 24175,
+      "endMs": 24335,
+      "confidence": 0.9560547
+     },
+     {
+      "word": "just",
+      "startMs": 24335,
+      "endMs": 24575,
+      "confidence": 1.0
+     },
+     {
+      "word": "wanna",
+      "startMs": 24575,
+      "endMs": 24895,
+      "confidence": 0.93847656
+     },
+     {
+      "word": "say",
+      "startMs": 24895,
+      "endMs": 25215,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "we",
+      "startMs": 25215,
+      "endMs": 25375,
+      "confidence": 0.796875
+     },
+     {
+      "word": "love",
+      "startMs": 25375,
+      "endMs": 25615,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "you.",
+    "startMs": 25615,
+    "endMs": 26115,
+    "timestampMs": null,
+    "confidence": 0.99316406,
+    "words": [
+     {
+      "word": "you.",
+      "startMs": 25615,
+      "endMs": 26115,
+      "confidence": 0.99316406
+     }
+    ]
+   },
+   {
+    "text": "Britney loves you.",
+    "startMs": 27390,
+    "endMs": 28190,
+    "timestampMs": null,
+    "confidence": 0.9370117133333333,
+    "words": [
+     {
+      "word": "Britney",
+      "startMs": 27390,
+      "endMs": 27790,
+      "confidence": 0.8515625
+     },
+     {
+      "word": "loves",
+      "startMs": 27790,
+      "endMs": 27950,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "you.",
+      "startMs": 27950,
+      "endMs": 28190,
+      "confidence": 0.96240234
+     }
+    ]
+   },
+   {
+    "text": "She's not feeling well, so she couldn't",
+    "startMs": 28190,
+    "endMs": 30030,
+    "timestampMs": null,
+    "confidence": 0.9727957585714285,
+    "words": [
+     {
+      "word": "She's",
+      "startMs": 28190,
+      "endMs": 28430,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "not",
+      "startMs": 28430,
+      "endMs": 28670,
+      "confidence": 1.0
+     },
+     {
+      "word": "feeling",
+      "startMs": 28670,
+      "endMs": 28990,
+      "confidence": 0.9951172
+     },
+     {
+      "word": "well,",
+      "startMs": 28990,
+      "endMs": 29230,
+      "confidence": 0.83251953
+     },
+     {
+      "word": "so",
+      "startMs": 29230,
+      "endMs": 29470,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "she",
+      "startMs": 29470,
+      "endMs": 29630,
+      "confidence": 1.0
+     },
+     {
+      "word": "couldn't",
+      "startMs": 29630,
+      "endMs": 30030,
+      "confidence": 0.9838867
+     }
+    ]
+   },
+   {
+    "text": "she couldn't make the video, but we",
+    "startMs": 30030,
+    "endMs": 33008,
+    "timestampMs": null,
+    "confidence": 0.9803292428571428,
+    "words": [
+     {
+      "word": "she",
+      "startMs": 30030,
+      "endMs": 30530,
+      "confidence": 0.97802734
+     },
+     {
+      "word": "couldn't",
+      "startMs": 30830,
+      "endMs": 31230,
+      "confidence": 0.99853516
+     },
+     {
+      "word": "make",
+      "startMs": 31230,
+      "endMs": 31470,
+      "confidence": 1.0
+     },
+     {
+      "word": "the",
+      "startMs": 31470,
+      "endMs": 31630,
+      "confidence": 1.0
+     },
+     {
+      "word": "video,",
+      "startMs": 31630,
+      "endMs": 31950,
+      "confidence": 0.8857422
+     },
+     {
+      "word": "but",
+      "startMs": 31950,
+      "endMs": 32450,
+      "confidence": 1.0
+     },
+     {
+      "word": "we",
+      "startMs": 32688,
+      "endMs": 33008,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "love you.",
+    "startMs": 33008,
+    "endMs": 33568,
+    "timestampMs": null,
+    "confidence": 0.98461914,
+    "words": [
+     {
+      "word": "love",
+      "startMs": 33008,
+      "endMs": 33288,
+      "confidence": 0.99121094
+     },
+     {
+      "word": "you.",
+      "startMs": 33288,
+      "endMs": 33568,
+      "confidence": 0.97802734
+     }
+    ]
+   },
+   {
+    "text": "Say congratulations.",
+    "startMs": 33568,
+    "endMs": 34468,
+    "timestampMs": null,
+    "confidence": 0.9633788999999999,
+    "words": [
+     {
+      "word": "Say",
+      "startMs": 33568,
+      "endMs": 33968,
+      "confidence": 0.9838867
+     },
+     {
+      "word": "congratulations.",
+      "startMs": 33968,
+      "endMs": 34468,
+      "confidence": 0.9428711
+     }
+    ]
+   },
+   {
+    "text": "Say",
+    "startMs": 35848,
+    "endMs": 36348,
+    "timestampMs": null,
+    "confidence": 0.23791504,
+    "words": [
+     {
+      "word": "Say",
+      "startMs": 35848,
+      "endMs": 36348,
+      "confidence": 0.23791504
+     }
+    ]
+   },
+   {
+    "text": "say bye, Juju.",
+    "startMs": 37728,
+    "endMs": 38628,
+    "timestampMs": null,
+    "confidence": 0.8220757500000001,
+    "words": [
+     {
+      "word": "say",
+      "startMs": 37728,
+      "endMs": 37888,
+      "confidence": 0.6352539
+     },
+     {
+      "word": "bye,",
+      "startMs": 37888,
+      "endMs": 38128,
+      "confidence": 0.85424805
+     },
+     {
+      "word": "Juju.",
+      "startMs": 38128,
+      "endMs": 38628,
+      "confidence": 0.9767253
+     }
+    ]
+   },
+   {
+    "text": "Bye, dad.",
+    "startMs": 39088,
+    "endMs": 39908,
+    "timestampMs": null,
+    "confidence": 0.840087885,
+    "words": [
+     {
+      "word": "Bye,",
+      "startMs": 39088,
+      "endMs": 39408,
+      "confidence": 0.935791
+     },
+     {
+      "word": "dad.",
+      "startMs": 39408,
+      "endMs": 39908,
+      "confidence": 0.74438477
+     }
+    ]
+   },
+   {
+    "text": "Bye.",
+    "startMs": 40048,
+    "endMs": 40548,
+    "timestampMs": null,
+    "confidence": 0.8605957,
+    "words": [
+     {
+      "word": "Bye.",
+      "startMs": 40048,
+      "endMs": 40548,
+      "confidence": 0.8605957
+     }
+    ]
+   }
+  ]
+ },
+ "8219702": {
+  "video_url": "https://tribute-production-encode.b-cdn.net/57/084c2a06d5444fb0f07837ee9af075/20261216_230421000_iOS.mp4",
+  "captions": [
+   {
+    "text": "Hey, mom.",
+    "startMs": 960,
+    "endMs": 1780,
+    "timestampMs": null,
+    "confidence": 0.948730465,
+    "words": [
+     {
+      "word": "Hey,",
+      "startMs": 960,
+      "endMs": 1280,
+      "confidence": 0.9868164
+     },
+     {
+      "word": "mom.",
+      "startMs": 1280,
+      "endMs": 1780,
+      "confidence": 0.91064453
+     }
+    ]
+   },
+   {
+    "text": "How are you?",
+    "startMs": 3200,
+    "endMs": 4100,
+    "timestampMs": null,
+    "confidence": 0.97607421,
+    "words": [
+     {
+      "word": "How",
+      "startMs": 3200,
+      "endMs": 3440,
+      "confidence": 0.93408203
+     },
+     {
+      "word": "are",
+      "startMs": 3440,
+      "endMs": 3600,
+      "confidence": 0.9941406
+     },
+     {
+      "word": "you?",
+      "startMs": 3600,
+      "endMs": 4100,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "Hi over there in Indiana land.",
+    "startMs": 4880,
+    "endMs": 7620,
+    "timestampMs": null,
+    "confidence": 0.9295247433333333,
+    "words": [
+     {
+      "word": "Hi",
+      "startMs": 4880,
+      "endMs": 5360,
+      "confidence": 0.9394531
+     },
+     {
+      "word": "over",
+      "startMs": 5360,
+      "endMs": 5760,
+      "confidence": 0.8203125
+     },
+     {
+      "word": "there",
+      "startMs": 5760,
+      "endMs": 6160,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "in",
+      "startMs": 6160,
+      "endMs": 6480,
+      "confidence": 0.98535156
+     },
+     {
+      "word": "Indiana",
+      "startMs": 6480,
+      "endMs": 6980,
+      "confidence": 0.8701172
+     },
+     {
+      "word": "land.",
+      "startMs": 7120,
+      "endMs": 7620,
+      "confidence": 0.9638672
+     }
+    ]
+   },
+   {
+    "text": "How are you doing?",
+    "startMs": 7760,
+    "endMs": 8740,
+    "timestampMs": null,
+    "confidence": 0.97436525,
+    "words": [
+     {
+      "word": "How",
+      "startMs": 7760,
+      "endMs": 7920,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "are",
+      "startMs": 7920,
+      "endMs": 8080,
+      "confidence": 0.9013672
+     },
+     {
+      "word": "you",
+      "startMs": 8080,
+      "endMs": 8240,
+      "confidence": 1.0
+     },
+     {
+      "word": "doing?",
+      "startMs": 8240,
+      "endMs": 8740,
+      "confidence": 0.9980469
+     }
+    ]
+   },
+   {
+    "text": "I'm over here being cold in the",
+    "startMs": 9760,
+    "endMs": 12080,
+    "timestampMs": null,
+    "confidence": 0.9866768914285714,
+    "words": [
+     {
+      "word": "I'm",
+      "startMs": 9760,
+      "endMs": 10000,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "over",
+      "startMs": 10000,
+      "endMs": 10240,
+      "confidence": 1.0
+     },
+     {
+      "word": "here",
+      "startMs": 10240,
+      "endMs": 10640,
+      "confidence": 1.0
+     },
+     {
+      "word": "being",
+      "startMs": 10640,
+      "endMs": 10960,
+      "confidence": 0.9838867
+     },
+     {
+      "word": "cold",
+      "startMs": 10960,
+      "endMs": 11460,
+      "confidence": 0.9741211
+     },
+     {
+      "word": "in",
+      "startMs": 11680,
+      "endMs": 11920,
+      "confidence": 0.9604492
+     },
+     {
+      "word": "the",
+      "startMs": 11920,
+      "endMs": 12080,
+      "confidence": 0.9892578
+     }
+    ]
+   },
+   {
+    "text": "Florida's.",
+    "startMs": 12080,
+    "endMs": 12580,
+    "timestampMs": null,
+    "confidence": 0.6777344,
+    "words": [
+     {
+      "word": "Florida's.",
+      "startMs": 12080,
+      "endMs": 12580,
+      "confidence": 0.6777344
+     }
+    ]
+   },
+   {
+    "text": "Who does that?",
+    "startMs": 12875,
+    "endMs": 13515,
+    "timestampMs": null,
+    "confidence": 0.9970703133333334,
+    "words": [
+     {
+      "word": "Who",
+      "startMs": 12875,
+      "endMs": 13035,
+      "confidence": 0.9941406
+     },
+     {
+      "word": "does",
+      "startMs": 13035,
+      "endMs": 13275,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "that?",
+      "startMs": 13275,
+      "endMs": 13515,
+      "confidence": 0.9980469
+     }
+    ]
+   },
+   {
+    "text": "It's Florida.",
+    "startMs": 13515,
+    "endMs": 14235,
+    "timestampMs": null,
+    "confidence": 0.99487305,
+    "words": [
+     {
+      "word": "It's",
+      "startMs": 13515,
+      "endMs": 13835,
+      "confidence": 0.9975586
+     },
+     {
+      "word": "Florida.",
+      "startMs": 13835,
+      "endMs": 14235,
+      "confidence": 0.9921875
+     }
+    ]
+   },
+   {
+    "text": "Come on now.",
+    "startMs": 14235,
+    "endMs": 15135,
+    "timestampMs": null,
+    "confidence": 0.95402018,
+    "words": [
+     {
+      "word": "Come",
+      "startMs": 14235,
+      "endMs": 14555,
+      "confidence": 0.94921875
+     },
+     {
+      "word": "on",
+      "startMs": 14555,
+      "endMs": 14635,
+      "confidence": 0.99316406
+     },
+     {
+      "word": "now.",
+      "startMs": 14635,
+      "endMs": 15135,
+      "confidence": 0.91967773
+     }
+    ]
+   },
+   {
+    "text": "So a little birdie just said that,",
+    "startMs": 15355,
+    "endMs": 17595,
+    "timestampMs": null,
+    "confidence": 0.9794573157142857,
+    "words": [
+     {
+      "word": "So",
+      "startMs": 15355,
+      "endMs": 15855,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "a",
+      "startMs": 16155,
+      "endMs": 16315,
+      "confidence": 0.89501953
+     },
+     {
+      "word": "little",
+      "startMs": 16315,
+      "endMs": 16555,
+      "confidence": 0.9951172
+     },
+     {
+      "word": "birdie",
+      "startMs": 16555,
+      "endMs": 16875,
+      "confidence": 0.98461914
+     },
+     {
+      "word": "just",
+      "startMs": 16875,
+      "endMs": 17115,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "said",
+      "startMs": 17115,
+      "endMs": 17355,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "that,",
+      "startMs": 17355,
+      "endMs": 17595,
+      "confidence": 0.99121094
+     }
+    ]
+   },
+   {
+    "text": "somebody's retiring.",
+    "startMs": 18155,
+    "endMs": 19295,
+    "timestampMs": null,
+    "confidence": 0.97729493,
+    "words": [
+     {
+      "word": "somebody's",
+      "startMs": 18155,
+      "endMs": 18655,
+      "confidence": 0.96191406
+     },
+     {
+      "word": "retiring.",
+      "startMs": 18795,
+      "endMs": 19295,
+      "confidence": 0.9926758
+     }
+    ]
+   },
+   {
+    "text": "Is that you?",
+    "startMs": 21035,
+    "endMs": 21935,
+    "timestampMs": null,
+    "confidence": 0.9915364466666666,
+    "words": [
+     {
+      "word": "Is",
+      "startMs": 21035,
+      "endMs": 21275,
+      "confidence": 0.99121094
+     },
+     {
+      "word": "that",
+      "startMs": 21275,
+      "endMs": 21435,
+      "confidence": 0.9863281
+     },
+     {
+      "word": "you?",
+      "startMs": 21435,
+      "endMs": 21935,
+      "confidence": 0.9970703
+     }
+    ]
+   },
+   {
+    "text": "Ma, you're retiring?",
+    "startMs": 22795,
+    "endMs": 24495,
+    "timestampMs": null,
+    "confidence": 0.7755940833333334,
+    "words": [
+     {
+      "word": "Ma,",
+      "startMs": 22795,
+      "endMs": 23295,
+      "confidence": 0.4576416
+     },
+     {
+      "word": "you're",
+      "startMs": 23595,
+      "endMs": 23995,
+      "confidence": 0.91796875
+     },
+     {
+      "word": "retiring?",
+      "startMs": 23995,
+      "endMs": 24495,
+      "confidence": 0.9511719
+     }
+    ]
+   },
+   {
+    "text": "Oh my goodness.",
+    "startMs": 25355,
+    "endMs": 26395,
+    "timestampMs": null,
+    "confidence": 0.8824869866666667,
+    "words": [
+     {
+      "word": "Oh",
+      "startMs": 25355,
+      "endMs": 25595,
+      "confidence": 0.99316406
+     },
+     {
+      "word": "my",
+      "startMs": 25595,
+      "endMs": 25995,
+      "confidence": 0.7011719
+     },
+     {
+      "word": "goodness.",
+      "startMs": 25995,
+      "endMs": 26395,
+      "confidence": 0.953125
+     }
+    ]
+   },
+   {
+    "text": "I'm so happy for you.",
+    "startMs": 26395,
+    "endMs": 28155,
+    "timestampMs": null,
+    "confidence": 0.946533206,
+    "words": [
+     {
+      "word": "I'm",
+      "startMs": 26395,
+      "endMs": 26795,
+      "confidence": 0.7463379
+     },
+     {
+      "word": "so",
+      "startMs": 26795,
+      "endMs": 27115,
+      "confidence": 0.98828125
+     },
+     {
+      "word": "happy",
+      "startMs": 27115,
+      "endMs": 27515,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "for",
+      "startMs": 27515,
+      "endMs": 27835,
+      "confidence": 1.0
+     },
+     {
+      "word": "you.",
+      "startMs": 27835,
+      "endMs": 28155,
+      "confidence": 0.99902344
+     }
+    ]
+   },
+   {
+    "text": "I know everybody's gonna miss you because",
+    "startMs": 28155,
+    "endMs": 31110,
+    "timestampMs": null,
+    "confidence": 0.9706333771428571,
+    "words": [
+     {
+      "word": "I",
+      "startMs": 28155,
+      "endMs": 28235,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "know",
+      "startMs": 28235,
+      "endMs": 28735,
+      "confidence": 1.0
+     },
+     {
+      "word": "everybody's",
+      "startMs": 28930,
+      "endMs": 29250,
+      "confidence": 0.9926758
+     },
+     {
+      "word": "gonna",
+      "startMs": 29250,
+      "endMs": 29650,
+      "confidence": 0.9951172
+     },
+     {
+      "word": "miss",
+      "startMs": 29650,
+      "endMs": 29890,
+      "confidence": 1.0
+     },
+     {
+      "word": "you",
+      "startMs": 29890,
+      "endMs": 30390,
+      "confidence": 1.0
+     },
+     {
+      "word": "because",
+      "startMs": 30610,
+      "endMs": 31110,
+      "confidence": 0.8076172
+     }
+    ]
+   },
+   {
+    "text": "you you best.",
+    "startMs": 31330,
+    "endMs": 32290,
+    "timestampMs": null,
+    "confidence": 0.78580729,
+    "words": [
+     {
+      "word": "you",
+      "startMs": 31330,
+      "endMs": 31570,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "you",
+      "startMs": 31570,
+      "endMs": 31890,
+      "confidence": 0.57128906
+     },
+     {
+      "word": "best.",
+      "startMs": 31890,
+      "endMs": 32290,
+      "confidence": 0.79003906
+     }
+    ]
+   },
+   {
+    "text": "I know at work, you just get",
+    "startMs": 32290,
+    "endMs": 33890,
+    "timestampMs": null,
+    "confidence": 0.9755161857142857,
+    "words": [
+     {
+      "word": "I",
+      "startMs": 32290,
+      "endMs": 32450,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "know",
+      "startMs": 32450,
+      "endMs": 32690,
+      "confidence": 1.0
+     },
+     {
+      "word": "at",
+      "startMs": 32690,
+      "endMs": 32850,
+      "confidence": 0.96972656
+     },
+     {
+      "word": "work,",
+      "startMs": 32850,
+      "endMs": 33090,
+      "confidence": 0.88964844
+     },
+     {
+      "word": "you",
+      "startMs": 33090,
+      "endMs": 33330,
+      "confidence": 1.0
+     },
+     {
+      "word": "just",
+      "startMs": 33330,
+      "endMs": 33650,
+      "confidence": 0.9951172
+     },
+     {
+      "word": "get",
+      "startMs": 33650,
+      "endMs": 33890,
+      "confidence": 0.97509766
+     }
+    ]
+   },
+   {
+    "text": "get get down with...",
+    "startMs": 33890,
+    "endMs": 34850,
+    "timestampMs": null,
+    "confidence": 0.9779052725,
+    "words": [
+     {
+      "word": "get",
+      "startMs": 33890,
+      "endMs": 34130,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "get",
+      "startMs": 34130,
+      "endMs": 34370,
+      "confidence": 0.9472656
+     },
+     {
+      "word": "down",
+      "startMs": 34370,
+      "endMs": 34610,
+      "confidence": 0.99121094
+     },
+     {
+      "word": "with...",
+      "startMs": 34610,
+      "endMs": 34850,
+      "confidence": 0.9770508
+     }
+    ]
+   },
+   {
+    "text": "Get downs.",
+    "startMs": 34850,
+    "endMs": 35510,
+    "timestampMs": null,
+    "confidence": 0.86083985,
+    "words": [
+     {
+      "word": "Get",
+      "startMs": 34850,
+      "endMs": 35010,
+      "confidence": 0.9428711
+     },
+     {
+      "word": "downs.",
+      "startMs": 35010,
+      "endMs": 35510,
+      "confidence": 0.7788086
+     }
+    ]
+   },
+   {
+    "text": "You do everything you supposed to be",
+    "startMs": 35570,
+    "endMs": 36930,
+    "timestampMs": null,
+    "confidence": 0.9459402942857142,
+    "words": [
+     {
+      "word": "You",
+      "startMs": 35570,
+      "endMs": 35730,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "do",
+      "startMs": 35730,
+      "endMs": 35970,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "everything",
+      "startMs": 35970,
+      "endMs": 36290,
+      "confidence": 1.0
+     },
+     {
+      "word": "you",
+      "startMs": 36290,
+      "endMs": 36450,
+      "confidence": 0.99316406
+     },
+     {
+      "word": "supposed",
+      "startMs": 36450,
+      "endMs": 36690,
+      "confidence": 0.64941406
+     },
+     {
+      "word": "to",
+      "startMs": 36690,
+      "endMs": 36850,
+      "confidence": 0.98291016
+     },
+     {
+      "word": "be",
+      "startMs": 36850,
+      "endMs": 36930,
+      "confidence": 0.99902344
+     }
+    ]
+   },
+   {
+    "text": "doing and all that, and you good.",
+    "startMs": 36930,
+    "endMs": 38290,
+    "timestampMs": null,
+    "confidence": 0.9263044142857143,
+    "words": [
+     {
+      "word": "doing",
+      "startMs": 36930,
+      "endMs": 37250,
+      "confidence": 1.0
+     },
+     {
+      "word": "and",
+      "startMs": 37250,
+      "endMs": 37410,
+      "confidence": 0.9526367
+     },
+     {
+      "word": "all",
+      "startMs": 37410,
+      "endMs": 37570,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "that,",
+      "startMs": 37570,
+      "endMs": 37730,
+      "confidence": 0.7644043
+     },
+     {
+      "word": "and",
+      "startMs": 37730,
+      "endMs": 37890,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "you",
+      "startMs": 37890,
+      "endMs": 38050,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "good.",
+      "startMs": 38050,
+      "endMs": 38290,
+      "confidence": 0.77197266
+     }
+    ]
+   },
+   {
+    "text": "And they gonna be like, when you",
+    "startMs": 38290,
+    "endMs": 39570,
+    "timestampMs": null,
+    "confidence": 0.9205147742857144,
+    "words": [
+     {
+      "word": "And",
+      "startMs": 38290,
+      "endMs": 38530,
+      "confidence": 0.9941406
+     },
+     {
+      "word": "they",
+      "startMs": 38530,
+      "endMs": 38690,
+      "confidence": 0.9863281
+     },
+     {
+      "word": "gonna",
+      "startMs": 38690,
+      "endMs": 38930,
+      "confidence": 0.6503906
+     },
+     {
+      "word": "be",
+      "startMs": 38930,
+      "endMs": 39010,
+      "confidence": 0.9951172
+     },
+     {
+      "word": "like,",
+      "startMs": 39010,
+      "endMs": 39250,
+      "confidence": 0.8391113
+     },
+     {
+      "word": "when",
+      "startMs": 39250,
+      "endMs": 39410,
+      "confidence": 0.98535156
+     },
+     {
+      "word": "you",
+      "startMs": 39410,
+      "endMs": 39570,
+      "confidence": 0.99316406
+     }
+    ]
+   },
+   {
+    "text": "gone, they were like, wait a minute.",
+    "startMs": 39570,
+    "endMs": 41170,
+    "timestampMs": null,
+    "confidence": 0.7717633928571429,
+    "words": [
+     {
+      "word": "gone,",
+      "startMs": 39570,
+      "endMs": 39810,
+      "confidence": 0.6047363
+     },
+     {
+      "word": "they",
+      "startMs": 39810,
+      "endMs": 39890,
+      "confidence": 0.4807129
+     },
+     {
+      "word": "were",
+      "startMs": 39890,
+      "endMs": 39970,
+      "confidence": 0.3701172
+     },
+     {
+      "word": "like,",
+      "startMs": 39970,
+      "endMs": 40470,
+      "confidence": 0.97216797
+     },
+     {
+      "word": "wait",
+      "startMs": 40690,
+      "endMs": 40930,
+      "confidence": 0.97998047
+     },
+     {
+      "word": "a",
+      "startMs": 40930,
+      "endMs": 41010,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "minute.",
+      "startMs": 41010,
+      "endMs": 41170,
+      "confidence": 0.99853516
+     }
+    ]
+   },
+   {
+    "text": "Okay.",
+    "startMs": 41170,
+    "endMs": 41410,
+    "timestampMs": null,
+    "confidence": 0.98706055,
+    "words": [
+     {
+      "word": "Okay.",
+      "startMs": 41170,
+      "endMs": 41410,
+      "confidence": 0.98706055
+     }
+    ]
+   },
+   {
+    "text": "So how how we do this?",
+    "startMs": 41410,
+    "endMs": 42705,
+    "timestampMs": null,
+    "confidence": 0.953776045,
+    "words": [
+     {
+      "word": "So",
+      "startMs": 41410,
+      "endMs": 41745,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "how",
+      "startMs": 41825,
+      "endMs": 42065,
+      "confidence": 0.9716797
+     },
+     {
+      "word": "how",
+      "startMs": 42065,
+      "endMs": 42145,
+      "confidence": 0.84228516
+     },
+     {
+      "word": "we",
+      "startMs": 42145,
+      "endMs": 42225,
+      "confidence": 0.95703125
+     },
+     {
+      "word": "do",
+      "startMs": 42225,
+      "endMs": 42465,
+      "confidence": 0.9941406
+     },
+     {
+      "word": "this?",
+      "startMs": 42465,
+      "endMs": 42705,
+      "confidence": 0.95947266
+     }
+    ]
+   },
+   {
+    "text": "How about...",
+    "startMs": 42705,
+    "endMs": 43365,
+    "timestampMs": null,
+    "confidence": 0.9658203249999999,
+    "words": [
+     {
+      "word": "How",
+      "startMs": 42705,
+      "endMs": 42865,
+      "confidence": 0.97265625
+     },
+     {
+      "word": "about...",
+      "startMs": 42865,
+      "endMs": 43365,
+      "confidence": 0.9589844
+     }
+    ]
+   },
+   {
+    "text": "Y'all gonna have to figure it out",
+    "startMs": 44145,
+    "endMs": 45345,
+    "timestampMs": null,
+    "confidence": 0.9618443071428572,
+    "words": [
+     {
+      "word": "Y'all",
+      "startMs": 44145,
+      "endMs": 44465,
+      "confidence": 0.86376953
+     },
+     {
+      "word": "gonna",
+      "startMs": 44465,
+      "endMs": 44625,
+      "confidence": 0.9086914
+     },
+     {
+      "word": "have",
+      "startMs": 44625,
+      "endMs": 44705,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "to",
+      "startMs": 44705,
+      "endMs": 44785,
+      "confidence": 0.98828125
+     },
+     {
+      "word": "figure",
+      "startMs": 44785,
+      "endMs": 44945,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "it",
+      "startMs": 44945,
+      "endMs": 45185,
+      "confidence": 0.97802734
+     },
+     {
+      "word": "out",
+      "startMs": 45185,
+      "endMs": 45345,
+      "confidence": 0.99902344
+     }
+    ]
+   },
+   {
+    "text": "now because why mama is hell.",
+    "startMs": 45345,
+    "endMs": 48325,
+    "timestampMs": null,
+    "confidence": 0.7677408833333333,
+    "words": [
+     {
+      "word": "now",
+      "startMs": 45345,
+      "endMs": 45585,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "because",
+      "startMs": 45585,
+      "endMs": 45985,
+      "confidence": 0.53759766
+     },
+     {
+      "word": "why",
+      "startMs": 45985,
+      "endMs": 46305,
+      "confidence": 0.7944336
+     },
+     {
+      "word": "mama",
+      "startMs": 46305,
+      "endMs": 46785,
+      "confidence": 0.83813477
+     },
+     {
+      "word": "is",
+      "startMs": 46785,
+      "endMs": 47285,
+      "confidence": 0.9863281
+     },
+     {
+      "word": "hell.",
+      "startMs": 47825,
+      "endMs": 48325,
+      "confidence": 0.45385742
+     }
+    ]
+   },
+   {
+    "text": "She retired.",
+    "startMs": 48705,
+    "endMs": 49525,
+    "timestampMs": null,
+    "confidence": 0.8833007749999999,
+    "words": [
+     {
+      "word": "She",
+      "startMs": 48705,
+      "endMs": 49025,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "retired.",
+      "startMs": 49025,
+      "endMs": 49525,
+      "confidence": 0.7705078
+     }
+    ]
+   },
+   {
+    "text": "She gonna put them feet up,",
+    "startMs": 50705,
+    "endMs": 52485,
+    "timestampMs": null,
+    "confidence": 0.9625244133333334,
+    "words": [
+     {
+      "word": "She",
+      "startMs": 50705,
+      "endMs": 50945,
+      "confidence": 0.9951172
+     },
+     {
+      "word": "gonna",
+      "startMs": 50945,
+      "endMs": 51345,
+      "confidence": 0.9003906
+     },
+     {
+      "word": "put",
+      "startMs": 51345,
+      "endMs": 51505,
+      "confidence": 0.9375
+     },
+     {
+      "word": "them",
+      "startMs": 51505,
+      "endMs": 51825,
+      "confidence": 0.97802734
+     },
+     {
+      "word": "feet",
+      "startMs": 51825,
+      "endMs": 51985,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "up,",
+      "startMs": 51985,
+      "endMs": 52485,
+      "confidence": 0.9650879
+     }
+    ]
+   },
+   {
+    "text": "laid back, and say, hey.",
+    "startMs": 53425,
+    "endMs": 55845,
+    "timestampMs": null,
+    "confidence": 0.87885741,
+    "words": [
+     {
+      "word": "laid",
+      "startMs": 53425,
+      "endMs": 53665,
+      "confidence": 0.5571289
+     },
+     {
+      "word": "back,",
+      "startMs": 53665,
+      "endMs": 54165,
+      "confidence": 0.9484863
+     },
+     {
+      "word": "and",
+      "startMs": 54785,
+      "endMs": 55025,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "say,",
+      "startMs": 55025,
+      "endMs": 55345,
+      "confidence": 0.9694824
+     },
+     {
+      "word": "hey.",
+      "startMs": 55345,
+      "endMs": 55845,
+      "confidence": 0.9230957
+     }
+    ]
+   },
+   {
+    "text": "I'm retired now.",
+    "startMs": 56065,
+    "endMs": 57525,
+    "timestampMs": null,
+    "confidence": 0.9933268333333333,
+    "words": [
+     {
+      "word": "I'm",
+      "startMs": 56065,
+      "endMs": 56385,
+      "confidence": 0.99853516
+     },
+     {
+      "word": "retired",
+      "startMs": 56385,
+      "endMs": 56885,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "now.",
+      "startMs": 57025,
+      "endMs": 57525,
+      "confidence": 0.98339844
+     }
+    ]
+   },
+   {
+    "text": "Hey.",
+    "startMs": 58280,
+    "endMs": 58680,
+    "timestampMs": null,
+    "confidence": 0.9645996,
+    "words": [
+     {
+      "word": "Hey.",
+      "startMs": 58280,
+      "endMs": 58680,
+      "confidence": 0.9645996
+     }
+    ]
+   },
+   {
+    "text": "I'm so happy for you.",
+    "startMs": 58680,
+    "endMs": 59800,
+    "timestampMs": null,
+    "confidence": 0.999511716,
+    "words": [
+     {
+      "word": "I'm",
+      "startMs": 58680,
+      "endMs": 58920,
+      "confidence": 0.9995117
+     },
+     {
+      "word": "so",
+      "startMs": 58920,
+      "endMs": 59160,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "happy",
+      "startMs": 59160,
+      "endMs": 59400,
+      "confidence": 1.0
+     },
+     {
+      "word": "for",
+      "startMs": 59400,
+      "endMs": 59560,
+      "confidence": 1.0
+     },
+     {
+      "word": "you.",
+      "startMs": 59560,
+      "endMs": 59800,
+      "confidence": 0.99902344
+     }
+    ]
+   },
+   {
+    "text": "We are all so happy for you.",
+    "startMs": 59800,
+    "endMs": 61480,
+    "timestampMs": null,
+    "confidence": 0.98256139,
+    "words": [
+     {
+      "word": "We",
+      "startMs": 59800,
+      "endMs": 60040,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "are",
+      "startMs": 60040,
+      "endMs": 60200,
+      "confidence": 0.9716797
+     },
+     {
+      "word": "all",
+      "startMs": 60200,
+      "endMs": 60440,
+      "confidence": 0.91015625
+     },
+     {
+      "word": "so",
+      "startMs": 60440,
+      "endMs": 60680,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "happy",
+      "startMs": 60680,
+      "endMs": 60920,
+      "confidence": 1.0
+     },
+     {
+      "word": "for",
+      "startMs": 60920,
+      "endMs": 61160,
+      "confidence": 1.0
+     },
+     {
+      "word": "you.",
+      "startMs": 61160,
+      "endMs": 61480,
+      "confidence": 0.99902344
+     }
+    ]
+   },
+   {
+    "text": "Oh, hey.",
+    "startMs": 61480,
+    "endMs": 62220,
+    "timestampMs": null,
+    "confidence": 0.763916,
+    "words": [
+     {
+      "word": "Oh,",
+      "startMs": 61480,
+      "endMs": 61720,
+      "confidence": 0.5566406
+     },
+     {
+      "word": "hey.",
+      "startMs": 61720,
+      "endMs": 62220,
+      "confidence": 0.9711914
+     }
+    ]
+   },
+   {
+    "text": "Y'all look at her.",
+    "startMs": 62440,
+    "endMs": 63800,
+    "timestampMs": null,
+    "confidence": 0.80336506,
+    "words": [
+     {
+      "word": "Y'all",
+      "startMs": 62440,
+      "endMs": 62940,
+      "confidence": 0.82039386
+     },
+     {
+      "word": "look",
+      "startMs": 63080,
+      "endMs": 63400,
+      "confidence": 0.5332031
+     },
+     {
+      "word": "at",
+      "startMs": 63400,
+      "endMs": 63560,
+      "confidence": 0.94970703
+     },
+     {
+      "word": "her.",
+      "startMs": 63560,
+      "endMs": 63800,
+      "confidence": 0.91015625
+     }
+    ]
+   },
+   {
+    "text": "Look.",
+    "startMs": 63800,
+    "endMs": 64200,
+    "timestampMs": null,
+    "confidence": 0.7188721,
+    "words": [
+     {
+      "word": "Look.",
+      "startMs": 63800,
+      "endMs": 64200,
+      "confidence": 0.7188721
+     }
+    ]
+   },
+   {
+    "text": "Look.",
+    "startMs": 64200,
+    "endMs": 64360,
+    "timestampMs": null,
+    "confidence": 0.85498047,
+    "words": [
+     {
+      "word": "Look.",
+      "startMs": 64200,
+      "endMs": 64360,
+      "confidence": 0.85498047
+     }
+    ]
+   },
+   {
+    "text": "Hey.",
+    "startMs": 64360,
+    "endMs": 64600,
+    "timestampMs": null,
+    "confidence": 0.89941406,
+    "words": [
+     {
+      "word": "Hey.",
+      "startMs": 64360,
+      "endMs": 64600,
+      "confidence": 0.89941406
+     }
+    ]
+   },
+   {
+    "text": "Y'all over there?",
+    "startMs": 64600,
+    "endMs": 65560,
+    "timestampMs": null,
+    "confidence": 0.9272732166666667,
+    "words": [
+     {
+      "word": "Y'all",
+      "startMs": 64600,
+      "endMs": 65000,
+      "confidence": 0.99641925
+     },
+     {
+      "word": "over",
+      "startMs": 65000,
+      "endMs": 65240,
+      "confidence": 0.9790039
+     },
+     {
+      "word": "there?",
+      "startMs": 65240,
+      "endMs": 65560,
+      "confidence": 0.8063965
+     }
+    ]
+   },
+   {
+    "text": "Y'all y'all look at her.",
+    "startMs": 65560,
+    "endMs": 66940,
+    "timestampMs": null,
+    "confidence": 0.966910808,
+    "words": [
+     {
+      "word": "Y'all",
+      "startMs": 65560,
+      "endMs": 65880,
+      "confidence": 0.9746094
+     },
+     {
+      "word": "y'all",
+      "startMs": 65880,
+      "endMs": 66120,
+      "confidence": 0.9485677
+     },
+     {
+      "word": "look",
+      "startMs": 66120,
+      "endMs": 66280,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "at",
+      "startMs": 66280,
+      "endMs": 66440,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "her.",
+      "startMs": 66440,
+      "endMs": 66940,
+      "confidence": 0.9152832
+     }
+    ]
+   },
+   {
+    "text": "Mama.",
+    "startMs": 67000,
+    "endMs": 67500,
+    "timestampMs": null,
+    "confidence": 0.6682129,
+    "words": [
+     {
+      "word": "Mama.",
+      "startMs": 67000,
+      "endMs": 67500,
+      "confidence": 0.6682129
+     }
+    ]
+   },
+   {
+    "text": "Stand up for me.",
+    "startMs": 68040,
+    "endMs": 69000,
+    "timestampMs": null,
+    "confidence": 0.8627929675,
+    "words": [
+     {
+      "word": "Stand",
+      "startMs": 68040,
+      "endMs": 68360,
+      "confidence": 0.46289062
+     },
+     {
+      "word": "up",
+      "startMs": 68360,
+      "endMs": 68520,
+      "confidence": 0.9970703
+     },
+     {
+      "word": "for",
+      "startMs": 68520,
+      "endMs": 68760,
+      "confidence": 0.9951172
+     },
+     {
+      "word": "me.",
+      "startMs": 68760,
+      "endMs": 69000,
+      "confidence": 0.99609375
+     }
+    ]
+   },
+   {
+    "text": "Go on.",
+    "startMs": 69000,
+    "endMs": 69400,
+    "timestampMs": null,
+    "confidence": 0.6625976499999999,
+    "words": [
+     {
+      "word": "Go",
+      "startMs": 69000,
+      "endMs": 69160,
+      "confidence": 0.8100586
+     },
+     {
+      "word": "on.",
+      "startMs": 69160,
+      "endMs": 69400,
+      "confidence": 0.5151367
+     }
+    ]
+   },
+   {
+    "text": "Stand up.",
+    "startMs": 69400,
+    "endMs": 69960,
+    "timestampMs": null,
+    "confidence": 0.99414065,
+    "words": [
+     {
+      "word": "Stand",
+      "startMs": 69400,
+      "endMs": 69640,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "up.",
+      "startMs": 69640,
+      "endMs": 69960,
+      "confidence": 0.9902344
+     }
+    ]
+   },
+   {
+    "text": "Stand up.",
+    "startMs": 69960,
+    "endMs": 70780,
+    "timestampMs": null,
+    "confidence": 0.99707032,
+    "words": [
+     {
+      "word": "Stand",
+      "startMs": 69960,
+      "endMs": 70280,
+      "confidence": 0.9951172
+     },
+     {
+      "word": "up.",
+      "startMs": 70280,
+      "endMs": 70780,
+      "confidence": 0.99902344
+     }
+    ]
+   },
+   {
+    "text": "Now everybody look at her and say",
+    "startMs": 71080,
+    "endMs": 74355,
+    "timestampMs": null,
+    "confidence": 0.9158761214285713,
+    "words": [
+     {
+      "word": "Now",
+      "startMs": 71080,
+      "endMs": 71580,
+      "confidence": 0.99121094
+     },
+     {
+      "word": "everybody",
+      "startMs": 72255,
+      "endMs": 72735,
+      "confidence": 0.9140625
+     },
+     {
+      "word": "look",
+      "startMs": 72735,
+      "endMs": 72975,
+      "confidence": 0.9614258
+     },
+     {
+      "word": "at",
+      "startMs": 72975,
+      "endMs": 73135,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "her",
+      "startMs": 73135,
+      "endMs": 73615,
+      "confidence": 0.58691406
+     },
+     {
+      "word": "and",
+      "startMs": 73615,
+      "endMs": 73855,
+      "confidence": 0.9633789
+     },
+     {
+      "word": "say",
+      "startMs": 73855,
+      "endMs": 74355,
+      "confidence": 0.9980469
+     }
+    ]
+   },
+   {
+    "text": "retirement",
+    "startMs": 74495,
+    "endMs": 74995,
+    "timestampMs": null,
+    "confidence": 0.71484375,
+    "words": [
+     {
+      "word": "retirement",
+      "startMs": 74495,
+      "endMs": 74995,
+      "confidence": 0.71484375
+     }
+    ]
+   },
+   {
+    "text": "looks good on you.",
+    "startMs": 76335,
+    "endMs": 77775,
+    "timestampMs": null,
+    "confidence": 0.995849615,
+    "words": [
+     {
+      "word": "looks",
+      "startMs": 76335,
+      "endMs": 76735,
+      "confidence": 0.98535156
+     },
+     {
+      "word": "good",
+      "startMs": 76735,
+      "endMs": 77135,
+      "confidence": 1.0
+     },
+     {
+      "word": "on",
+      "startMs": 77135,
+      "endMs": 77295,
+      "confidence": 1.0
+     },
+     {
+      "word": "you.",
+      "startMs": 77295,
+      "endMs": 77775,
+      "confidence": 0.9980469
+     }
+    ]
+   },
+   {
+    "text": "Ah, I love it.",
+    "startMs": 77775,
+    "endMs": 79475,
+    "timestampMs": null,
+    "confidence": 0.902465835,
+    "words": [
+     {
+      "word": "Ah,",
+      "startMs": 77775,
+      "endMs": 78275,
+      "confidence": 0.6147461
+     },
+     {
+      "word": "I",
+      "startMs": 78575,
+      "endMs": 78735,
+      "confidence": 0.9980469
+     },
+     {
+      "word": "love",
+      "startMs": 78735,
+      "endMs": 78975,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "it.",
+      "startMs": 78975,
+      "endMs": 79475,
+      "confidence": 0.9980469
+     }
+    ]
+   },
+   {
+    "text": "Love you, mama.",
+    "startMs": 79695,
+    "endMs": 80675,
+    "timestampMs": null,
+    "confidence": 0.9597167966666666,
+    "words": [
+     {
+      "word": "Love",
+      "startMs": 79695,
+      "endMs": 79935,
+      "confidence": 0.99609375
+     },
+     {
+      "word": "you,",
+      "startMs": 79935,
+      "endMs": 80175,
+      "confidence": 0.9074707
+     },
+     {
+      "word": "mama.",
+      "startMs": 80175,
+      "endMs": 80675,
+      "confidence": 0.97558594
+     }
+    ]
+   },
+   {
+    "text": "Enjoy your special time because you",
+    "startMs": 80735,
+    "endMs": 83215,
+    "timestampMs": null,
+    "confidence": 0.9475097666666666,
+    "words": [
+     {
+      "word": "Enjoy",
+      "startMs": 80735,
+      "endMs": 81215,
+      "confidence": 1.0
+     },
+     {
+      "word": "your",
+      "startMs": 81215,
+      "endMs": 81695,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "special",
+      "startMs": 81695,
+      "endMs": 82195,
+      "confidence": 1.0
+     },
+     {
+      "word": "time",
+      "startMs": 82335,
+      "endMs": 82655,
+      "confidence": 1.0
+     },
+     {
+      "word": "because",
+      "startMs": 82655,
+      "endMs": 83055,
+      "confidence": 0.68603516
+     },
+     {
+      "word": "you",
+      "startMs": 83055,
+      "endMs": 83215,
+      "confidence": 1.0
+     }
+    ]
+   },
+   {
+    "text": "deserve it.",
+    "startMs": 83215,
+    "endMs": 84115,
+    "timestampMs": null,
+    "confidence": 0.997802735,
+    "words": [
+     {
+      "word": "deserve",
+      "startMs": 83215,
+      "endMs": 83615,
+      "confidence": 0.99902344
+     },
+     {
+      "word": "it.",
+      "startMs": 83615,
+      "endMs": 84115,
+      "confidence": 0.99658203
+     }
+    ]
+   },
+   {
+    "text": "Air hugs.",
+    "startMs": 84815,
+    "endMs": 85635,
+    "timestampMs": null,
+    "confidence": 0.7537841750000001,
+    "words": [
+     {
+      "word": "Air",
+      "startMs": 84815,
+      "endMs": 85135,
+      "confidence": 0.5180664
+     },
+     {
+      "word": "hugs.",
+      "startMs": 85135,
+      "endMs": 85635,
+      "confidence": 0.98950195
+     }
+    ]
+   }
+  ]
+ }
+}
