@@ -1,0 +1,12 @@
+PASS  format h264 1920x1080 25/1 / aac 48000 Hz
+PASS  length 17:30.20 (target 16:45.00 to 18:15.00)
+PASS  everyone appears: 24 of 24
+NOTE  not used: v01 (8195892) Silent animated card (caricature, 'Hey Karen! You are loved! Happy Birthday!') with no submitter name or audio
+NOTE  not used: v21 (8142515) Laura's first take; her second take (v22) says the same, tighter
+PASS  no black frames over 0.6 s
+PASS  no unexpected silences over 0.7 s
+PASS  loudness -15.8 LUFS integrated (target -16)
+PASS  true peak -0.6 dBFS (at most -0.3, so the AAC encode doesn't clip)
+FAIL  every speaker audible: clip medians -20.2 to -13.5 LUFS; quiet: ['Elissa Batshaw Clair at 8:21.72 (-20.2); add a gainTrim for v12']
+
+QC FAILED (1)
